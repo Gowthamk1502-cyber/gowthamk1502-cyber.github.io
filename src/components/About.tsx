@@ -4,10 +4,10 @@ import { EASE, SectionHeading, Tilt } from './fx';
 
 export default function About() {
   const facts = [
-    { k: 'Now', v: 'B.Tech, AI & ML', s: `${education[0].school} · ${education[0].score}` },
-    { k: 'Training', v: `${experience[0].role}, ${experience[0].company}`, s: experience[0].period },
-    { k: 'Primary language', v: 'Java', s: 'with Python, C, C++' },
-    { k: 'Based in', v: profile.location, s: 'India' },
+    { k: 'Now', v: 'AI & Machine Learning', s: 'Deep Reinforcement Learning & GNNs' },
+    { k: 'Research', v: 'STGAT with Hierarchical PPO', s: 'PyTorch Architecture' },
+    { k: 'Primary language', v: 'Python', s: 'with PyTorch, C, C++' },
+    { k: 'Based in', v: profile.location, s: 'Available Worldwide' },
   ];
 
   return (

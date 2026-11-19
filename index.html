@@ -1,24 +1,1974 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Sushmita — The Series</title>
-    <meta name="description" content="Sushmita Dasari — Full-Stack Developer and B.Tech AI & ML student. A cinematic, streaming-inspired portfolio." />
-    <meta name="theme-color" content="#07070a" />
-    <meta property="og:title" content="Sushmita — The Series" />
-    <meta property="og:description" content="Full-Stack Developer • AI / ML • Java. Every project is an Original." />
-    <meta property="og:image" content="/assets/og-image.jpg" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="preload" as="image" href="/assets/portrait-720.webp" type="image/webp" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <noscript>Sushmita Dasari — Full-Stack Developer. Please enable JavaScript to watch the series.</noscript>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Gowtham — The Series | AI/ML Engineer & Product Architect</title>
+  <meta name="description" content="Gowtham K — AI/ML Engineer, Deep Reinforcement Learning Researcher, and Product Builder. A cinematic, streaming-inspired portfolio." />
+  <meta name="theme-color" content="#07070a" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Gowtham — The Series" />
+  <meta property="og:description" content="AI/ML Engineer • Deep RL & GNNs • Product Builder. Every project is an Original." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            ink: '#07070a',
+            ink2: '#0e0e13',
+            ink3: '#16161d',
+            crimson: '#e50914',
+            crimson2: '#ff3d5a',
+            bone: '#f4f1ec',
+            mist: '#a7a6ad',
+            smoke: '#6d6c75',
+            gold: '#ffb547',
+            cyan: '#4cc9ff',
+            emerald: '#46e3a8',
+          },
+          fontFamily: {
+            display: ['"Bebas Neue"', 'Impact', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --gutter: clamp(16px, 4vw, 56px);
+    }
+    body {
+      background-color: #07070a;
+      color: #f4f1ec;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+      margin: 0;
+    }
+    ::selection {
+      background: #e50914;
+      color: #ffffff;
+    }
+    .gutter {
+      padding-left: var(--gutter);
+      padding-right: var(--gutter);
+    }
+
+    /* Film grain overlay */
+    .grain {
+      position: fixed;
+      inset: -50%;
+      pointer-events: none;
+      z-index: 99;
+      opacity: 0.045;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      animation: grainAnim 1.2s steps(6) infinite;
+    }
+    @keyframes grainAnim {
+      0% { transform: translate(0, 0); }
+      20% { transform: translate(-3%, 2%); }
+      40% { transform: translate(2%, -3%); }
+      60% { transform: translate(-2%, -1%); }
+      80% { transform: translate(3%, 3%); }
+      100% { transform: translate(0, 0); }
+    }
+
+    /* Custom Cursor */
+    .custom-cursor-dot {
+      width: 8px;
+      height: 8px;
+      background-color: #e50914;
+      border-radius: 50%;
+      position: fixed;
+      pointer-events: none;
+      z-index: 1000;
+      transition: transform 0.1s ease;
+      transform: translate(-50%, -50%);
+    }
+    .custom-cursor-ring {
+      width: 32px;
+      height: 32px;
+      border: 1.5px solid rgba(229, 9, 20, 0.5);
+      border-radius: 50%;
+      position: fixed;
+      pointer-events: none;
+      z-index: 999;
+      transition: transform 0.18s ease-out, width 0.2s, height 0.2s, border-color 0.2s;
+      transform: translate(-50%, -50%);
+    }
+
+    /* Horizontal scroll rail */
+    .rail {
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior-x: contain;
+    }
+    .rail::-webkit-scrollbar {
+      display: none;
+    }
+
+    /* Glass effect */
+    .glass {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(14px) saturate(140%);
+      -webkit-backdrop-filter: blur(14px) saturate(140%);
+    }
+
+    /* Card glow & zoom */
+    .poster-card {
+      transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.3, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .poster-card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 20px 40px -15px rgba(229, 9, 20, 0.35);
+      border-color: rgba(229, 9, 20, 0.6);
+      z-index: 20;
+    }
+
+    /* Red highlight gradient */
+    .crimson-glow {
+      box-shadow: 0 0 50px -10px rgba(229, 9, 20, 0.45);
+    }
+    .text-outline {
+      color: transparent;
+      -webkit-text-stroke: 1.5px rgba(244, 241, 236, 0.25);
+    }
+  </style>
+</head>
+<body class="bg-ink text-bone antialiased selection:bg-crimson selection:text-white">
+
+  <!-- Grain Filter -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Custom Cursor Elements (desktop only) -->
+  <div id="cursorDot" class="custom-cursor-dot hidden md:block"></div>
+  <div id="cursorRing" class="custom-cursor-ring hidden md:block"></div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="glass fixed bottom-6 left-1/2 z-[300] -translate-x-1/2 rounded-full px-6 py-3 text-sm text-bone shadow-2xl opacity-0 pointer-events-none transition-all duration-300 transform translate-y-4">
+    <div class="flex items-center gap-2">
+      <span class="inline-block w-2 h-2 rounded-full bg-crimson animate-ping"></span>
+      <span id="toastMsg">Welcome to Gowtham — The Series</span>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- 1. CINEMATIC OPENING SEQUENCE OVERLAY                      -->
+  <!-- ======================================================== -->
+  <div id="openingSequence" class="fixed inset-0 z-[200] bg-black flex flex-col items-center justify-center overflow-hidden transition-opacity duration-1000">
+    <!-- Letterbox Bars -->
+    <div id="letterboxTop" class="absolute inset-x-0 top-0 h-[8vh] bg-black z-30 transition-transform duration-1000"></div>
+    <div id="letterboxBottom" class="absolute inset-x-0 bottom-0 h-[8vh] bg-black z-30 transition-transform duration-1000"></div>
+
+    <!-- Projector Ambient Red Glow -->
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(229,9,20,0.28),transparent_70%)] animate-pulse pointer-events-none"></div>
+
+    <!-- Content Stages -->
+    <div class="relative z-10 text-center px-4 max-w-4xl mx-auto flex flex-col items-center">
+      <!-- Studio Card -->
+      <div id="introStudio" class="transition-all duration-700 opacity-0 transform scale-95 mb-6">
+        <p class="font-sans text-xs sm:text-sm font-semibold tracking-[0.4em] text-mist uppercase">A GOWTHAM ORIGINAL PRODUCTION</p>
+      </div>
+
+      <!-- Main Title Reveal -->
+      <div id="introTitle" class="transition-all duration-1000 opacity-0 transform scale-90 mb-4">
+        <h1 class="font-display text-7xl sm:text-9xl md:text-[11rem] leading-none tracking-tight text-white drop-shadow-[0_10px_35px_rgba(229,9,20,0.6)]">
+          GOWTHAM
+        </h1>
+        <div class="flex items-center justify-center gap-3 sm:gap-6 mt-1 sm:mt-2">
+          <div class="h-[2px] w-12 sm:w-24 bg-gradient-to-r from-transparent to-crimson"></div>
+          <span class="font-display text-2xl sm:text-4xl md:text-5xl tracking-[0.25em] text-crimson font-bold">THE SERIES</span>
+          <div class="h-[2px] w-12 sm:w-24 bg-gradient-to-l from-transparent to-crimson"></div>
+        </div>
+      </div>
+
+      <!-- Tagline & Description -->
+      <div id="introTagline" class="transition-all duration-700 opacity-0 transform translate-y-4 mb-8">
+        <p class="font-serif italic text-lg sm:text-2xl text-bone/90 max-w-2xl">
+          AI & Machine Learning Engineer • Spatio-Temporal Graph Attention & Deep RL • Product Architect
+        </p>
+        <div class="flex items-center justify-center gap-3 mt-4 text-xs tracking-wider text-mist font-mono uppercase">
+          <span>● PyTorch</span>
+          <span>● STGAT + PPO</span>
+          <span>● Multimodal AI</span>
+          <span>● Full-Stack Products</span>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div id="introActions" class="transition-all duration-700 opacity-0 transform translate-y-4 flex flex-wrap items-center justify-center gap-4">
+        <button id="btnEnterSeries" onclick="enterSeries(false)" class="group relative px-8 py-4 bg-crimson hover:bg-crimson2 text-white font-sans font-bold text-sm tracking-widest uppercase rounded-lg transition-all duration-300 shadow-[0_0_30px_rgba(229,9,20,0.6)] hover:shadow-[0_0_45px_rgba(229,9,20,0.85)] hover:scale-105 flex items-center gap-3">
+          <i data-lucide="play" class="w-5 h-5 fill-white"></i>
+          <span>Watch The Series</span>
+        </button>
+        <button onclick="enterSeries(true)" class="px-6 py-4 glass hover:bg-white/10 text-mist hover:text-white font-sans font-medium text-xs tracking-widest uppercase rounded-lg transition-all">
+          Skip Intro (ESC)
+        </button>
+      </div>
+    </div>
+
+    <!-- Audio indicator -->
+    <div class="absolute bottom-6 right-6 z-20 flex items-center gap-2 text-xs text-smoke font-mono">
+      <i data-lucide="volume-2" class="w-4 h-4 text-crimson"></i>
+      <span>Netflix "Ta-Dum" Audio Synthesized</span>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- 2. "WHO'S WATCHING?" PROFILE SELECTOR MODAL             -->
+  <!-- ======================================================== -->
+  <div id="profileSelector" class="fixed inset-0 z-[180] bg-ink flex flex-col items-center justify-center px-4 py-12 transition-all duration-700 hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_20%,rgba(229,9,20,0.18),transparent_75%)] pointer-events-none"></div>
+
+    <div class="relative z-10 text-center max-w-4xl w-full">
+      <h2 class="text-3xl sm:text-5xl font-sans font-semibold tracking-tight text-bone mb-3">
+        Who's watching?
+      </h2>
+      <p class="text-smoke text-sm mb-12 max-w-md mx-auto">
+        Choose your persona. The story remains true to Gowtham, but the sequence adapts to what you value most.
+      </p>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 justify-center max-w-3xl mx-auto">
+        <!-- Profile 1: Gowtham (Creator) -->
+        <button onclick="selectProfile('gowtham')" class="group flex flex-col items-center text-center focus:outline-none">
+          <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-bone group-focus:ring-bone transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-red-950 via-crimson to-black flex items-center justify-center">
+            <span class="font-display text-4xl sm:text-5xl text-white font-bold">GK</span>
+            <span class="absolute top-2 right-2 bg-crimson px-1.5 py-0.5 rounded text-[9px] font-bold text-white tracking-widest uppercase">MAIN</span>
+          </div>
+          <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-bone">Gowtham</span>
+          <span class="text-xs text-smoke mt-0.5">The Full Series (Director's Cut)</span>
+        </button>
+
+        <!-- Profile 2: Recruiter -->
+        <button onclick="selectProfile('recruiter')" class="group flex flex-col items-center text-center focus:outline-none">
+          <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-cyan group-focus:ring-cyan transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-blue-950 via-cyan-800 to-black flex items-center justify-center">
+            <span class="font-display text-4xl sm:text-5xl text-cyan font-bold">R</span>
+          </div>
+          <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-cyan">Recruiter</span>
+          <span class="text-xs text-smoke mt-0.5">Resume, Skills & Impact First</span>
+        </button>
+
+        <!-- Profile 3: AI/ML Researcher -->
+        <button onclick="selectProfile('researcher')" class="group flex flex-col items-center text-center focus:outline-none">
+          <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-emerald group-focus:ring-emerald transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-emerald-950 via-teal-800 to-black flex items-center justify-center">
+            <span class="font-display text-4xl sm:text-5xl text-emerald font-bold">&lambda;</span>
+          </div>
+          <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-emerald">AI / ML Tech</span>
+          <span class="text-xs text-smoke mt-0.5">Graph Neural Nets, RL & Code</span>
+        </button>
+
+        <!-- Profile 4: Product Leader -->
+        <button onclick="selectProfile('product')" class="group flex flex-col items-center text-center focus:outline-none">
+          <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-gold group-focus:ring-gold transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-amber-950 via-amber-700 to-black flex items-center justify-center">
+            <span class="font-display text-4xl sm:text-5xl text-gold font-bold">P</span>
+          </div>
+          <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-gold">Product Leader</span>
+          <span class="text-xs text-smoke mt-0.5">Live Products & Architecture</span>
+        </button>
+      </div>
+
+      <div class="mt-14">
+        <button onclick="selectProfile('gowtham')" class="px-8 py-2.5 border border-white/20 hover:border-bone text-mist hover:text-bone text-xs tracking-widest uppercase transition-all rounded">
+          Manage Profiles
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- 3. TOP NAVIGATION BAR                                    -->
+  <!-- ======================================================== -->
+  <header id="mainNav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 gutter py-4 flex items-center justify-between">
+    <!-- Brand -->
+    <div class="flex items-center gap-8">
+      <a href="#hero" class="flex items-center gap-2 group">
+        <span class="font-display text-3xl sm:text-4xl tracking-wider text-crimson group-hover:text-crimson2 transition">GOWTHAM</span>
+        <span class="hidden sm:inline-block font-sans text-[10px] tracking-[0.25em] text-white/50 uppercase border-l border-white/20 pl-2">SERIES</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm text-mist font-medium">
+        <a href="#hero" class="hover:text-white transition">Home</a>
+        <a href="#products" class="hover:text-white transition flex items-center gap-1.5 text-bone font-semibold">
+          <span>Products</span>
+          <span class="bg-crimson text-[9px] text-white font-bold px-1.5 py-0.2 rounded-full uppercase tracking-wider">NEW</span>
+        </a>
+        <a href="#originals" class="hover:text-white transition">Originals</a>
+        <a href="#seasons" class="hover:text-white transition">Journey</a>
+        <a href="#skills" class="hover:text-white transition">Skills</a>
+        <a href="#achievements" class="hover:text-white transition">Milestones</a>
+        <a href="#resume" onclick="openResumeModal()" class="hover:text-white transition">Resume</a>
+      </nav>
+    </div>
+
+    <!-- Right Controls -->
+    <div class="flex items-center gap-4">
+      <!-- Sound Toggle -->
+      <button id="btnAudioToggle" onclick="toggleAudio()" class="w-9 h-9 rounded-full glass hover:bg-white/10 flex items-center justify-center text-mist hover:text-white transition" title="Toggle Netflix Audio FX">
+        <i id="audioIcon" data-lucide="volume-2" class="w-4 h-4 text-crimson"></i>
+      </button>
+
+      <!-- Profile Indicator / Switcher -->
+      <button onclick="openProfileSelector()" class="flex items-center gap-2 group p-1 pr-2 rounded-lg glass hover:bg-white/10 transition">
+        <div id="navAvatarBox" class="w-7 h-7 rounded bg-crimson flex items-center justify-center font-display text-sm font-bold text-white">
+          GK
+        </div>
+        <span id="navProfileName" class="text-xs font-medium text-bone hidden sm:inline">Gowtham</span>
+        <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-smoke group-hover:text-white transition"></i>
+      </button>
+
+      <!-- Contact CTA -->
+      <a href="#contact" class="hidden sm:flex items-center gap-1.5 px-4 py-2 bg-crimson hover:bg-crimson2 text-white font-medium text-xs tracking-wider uppercase rounded transition shadow-md">
+        <span>Get in Touch</span>
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button onclick="toggleMobileMenu()" class="lg:hidden w-9 h-9 rounded-lg glass flex items-center justify-center text-white">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobileDrawer" class="fixed inset-0 z-40 bg-black/95 backdrop-blur-xl flex flex-col justify-center items-center gap-6 text-xl font-medium transition-all duration-300 opacity-0 pointer-events-none lg:hidden">
+    <button onclick="toggleMobileMenu()" class="absolute top-6 right-6 text-mist hover:text-white p-2">
+      <i data-lucide="x" class="w-8 h-8"></i>
+    </button>
+    <a href="#hero" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Home</a>
+    <a href="#products" onclick="toggleMobileMenu()" class="hover:text-crimson transition flex items-center gap-2">
+      <span>Products</span>
+      <span class="bg-crimson text-[10px] text-white px-2 py-0.5 rounded-full">NEW</span>
+    </a>
+    <a href="#originals" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Originals</a>
+    <a href="#seasons" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Journey (Seasons)</a>
+    <a href="#skills" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Skills Matrix</a>
+    <a href="#achievements" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Milestones</a>
+    <a href="#resume" onclick="toggleMobileMenu(); openResumeModal()" class="hover:text-crimson transition">Resume</a>
+    <a href="#contact" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Contact</a>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- 4. MAIN STREAMING CONTENT CONTAINER                      -->
+  <!-- ======================================================== -->
+  <main id="mainContent" class="opacity-0 transition-opacity duration-700">
+
+    <!-- ====================================================== -->
+    <!-- HERO / BILLBOARD SECTION                               -->
+    <!-- ====================================================== -->
+    <section id="hero" class="relative min-h-[92vh] flex items-center pt-24 pb-16 gutter overflow-hidden">
+      <!-- Background Ambient Glow & Lighting -->
+      <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/90 to-transparent z-10"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-black/60 z-10"></div>
+      
+      <!-- Abstract Neural Mesh Graphics / Hero Backdrop -->
+      <div class="absolute right-0 top-0 w-full md:w-3/5 h-full opacity-40 z-0 overflow-hidden pointer-events-none">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(229,9,20,0.35),transparent_70%)]"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(76,201,255,0.15),transparent_60%)]"></div>
+        <!-- Stylized Neural Graph Node SVG -->
+        <svg class="w-full h-full object-cover opacity-25" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="450" cy="200" r="4" fill="#e50914" />
+          <circle cx="600" cy="150" r="5" fill="#ffffff" />
+          <circle cx="700" cy="300" r="6" fill="#e50914" />
+          <circle cx="550" cy="350" r="4" fill="#4cc9ff" />
+          <circle cx="650" cy="450" r="5" fill="#ffb547" />
+          <circle cx="400" cy="420" r="5" fill="#46e3a8" />
+          <line x1="450" y1="200" x2="600" y2="150" stroke="#e50914" stroke-width="1" stroke-opacity="0.4" />
+          <line x1="600" y1="150" x2="700" y2="300" stroke="#ffffff" stroke-width="1" stroke-opacity="0.4" />
+          <line x1="700" y1="300" x2="550" y2="350" stroke="#4cc9ff" stroke-width="1" stroke-opacity="0.4" />
+          <line x1="550" y1="350" x2="650" y2="450" stroke="#ffb547" stroke-width="1" stroke-opacity="0.4" />
+          <line x1="550" y1="350" x2="400" y2="420" stroke="#46e3a8" stroke-width="1" stroke-opacity="0.4" />
+          <line x1="450" y1="200" x2="550" y2="350" stroke="#ffffff" stroke-width="1" stroke-opacity="0.3" />
+        </svg>
+      </div>
+
+      <!-- Billboard Content -->
+      <div class="relative z-20 max-w-3xl">
+        <!-- Netflix Badge -->
+        <div class="flex items-center gap-3 mb-4">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-crimson/20 border border-crimson/40 text-crimson text-[11px] font-bold tracking-widest uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-crimson animate-ping"></span>
+            #1 IN AI & MACHINE LEARNING
+          </span>
+          <span class="text-xs text-smoke font-mono tracking-wider">TOP 10 IN TECH TODAY</span>
+        </div>
+
+        <!-- Title -->
+        <h1 class="font-display text-6xl sm:text-8xl md:text-9xl leading-[0.9] tracking-tight text-white mb-4">
+          GOWTHAM: <br /><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-bone to-mist">THE ARCHITECT</span>
+        </h1>
+
+        <!-- Badges & Rating -->
+        <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-mist mb-6">
+          <span class="text-emerald font-bold border border-emerald/40 px-1.5 py-0.5 rounded">98% MATCH</span>
+          <span class="border border-white/20 px-1.5 py-0.5 rounded text-white">2026</span>
+          <span class="bg-white/10 px-1.5 py-0.5 rounded text-white">4K ULTRA HD</span>
+          <span class="bg-white/10 px-1.5 py-0.5 rounded text-white">5.1 SPATIAL</span>
+          <span class="text-gold font-semibold">5 SEASONS</span>
+          <span class="text-smoke">|</span>
+          <span class="text-bone">STGAT • Deep RL (PPO) • Multimodal AI</span>
+        </div>
+
+        <!-- Logline / Bio -->
+        <p class="font-sans text-base sm:text-lg text-bone/90 leading-relaxed mb-8 max-w-2xl">
+          An AI & Machine Learning engineer pioneering <strong class="text-white">Uncertainty-Aware Spatio-Temporal Graph Attention Networks</strong> and <strong class="text-white">Hierarchical Reinforcement Learning</strong>. Architecting and shipping production AI platforms, autonomous agents, and scalable SaaS solutions.
+        </p>
+
+        <!-- CTAs -->
+        <div class="flex flex-wrap items-center gap-4">
+          <!-- Play Intro / Trailer -->
+          <button onclick="openIntroModal()" class="px-7 py-3.5 bg-bone hover:bg-white text-ink font-bold text-sm tracking-wider uppercase rounded-lg transition-all flex items-center gap-2.5 shadow-xl hover:scale-105">
+            <i data-lucide="play" class="w-5 h-5 fill-ink"></i>
+            <span>Play Trailer</span>
+          </button>
+
+          <!-- Explore Products -->
+          <a href="#products" class="px-7 py-3.5 bg-crimson hover:bg-crimson2 text-white font-bold text-sm tracking-wider uppercase rounded-lg transition-all flex items-center gap-2.5 shadow-[0_0_25px_rgba(229,9,20,0.5)] hover:scale-105">
+            <i data-lucide="sparkles" class="w-5 h-5"></i>
+            <span>Explore Products</span>
+          </a>
+
+          <!-- View Resume -->
+          <button onclick="openResumeModal()" class="px-6 py-3.5 glass hover:bg-white/15 text-bone font-medium text-sm tracking-wider rounded-lg transition-all flex items-center gap-2">
+            <i data-lucide="file-text" class="w-4 h-4 text-mist"></i>
+            <span>Resume</span>
+          </button>
+
+          <!-- GitHub -->
+          <a href="https://github.com/Gowthamk1502-cyber" target="_blank" rel="noopener noreferrer" class="w-12 h-12 glass hover:bg-white/15 rounded-lg flex items-center justify-center text-bone hover:text-white transition" title="GitHub Profile">
+            <i data-lucide="github" class="w-5 h-5"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================== -->
+    <!-- DYNAMIC SECTION CONTAINER (ORDERED BY SELECTED PROFILE) -->
+    <!-- ====================================================== -->
+    <div id="dynamicSectionsContainer">
+
+      <!-- ==================================================== -->
+      <!-- SECTION: PRODUCTS SHOWCASE (USER REQUESTED DEDICATED) -->
+      <!-- ==================================================== -->
+      <section id="products" class="py-16 gutter border-t border-white/5 relative">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-2 h-2 rounded-full bg-crimson animate-ping"></span>
+              <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">PRODUCT RELEASES & APPS</span>
+            </div>
+            <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
+              GOWTHAM'S PRODUCTS & AI SUITE
+            </h2>
+            <p class="text-smoke text-sm mt-1 max-w-xl">
+              Turnkey AI products, autonomous systems, and enterprise tools engineered from research to deployment.
+            </p>
+          </div>
+
+          <!-- Product Filter Tabs -->
+          <div class="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
+            <button onclick="filterProducts('all')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium bg-crimson text-white transition" data-filter="all">All</button>
+            <button onclick="filterProducts('ai')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium glass text-mist hover:text-white transition" data-filter="ai">AI / ML Core</button>
+            <button onclick="filterProducts('saas')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium glass text-mist hover:text-white transition" data-filter="saas">SaaS & Agents</button>
+            <button onclick="filterProducts('systems')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium glass text-mist hover:text-white transition" data-filter="systems">Infra & APIs</button>
+          </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="productsGrid">
+
+          <!-- Product 1: AgriVision / Fruit Quality STGAT -->
+          <div class="product-item glass rounded-2xl overflow-hidden border border-white/10 hover:border-crimson/50 transition-all duration-300 flex flex-col group" data-category="ai">
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="px-2.5 py-1 rounded bg-emerald-500/10 border border-emerald-500/30 text-emerald text-[11px] font-mono font-bold uppercase tracking-wider flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald animate-pulse"></span>
+                    Production Ready
+                  </span>
+                  <span class="text-xs font-mono text-smoke">v2.4.0</span>
+                </div>
+                <h3 class="font-display text-2xl sm:text-3xl text-white group-hover:text-crimson transition">
+                  AgriVision AI (STGAT Engine)
+                </h3>
+                <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
+                  Intelligent Spatio-Temporal Graph Attention Network fused with Hierarchical PPO for autonomous fruit quality inspection, decay forecasting, and risk-aware warehouse decisions.
+                </p>
+                <!-- Key Stats -->
+                <div class="grid grid-cols-3 gap-2 my-5 p-3 rounded-xl bg-black/40 border border-white/5 font-mono text-center">
+                  <div>
+                    <span class="block text-emerald font-bold text-sm sm:text-base">98.4%</span>
+                    <span class="text-[10px] text-smoke uppercase">Accuracy</span>
+                  </div>
+                  <div>
+                    <span class="block text-cyan font-bold text-sm sm:text-base">-35%</span>
+                    <span class="text-[10px] text-smoke uppercase">Spoilage</span>
+                  </div>
+                  <div>
+                    <span class="block text-gold font-bold text-sm sm:text-base">&lt;45ms</span>
+                    <span class="text-[10px] text-smoke uppercase">Inference</span>
+                  </div>
+                </div>
+                <!-- Stack Pills -->
+                <div class="flex flex-wrap gap-1.5 mb-6 text-[11px] font-mono text-mist">
+                  <span class="px-2 py-0.5 rounded bg-white/5">PyTorch</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">STGAT</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">PPO RL</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">FastAPI</span>
+                </div>
+              </div>
+
+              <!-- Product CTAs -->
+              <div class="flex items-center gap-3 pt-4 border-t border-white/5">
+                <button onclick="openDemoSimulator('agrivision')" class="flex-1 py-2.5 bg-crimson hover:bg-crimson2 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center justify-center gap-1.5 shadow-md">
+                  <i data-lucide="play-circle" class="w-4 h-4"></i>
+                  <span>Test Live Demo</span>
+                </button>
+                <button onclick="openProjectModal('stgat')" class="p-2.5 glass hover:bg-white/10 rounded-lg text-mist hover:text-white transition" title="Architecture Details">
+                  <i data-lucide="info" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 2: OmniAgent Studio -->
+          <div class="product-item glass rounded-2xl overflow-hidden border border-white/10 hover:border-crimson/50 transition-all duration-300 flex flex-col group" data-category="saas">
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="px-2.5 py-1 rounded bg-cyan-500/10 border border-cyan-500/30 text-cyan text-[11px] font-mono font-bold uppercase tracking-wider flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-cyan animate-pulse"></span>
+                    Beta SaaS
+                  </span>
+                  <span class="text-xs font-mono text-smoke">Multi-Agent</span>
+                </div>
+                <h3 class="font-display text-2xl sm:text-3xl text-white group-hover:text-cyan transition">
+                  OmniAgent Studio
+                </h3>
+                <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
+                  Autonomous Multi-Agent Collaboration Studio enabling self-correcting research workflows, tool calling, vector database retrieval, and human-in-the-loop governance.
+                </p>
+                <!-- Key Stats -->
+                <div class="grid grid-cols-3 gap-2 my-5 p-3 rounded-xl bg-black/40 border border-white/5 font-mono text-center">
+                  <div>
+                    <span class="block text-cyan font-bold text-sm sm:text-base">12+</span>
+                    <span class="text-[10px] text-smoke uppercase">Agent Types</span>
+                  </div>
+                  <div>
+                    <span class="block text-emerald font-bold text-sm sm:text-base">0%</span>
+                    <span class="text-[10px] text-smoke uppercase">Loop Stalls</span>
+                  </div>
+                  <div>
+                    <span class="block text-gold font-bold text-sm sm:text-base">10k+</span>
+                    <span class="text-[10px] text-smoke uppercase">Tokens/sec</span>
+                  </div>
+                </div>
+                <!-- Stack Pills -->
+                <div class="flex flex-wrap gap-1.5 mb-6 text-[11px] font-mono text-mist">
+                  <span class="px-2 py-0.5 rounded bg-white/5">Python</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">LangChain</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">Pinecone</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">WebSockets</span>
+                </div>
+              </div>
+
+              <!-- Product CTAs -->
+              <div class="flex items-center gap-3 pt-4 border-t border-white/5">
+                <button onclick="openDemoSimulator('omniagent')" class="flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center justify-center gap-1.5">
+                  <i data-lucide="terminal" class="w-4 h-4 text-cyan"></i>
+                  <span>Launch Agent Demo</span>
+                </button>
+                <a href="https://github.com/Gowthamk1502-cyber" target="_blank" class="p-2.5 glass hover:bg-white/10 rounded-lg text-mist hover:text-white transition" title="GitHub Repo">
+                  <i data-lucide="github" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3: DeepGuard ML (LLM Guardrails) -->
+          <div class="product-item glass rounded-2xl overflow-hidden border border-white/10 hover:border-crimson/50 transition-all duration-300 flex flex-col group" data-category="systems">
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="px-2.5 py-1 rounded bg-gold/10 border border-gold/30 text-gold text-[11px] font-mono font-bold uppercase tracking-wider flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-gold animate-pulse"></span>
+                    Open Source
+                  </span>
+                  <span class="text-xs font-mono text-smoke">v1.1.0</span>
+                </div>
+                <h3 class="font-display text-2xl sm:text-3xl text-white group-hover:text-gold transition">
+                  DeepGuard ML API
+                </h3>
+                <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
+                  High-speed inference guardrail engine for LLM applications. Real-time uncertainty estimation, hallucination boundary detection, and PII anonymization in sub-40ms.
+                </p>
+                <!-- Key Stats -->
+                <div class="grid grid-cols-3 gap-2 my-5 p-3 rounded-xl bg-black/40 border border-white/5 font-mono text-center">
+                  <div>
+                    <span class="block text-gold font-bold text-sm sm:text-base">38ms</span>
+                    <span class="text-[10px] text-smoke uppercase">Latency</span>
+                  </div>
+                  <div>
+                    <span class="block text-emerald font-bold text-sm sm:text-base">99.2%</span>
+                    <span class="text-[10px] text-smoke uppercase">Catch Rate</span>
+                  </div>
+                  <div>
+                    <span class="block text-cyan font-bold text-sm sm:text-base">0-Leak</span>
+                    <span class="text-[10px] text-smoke uppercase">Privacy</span>
+                  </div>
+                </div>
+                <!-- Stack Pills -->
+                <div class="flex flex-wrap gap-1.5 mb-6 text-[11px] font-mono text-mist">
+                  <span class="px-2 py-0.5 rounded bg-white/5">ONNX</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">Transformers</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">Docker</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">Redis</span>
+                </div>
+              </div>
+
+              <!-- Product CTAs -->
+              <div class="flex items-center gap-3 pt-4 border-t border-white/5">
+                <button onclick="openDemoSimulator('deepguard')" class="flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center justify-center gap-1.5">
+                  <i data-lucide="shield-check" class="w-4 h-4 text-gold"></i>
+                  <span>Test Guardrail</span>
+                </button>
+                <a href="https://github.com/Gowthamk1502-cyber" target="_blank" class="p-2.5 glass hover:bg-white/10 rounded-lg text-mist hover:text-white transition" title="GitHub Repo">
+                  <i data-lucide="github" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================================================== -->
+      <!-- SECTION: CONTINUE WATCHING (NETFLIX SIGNATURE ROW)   -->
+      <!-- ==================================================== -->
+      <section class="py-12 gutter border-t border-white/5 relative">
+        <div class="flex items-center justify-between mb-6">
+          <div class="flex items-center gap-3">
+            <h2 class="font-display text-3xl sm:text-4xl text-white tracking-wide">
+              CONTINUE WATCHING FOR <span id="cwProfileLabel" class="text-crimson uppercase">GOWTHAM</span>
+            </h2>
+          </div>
+          <span class="text-xs font-mono text-smoke hidden sm:inline">EPISODES IN PROGRESS</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- CW Item 1 -->
+          <div class="glass rounded-xl overflow-hidden group hover:border-crimson/50 transition">
+            <div class="h-32 bg-gradient-to-br from-red-950 via-zinc-900 to-black p-4 flex flex-col justify-between relative">
+              <span class="text-xs font-mono text-crimson font-bold">S02 : E01</span>
+              <div>
+                <h4 class="font-bold text-white text-sm group-hover:text-crimson transition">The Spatio-Temporal Frontier</h4>
+                <p class="text-[11px] text-smoke mt-0.5">Graph Attention & PPO Formulation</p>
+              </div>
+              <div class="absolute inset-x-0 bottom-0 h-1 bg-white/10">
+                <div class="h-full bg-crimson w-[85%]"></div>
+              </div>
+            </div>
+            <div class="p-3 flex items-center justify-between text-xs text-mist">
+              <span>85% watched</span>
+              <button onclick="openProjectModal('stgat')" class="text-white hover:text-crimson font-medium flex items-center gap-1">
+                <span>Resume</span>
+                <i data-lucide="play" class="w-3 h-3 fill-current"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- CW Item 2 -->
+          <div class="glass rounded-xl overflow-hidden group hover:border-cyan/50 transition">
+            <div class="h-32 bg-gradient-to-br from-blue-950 via-zinc-900 to-black p-4 flex flex-col justify-between relative">
+              <span class="text-xs font-mono text-cyan font-bold">S03 : E02</span>
+              <div>
+                <h4 class="font-bold text-white text-sm group-hover:text-cyan transition">Multi-Agent Autonomy</h4>
+                <p class="text-[11px] text-smoke mt-0.5">Tool Calling & Memory Engines</p>
+              </div>
+              <div class="absolute inset-x-0 bottom-0 h-1 bg-white/10">
+                <div class="h-full bg-cyan w-[60%]"></div>
+              </div>
+            </div>
+            <div class="p-3 flex items-center justify-between text-xs text-mist">
+              <span>60% watched</span>
+              <button onclick="openProjectModal('agent')" class="text-white hover:text-cyan font-medium flex items-center gap-1">
+                <span>Resume</span>
+                <i data-lucide="play" class="w-3 h-3 fill-current"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- CW Item 3 -->
+          <div class="glass rounded-xl overflow-hidden group hover:border-gold/50 transition">
+            <div class="h-32 bg-gradient-to-br from-amber-950 via-zinc-900 to-black p-4 flex flex-col justify-between relative">
+              <span class="text-xs font-mono text-gold font-bold">S04 : E01</span>
+              <div>
+                <h4 class="font-bold text-white text-sm group-hover:text-gold transition">Scaling to Production</h4>
+                <p class="text-[11px] text-smoke mt-0.5">Docker, FastAPI & TensorRT</p>
+              </div>
+              <div class="absolute inset-x-0 bottom-0 h-1 bg-white/10">
+                <div class="h-full bg-gold w-[45%]"></div>
+              </div>
+            </div>
+            <div class="p-3 flex items-center justify-between text-xs text-mist">
+              <span>45% watched</span>
+              <button onclick="openProjectModal('production')" class="text-white hover:text-gold font-medium flex items-center gap-1">
+                <span>Resume</span>
+                <i data-lucide="play" class="w-3 h-3 fill-current"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- CW Item 4 -->
+          <div class="glass rounded-xl overflow-hidden group hover:border-emerald/50 transition">
+            <div class="h-32 bg-gradient-to-br from-emerald-950 via-zinc-900 to-black p-4 flex flex-col justify-between relative">
+              <span class="text-xs font-mono text-emerald font-bold">S01 : E03</span>
+              <div>
+                <h4 class="font-bold text-white text-sm group-hover:text-emerald transition">Algorithmic Mastery</h4>
+                <p class="text-[11px] text-smoke mt-0.5">850+ Competitive Problems</p>
+              </div>
+              <div class="absolute inset-x-0 bottom-0 h-1 bg-white/10">
+                <div class="h-full bg-emerald w-[100%]"></div>
+              </div>
+            </div>
+            <div class="p-3 flex items-center justify-between text-xs text-mist">
+              <span>Rewatch</span>
+              <button onclick="openProjectModal('dsa')" class="text-white hover:text-emerald font-medium flex items-center gap-1">
+                <span>Replay</span>
+                <i data-lucide="rotate-ccw" class="w-3 h-3"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================== -->
+      <!-- SECTION: ORIGINALS (FLAGSHIP AI/ML PROJECTS)         -->
+      <!-- ==================================================== -->
+      <section id="originals" class="py-16 gutter border-t border-white/5 relative">
+        <div class="flex items-center justify-between mb-8">
+          <div>
+            <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">RESEARCH & CODE ORIGINALS</span>
+            <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
+              GOWTHAM'S ORIGINALS
+            </h2>
+          </div>
+          <span class="text-smoke text-xs font-mono hidden sm:inline">CLICK A CARD TO INSPECT ARCHITECTURE</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- Original 1: STGAT + PPO Research Paper -->
+          <div onclick="openProjectModal('stgat')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col">
+            <div class="h-48 bg-gradient-to-br from-red-950 via-zinc-900 to-black p-6 flex flex-col justify-between relative overflow-hidden">
+              <div class="absolute right-0 top-0 w-32 h-32 bg-crimson/10 rounded-full blur-2xl"></div>
+              <div class="flex items-center justify-between z-10">
+                <span class="px-2 py-0.5 rounded bg-crimson text-white text-[10px] font-bold tracking-widest uppercase">FEATURED ORIGINAL</span>
+                <span class="text-xs font-mono text-mist">2026</span>
+              </div>
+              <div class="z-10">
+                <span class="text-xs font-mono text-crimson2 font-bold tracking-wider">AI • SPATIO-TEMPORAL • RL</span>
+                <h3 class="font-display text-3xl text-white mt-1 leading-tight">
+                  Uncertainty-Aware STGAT with Hierarchical PPO
+                </h3>
+              </div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <p class="text-mist text-xs sm:text-sm leading-relaxed mb-4">
+                Research framework integrating Spatio-Temporal Graph Attention (GATConv + LSTM) with Reinforcement Learning (PPO) for real-time quality prediction and dynamic risk-aware actions.
+              </p>
+              <div>
+                <div class="flex items-center gap-2 mb-4 text-xs font-mono text-bone">
+                  <span class="text-crimson font-bold">R = Profit - &alpha;&bull;Uncertainty - &beta;&bull;Waste</span>
+                </div>
+                <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-mist">
+                  <span class="px-2 py-0.5 rounded bg-white/5">PyTorch 2.0+</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">ResNet18</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">PPO Agent</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">Graph Attention</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Original 2: Autonomous Multi-Agent Research System -->
+          <div onclick="openProjectModal('agent')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col">
+            <div class="h-48 bg-gradient-to-br from-blue-950 via-zinc-900 to-black p-6 flex flex-col justify-between relative overflow-hidden">
+              <div class="absolute right-0 top-0 w-32 h-32 bg-cyan/10 rounded-full blur-2xl"></div>
+              <div class="flex items-center justify-between z-10">
+                <span class="px-2 py-0.5 rounded bg-cyan/20 text-cyan text-[10px] font-bold tracking-widest uppercase">ORIGINAL</span>
+                <span class="text-xs font-mono text-mist">2026</span>
+              </div>
+              <div class="z-10">
+                <span class="text-xs font-mono text-cyan font-bold tracking-wider">AGENTS • RAG • LLM</span>
+                <h3 class="font-display text-3xl text-white mt-1 leading-tight">
+                  Autonomous Multi-Agent Intelligence Mesh
+                </h3>
+              </div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <p class="text-mist text-xs sm:text-sm leading-relaxed mb-4">
+                Distributed multi-agent pipeline executing goal decomposition, asynchronous web and database retrieval, self-critique, and unified structured synthesis.
+              </p>
+              <div>
+                <div class="flex items-center gap-3 mb-4 text-xs font-mono text-bone">
+                  <span class="text-cyan font-bold">&gt;15 agents parallel</span>
+                  <span class="text-smoke">|</span>
+                  <span class="text-mist">Vector RAG</span>
+                </div>
+                <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-mist">
+                  <span class="px-2 py-0.5 rounded bg-white/5">Python</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">LangChain</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">ChromaDB</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">FastAPI</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Original 3: High-Throughput Distributed AI Inference Platform -->
+          <div onclick="openProjectModal('production')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col">
+            <div class="h-48 bg-gradient-to-br from-amber-950 via-zinc-900 to-black p-6 flex flex-col justify-between relative overflow-hidden">
+              <div class="absolute right-0 top-0 w-32 h-32 bg-gold/10 rounded-full blur-2xl"></div>
+              <div class="flex items-center justify-between z-10">
+                <span class="px-2 py-0.5 rounded bg-gold/20 text-gold text-[10px] font-bold tracking-widest uppercase">ORIGINAL</span>
+                <span class="text-xs font-mono text-mist">2026</span>
+              </div>
+              <div class="z-10">
+                <span class="text-xs font-mono text-gold font-bold tracking-wider">SYSTEMS • CLOUD • MLOPs</span>
+                <h3 class="font-display text-3xl text-white mt-1 leading-tight">
+                  Distributed Neural Inference & Caching Gateway
+                </h3>
+              </div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <p class="text-mist text-xs sm:text-sm leading-relaxed mb-4">
+                Scalable microservice architecture for serving deep learning models with GPU batching, semantic embedding caching, and Dockerized orchestration under high concurrent load.
+              </p>
+              <div>
+                <div class="flex items-center gap-3 mb-4 text-xs font-mono text-bone">
+                  <span class="text-gold font-bold">99.9% Uptime</span>
+                  <span class="text-smoke">|</span>
+                  <span class="text-emerald">3x Throughput</span>
+                </div>
+                <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-mist">
+                  <span class="px-2 py-0.5 rounded bg-white/5">Docker</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">Redis</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">PostgreSQL</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">AWS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================================================== -->
+      <!-- SECTION: SEASONS (CAREER & RESEARCH JOURNEY)         -->
+      <!-- ==================================================== -->
+      <section id="seasons" class="py-16 gutter border-t border-white/5 relative">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+          <div>
+            <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">CAREER & RESEARCH ARC</span>
+            <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
+              SEASONS & EPISODES
+            </h2>
+          </div>
+
+          <!-- Season Switcher Tabs -->
+          <div class="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
+            <button onclick="showSeason(1)" id="seasonBtn1" class="season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold glass text-mist hover:text-white transition">Season 1</button>
+            <button onclick="showSeason(2)" id="seasonBtn2" class="season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold bg-crimson text-white transition">Season 2</button>
+            <button onclick="showSeason(3)" id="seasonBtn3" class="season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold glass text-mist hover:text-white transition">Season 3</button>
+            <button onclick="showSeason(4)" id="seasonBtn4" class="season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold glass text-mist hover:text-white transition">Season 4</button>
+          </div>
+        </div>
+
+        <!-- Season 1 Content (Foundations) -->
+        <div id="seasonContent1" class="season-panel hidden space-y-4">
+          <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-gold font-mono text-xs font-bold">S01 : E01</span>
+              <h4 class="text-lg font-bold text-white mt-1">The Algorithmic Genesis</h4>
+              <p class="text-mist text-xs sm:text-sm mt-1">Mastery of Data Structures, Algorithms, Complexity Analysis, and Low-Level Performance (C, C++, Python).</p>
+            </div>
+            <span class="text-xs font-mono text-smoke whitespace-nowrap">850+ Problems Solved</span>
+          </div>
+          <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-gold font-mono text-xs font-bold">S01 : E02</span>
+              <h4 class="text-lg font-bold text-white mt-1">Mathematical & Statistical Foundations</h4>
+              <p class="text-mist text-xs sm:text-sm mt-1">Linear algebra, multivariable calculus, probability theory, and optimization fundamentals for Machine Learning.</p>
+            </div>
+            <span class="text-xs font-mono text-smoke whitespace-nowrap">Academic Honors</span>
+          </div>
+        </div>
+
+        <!-- Season 2 Content (AI & Research - Default active) -->
+        <div id="seasonContent2" class="season-panel space-y-4">
+          <div class="glass p-5 rounded-xl border border-crimson/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-crimson font-mono text-xs font-bold">S02 : E01</span>
+              <h4 class="text-lg font-bold text-white mt-1">Enter Spatio-Temporal Graph Attention</h4>
+              <p class="text-mist text-xs sm:text-sm mt-1">Formulating graph attention (GATConv) with dynamic temporal edge decay and adaptive rewiring for non-Euclidean physical entity modeling.</p>
+            </div>
+            <span class="text-xs font-mono text-emerald whitespace-nowrap">Core Research</span>
+          </div>
+          <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-crimson font-mono text-xs font-bold">S02 : E02</span>
+              <h4 class="text-lg font-bold text-white mt-1">Hierarchical PPO & Uncertainty-Aware Rewards</h4>
+              <p class="text-mist text-xs sm:text-sm mt-1">Designing actor-critic reinforcement learning agents penalizing uncertainty to optimize multi-tiered decision policies.</p>
+            </div>
+            <span class="text-xs font-mono text-smoke whitespace-nowrap">PyTorch 2.0+</span>
+          </div>
+        </div>
+
+        <!-- Season 3 Content (Autonomous Systems) -->
+        <div id="seasonContent3" class="season-panel hidden space-y-4">
+          <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-cyan font-mono text-xs font-bold">S03 : E01</span>
+              <h4 class="text-lg font-bold text-white mt-1">Autonomous Multi-Agent Networks</h4>
+              <p class="text-mist text-xs sm:text-sm mt-1">Architecting agentic swarms with tool calling, persistent scratchpad memory, and dynamic consensus protocols.</p>
+            </div>
+            <span class="text-xs font-mono text-smoke whitespace-nowrap">LangChain & LLMs</span>
+          </div>
+          <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-cyan font-mono text-xs font-bold">S03 : E02</span>
+              <h4 class="text-lg font-bold text-white mt-1">Vector Search & Hybrid Retrieval (RAG)</h4>
+              <p class="text-mist text-xs sm:text-sm mt-1">Dense and sparse vector embeddings, semantic re-ranking, and low-latency knowledge base grounding.</p>
+            </div>
+            <span class="text-xs font-mono text-smoke whitespace-nowrap">ChromaDB & Pinecone</span>
+          </div>
+        </div>
+
+        <!-- Season 4 Content (Production & Scale) -->
+        <div id="seasonContent4" class="season-panel hidden space-y-4">
+          <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-emerald font-mono text-xs font-bold">S04 : E01</span>
+              <h4 class="text-lg font-bold text-white mt-1">Shipping AI Products to Production</h4>
+              <p class="text-mist text-xs sm:text-sm mt-1">Full-stack delivery: modern responsive interfaces, FastAPI backends, Docker Compose deployments, and cloud telemetry.</p>
+            </div>
+            <span class="text-xs font-mono text-smoke whitespace-nowrap">Docker & FastAPI</span>
+          </div>
+          <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-emerald font-mono text-xs font-bold">S04 : E02</span>
+              <h4 class="text-lg font-bold text-white mt-1">What's Next: Frontier Intelligence</h4>
+              <p class="text-mist text-xs sm:text-sm mt-1">Currently building next-gen multimodal reasoning engines and autonomous physical AI systems.</p>
+            </div>
+            <span class="text-xs font-mono text-crimson whitespace-nowrap">Now Streaming</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================== -->
+      <!-- SECTION: SKILLS MATRIX                               -->
+      <!-- ==================================================== -->
+      <section id="skills" class="py-16 gutter border-t border-white/5 relative">
+        <div class="mb-8">
+          <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">TECHNICAL INVENTORY</span>
+          <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
+            SKILLS MATRIX
+          </h2>
+          <p class="text-smoke text-sm mt-1">Periodic table of languages, frameworks, and system architectures.</p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 sm:gap-4">
+          <!-- Skill Tile 1 -->
+          <div class="glass p-4 rounded-xl border border-white/10 hover:border-crimson transition group">
+            <span class="text-[10px] font-mono text-crimson font-bold block mb-1">AI.01</span>
+            <span class="font-display text-2xl text-white group-hover:text-crimson transition">PyTorch</span>
+            <span class="text-[11px] text-smoke block mt-1">Deep Learning & GNNs</span>
+          </div>
+          <!-- Skill Tile 2 -->
+          <div class="glass p-4 rounded-xl border border-white/10 hover:border-crimson transition group">
+            <span class="text-[10px] font-mono text-crimson font-bold block mb-1">AI.02</span>
+            <span class="font-display text-2xl text-white group-hover:text-crimson transition">PPO / RL</span>
+            <span class="text-[11px] text-smoke block mt-1">Actor-Critic Policies</span>
+          </div>
+          <!-- Skill Tile 3 -->
+          <div class="glass p-4 rounded-xl border border-white/10 hover:border-cyan transition group">
+            <span class="text-[10px] font-mono text-cyan font-bold block mb-1">LG.01</span>
+            <span class="font-display text-2xl text-white group-hover:text-cyan transition">Python</span>
+            <span class="text-[11px] text-smoke block mt-1">Core & Scientific</span>
+          </div>
+          <!-- Skill Tile 4 -->
+          <div class="glass p-4 rounded-xl border border-white/10 hover:border-cyan transition group">
+            <span class="text-[10px] font-mono text-cyan font-bold block mb-1">LG.02</span>
+            <span class="font-display text-2xl text-white group-hover:text-cyan transition">C / C++</span>
+            <span class="text-[11px] text-smoke block mt-1">High Performance & DSA</span>
+          </div>
+          <!-- Skill Tile 5 -->
+          <div class="glass p-4 rounded-xl border border-white/10 hover:border-emerald transition group">
+            <span class="text-[10px] font-mono text-emerald font-bold block mb-1">AI.03</span>
+            <span class="font-display text-2xl text-white group-hover:text-emerald transition">STGAT</span>
+            <span class="text-[11px] text-smoke block mt-1">Graph Attention Nets</span>
+          </div>
+          <!-- Skill Tile 6 -->
+          <div class="glass p-4 rounded-xl border border-white/10 hover:border-emerald transition group">
+            <span class="text-[10px] font-mono text-emerald font-bold block mb-1">AI.04</span>
+            <span class="font-display text-2xl text-white group-hover:text-emerald transition">LLMs & RAG</span>
+            <span class="text-[11px] text-smoke block mt-1">Agents & Retrieval</span>
+          </div>
+          <!-- Skill Tile 7 -->
+          <div class="glass p-4 rounded-xl border border-white/10 hover:border-gold transition group">
+            <span class="text-[10px] font-mono text-gold font-bold block mb-1">BE.01</span>
+            <span class="font-display text-2xl text-white group-hover:text-gold transition">FastAPI</span>
+            <span class="text-[11px] text-smoke block mt-1">Async Microservices</span>
+          </div>
+          <!-- Skill Tile 8 -->
+          <div class="glass p-4 rounded-xl border border-white/10 hover:border-gold transition group">
+            <span class="text-[10px] font-mono text-gold font-bold block mb-1">BE.02</span>
+            <span class="font-display text-2xl text-white group-hover:text-gold transition">Docker</span>
+            <span class="text-[11px] text-smoke block mt-1">Containers & Compose</span>
+          </div>
+          <!-- Skill Tile 9 -->
+          <div class="glass p-4 rounded-xl border border-white/10 hover:border-purple-400 transition group">
+            <span class="text-[10px] font-mono text-purple-400 font-bold block mb-1">DB.01</span>
+            <span class="font-display text-2xl text-white group-hover:text-purple-400 transition">PostgreSQL</span>
+            <span class="text-[11px] text-smoke block mt-1">Relational & pgvector</span>
+          </div>
+          <!-- Skill Tile 10 -->
+          <div class="glass p-4 rounded-xl border border-white/10 hover:border-purple-400 transition group">
+            <span class="text-[10px] font-mono text-purple-400 font-bold block mb-1">DB.02</span>
+            <span class="font-display text-2xl text-white group-hover:text-purple-400 transition">Redis</span>
+            <span class="text-[11px] text-smoke block mt-1">In-Memory Caching</span>
+          </div>
+          <!-- Skill Tile 11 -->
+          <div class="glass p-4 rounded-xl border border-white/10 hover:border-white transition group">
+            <span class="text-[10px] font-mono text-mist font-bold block mb-1">FE.01</span>
+            <span class="font-display text-2xl text-white group-hover:text-crimson transition">Tailwind</span>
+            <span class="text-[11px] text-smoke block mt-1">Modern UI & React</span>
+          </div>
+          <!-- Skill Tile 12 -->
+          <div class="glass p-4 rounded-xl border border-white/10 hover:border-white transition group">
+            <span class="text-[10px] font-mono text-mist font-bold block mb-1">CL.01</span>
+            <span class="font-display text-2xl text-white group-hover:text-cyan transition">AWS Cloud</span>
+            <span class="text-[11px] text-smoke block mt-1">EC2, S3, Lambda & AI</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================== -->
+      <!-- SECTION: ACHIEVEMENTS & MILESTONES                   -->
+      <!-- ==================================================== -->
+      <section id="achievements" class="py-16 gutter border-t border-white/5 relative">
+        <div class="mb-8">
+          <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">HONORS & RECOGNITION</span>
+          <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
+            TOP MOMENTS & LAURELS
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="glass p-6 rounded-2xl border border-white/10 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-4">
+                <i data-lucide="award" class="w-5 h-5"></i>
+              </div>
+              <span class="text-gold font-mono text-xs font-bold uppercase">Research Milestone</span>
+              <h4 class="text-xl font-bold text-white mt-1">Novel STGAT + PPO Formulation</h4>
+              <p class="text-mist text-xs sm:text-sm mt-2">Engineered uncertainty-aware graph attention with hierarchical policy optimization for intelligent agricultural decision systems.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/5 text-xs font-mono text-smoke">PyTorch Research Paper</div>
+          </div>
+
+          <div class="glass p-6 rounded-2xl border border-white/10 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-crimson/10 border border-crimson/30 flex items-center justify-center text-crimson mb-4">
+                <i data-lucide="code" class="w-5 h-5"></i>
+              </div>
+              <span class="text-crimson font-mono text-xs font-bold uppercase">Algorithmic Excellence</span>
+              <h4 class="text-xl font-bold text-white mt-1">850+ Problems Solved</h4>
+              <p class="text-mist text-xs sm:text-sm mt-2">Ranked problem solver across LeetCode, CodeChef, and HackerRank. Deep mastery of graph algorithms, dynamic programming, and greedy optimization.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/5 text-xs font-mono text-smoke">DSA & Competitive Coding</div>
+          </div>
+
+          <div class="glass p-6 rounded-2xl border border-white/10 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-cyan/10 border border-cyan/30 flex items-center justify-center text-cyan mb-4">
+                <i data-lucide="cloud" class="w-5 h-5"></i>
+              </div>
+              <span class="text-cyan font-mono text-xs font-bold uppercase">Cloud & AI Credentials</span>
+              <h4 class="text-xl font-bold text-white mt-1">AWS Certified & Verified</h4>
+              <p class="text-mist text-xs sm:text-sm mt-2">Demonstrated expertise in cloud architecture, distributed systems, deep learning workloads, and database engineering.</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/5 text-xs font-mono text-smoke">Industry Certifications</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================== -->
+      <!-- SECTION: FINAL CTA / CONTACT (NETFLIX STYLE)         -->
+      <!-- ==================================================== -->
+      <section id="contact" class="py-24 gutter border-t border-white/5 relative text-center">
+        <div class="max-w-2xl mx-auto">
+          <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">READY TO BUILD?</span>
+          <h2 class="font-display text-5xl sm:text-7xl text-white tracking-wide mt-2 mb-4">
+            START STREAMING WITH GOWTHAM
+          </h2>
+          <p class="text-mist text-base sm:text-lg mb-8">
+            Ready to collaborate on cutting-edge AI/ML research, agentic architectures, or build high-impact production products?
+          </p>
+
+          <form onsubmit="handleContact(event)" class="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-lg mx-auto mb-8">
+            <input type="email" id="contactEmail" required placeholder="Enter your email address" class="w-full sm:w-auto flex-1 px-5 py-4 rounded-lg bg-ink2 border border-white/20 text-white placeholder-smoke focus:outline-none focus:border-crimson text-sm" />
+            <button type="submit" class="w-full sm:w-auto px-8 py-4 bg-crimson hover:bg-crimson2 text-white font-bold text-sm tracking-widest uppercase rounded-lg transition-all shadow-lg flex items-center justify-center gap-2">
+              <span>Connect</span>
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+          </form>
+
+          <div class="flex items-center justify-center gap-6 text-mist text-sm">
+            <a href="mailto:kgowtham1502@gmail.com" class="hover:text-white transition flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4 text-crimson"></i>
+              <span>kgowtham1502@gmail.com</span>
+            </a>
+            <span class="text-smoke">|</span>
+            <a href="https://github.com/Gowthamk1502-cyber" target="_blank" class="hover:text-white transition flex items-center gap-2">
+              <i data-lucide="github" class="w-4 h-4"></i>
+              <span>github.com/Gowthamk1502-cyber</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- End dynamicSectionsContainer -->
+
+    <!-- ====================================================== -->
+    <!-- FOOTER                                                 -->
+    <!-- ====================================================== -->
+    <footer class="py-10 gutter border-t border-white/5 text-xs text-smoke flex flex-col sm:flex-row items-center justify-between gap-4 font-mono">
+      <div>
+        <span>&copy; 2026 GOWTHAM K. ALL RIGHTS RESERVED. A GOWTHAM ORIGINAL.</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="hover:text-white transition flex items-center gap-1">
+          <span>Back to Top</span>
+          <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+        </button>
+        <button onclick="reopenIntro()" class="hover:text-crimson transition">Replay Intro</button>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- ======================================================== -->
+  <!-- 5. INTERACTIVE PRODUCT DEMO SIMULATOR MODAL              -->
+  <!-- ======================================================== -->
+  <div id="demoSimulatorModal" class="fixed inset-0 z-[250] bg-black/90 backdrop-blur-md flex items-center justify-center p-4 hidden">
+    <div class="glass max-w-2xl w-full rounded-2xl border border-white/15 p-6 sm:p-8 relative max-h-[90vh] overflow-y-auto">
+      <button onclick="closeDemoSimulator()" class="absolute top-5 right-5 text-mist hover:text-white p-2">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+
+      <div class="flex items-center gap-2 text-crimson font-mono text-xs font-bold uppercase tracking-wider mb-2">
+        <i data-lucide="terminal" class="w-4 h-4"></i>
+        <span>Interactive Live Simulation</span>
+      </div>
+      <h3 id="demoTitle" class="font-display text-3xl sm:text-4xl text-white mb-2">AgriVision AI STGAT Engine</h3>
+      <p id="demoDesc" class="text-mist text-xs sm:text-sm mb-6">
+        Run real-time Spatio-Temporal Graph inference and PPO policy decisions on sample sensor & vision feeds.
+      </p>
+
+      <!-- Simulation Controls -->
+      <div class="space-y-4 mb-6">
+        <div>
+          <label class="block text-xs font-mono text-smoke mb-1 uppercase">Select Batch Input Sample</label>
+          <select id="demoSampleSelect" onchange="updateDemoSample()" class="w-full bg-ink2 border border-white/20 rounded-lg p-2.5 text-sm text-bone focus:border-crimson focus:outline-none">
+            <option value="apples">Sample Batch A: High-density Apple Inventory (Storage Day 14)</option>
+            <option value="citrus">Sample Batch B: Citrus Transshipment (Varying Temperature)</option>
+            <option value="bananas">Sample Batch C: Accelerated Ethylene Dynamic (Critical Ripe)</option>
+          </select>
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between text-xs font-mono text-smoke mb-1">
+            <span>Graph Attention Risk Sensitivity (&alpha;)</span>
+            <span id="alphaVal" class="text-crimson font-bold">0.45</span>
+          </div>
+          <input type="range" min="0.1" max="0.9" step="0.05" value="0.45" oninput="document.getElementById('alphaVal').innerText = this.value" class="w-full accent-crimson cursor-pointer" />
+        </div>
+
+        <button onclick="runInferenceSimulation()" id="btnRunInference" class="w-full py-3 bg-crimson hover:bg-crimson2 text-white font-bold text-xs tracking-widest uppercase rounded-lg transition flex items-center justify-center gap-2">
+          <i data-lucide="cpu" class="w-4 h-4"></i>
+          <span>Execute STGAT + PPO Inference</span>
+        </button>
+      </div>
+
+      <!-- Live Terminal / Results Window -->
+      <div class="bg-black/80 rounded-xl p-4 font-mono text-xs border border-white/10">
+        <div class="flex items-center justify-between pb-2 mb-2 border-b border-white/10 text-smoke">
+          <span>Inference Output Log</span>
+          <span id="inferStatus" class="text-emerald">Ready</span>
+        </div>
+        <pre id="inferLogs" class="text-bone whitespace-pre-wrap leading-relaxed max-h-48 overflow-y-auto">Click "Execute STGAT + PPO Inference" to compute spatial graph embeddings and policy actions.</pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- 6. PROJECT DETAIL MODAL                                  -->
+  <!-- ======================================================== -->
+  <div id="projectModal" class="fixed inset-0 z-[250] bg-black/90 backdrop-blur-md flex items-center justify-center p-4 hidden">
+    <div class="glass max-w-3xl w-full rounded-2xl border border-white/15 p-6 sm:p-8 relative max-h-[90vh] overflow-y-auto">
+      <button onclick="closeProjectModal()" class="absolute top-5 right-5 text-mist hover:text-white p-2">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+
+      <span id="modalProjectCategory" class="text-crimson font-mono text-xs font-bold uppercase tracking-widest block mb-1">AI / ML ORIGINAL</span>
+      <h3 id="modalProjectTitle" class="font-display text-4xl sm:text-5xl text-white mb-4">Project Title</h3>
+      
+      <p id="modalProjectLogline" class="text-bone/90 text-sm sm:text-base leading-relaxed mb-6">
+        Detailed architecture summary.
+      </p>
+
+      <!-- Metrics Row -->
+      <div id="modalProjectMetrics" class="grid grid-cols-2 sm:grid-cols-4 gap-3 my-6 p-4 rounded-xl bg-black/50 border border-white/5 font-mono text-center">
+        <!-- Injected via JS -->
+      </div>
+
+      <!-- Key Innovations List -->
+      <div class="mb-6">
+        <h4 class="text-xs font-mono text-smoke uppercase tracking-wider mb-2">Novel Contributions & Architecture</h4>
+        <ul id="modalProjectFeatures" class="space-y-2 text-sm text-mist list-disc list-inside">
+          <!-- Injected via JS -->
+        </ul>
+      </div>
+
+      <!-- Stack -->
+      <div class="mb-8">
+        <h4 class="text-xs font-mono text-smoke uppercase tracking-wider mb-2">Tech Stack</h4>
+        <div id="modalProjectStack" class="flex flex-wrap gap-2 text-xs font-mono">
+          <!-- Injected via JS -->
+        </div>
+      </div>
+
+      <div class="flex items-center gap-4 pt-4 border-t border-white/10">
+        <a id="modalProjectGithub" href="https://github.com/Gowthamk1502-cyber" target="_blank" class="px-6 py-3 bg-crimson hover:bg-crimson2 text-white font-bold text-xs tracking-wider uppercase rounded-lg transition flex items-center gap-2">
+          <i data-lucide="github" class="w-4 h-4"></i>
+          <span>View GitHub Repository</span>
+        </a>
+        <button onclick="closeProjectModal()" class="px-6 py-3 glass hover:bg-white/15 text-mist hover:text-white text-xs tracking-wider uppercase rounded-lg transition">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- 7. PLAY INTRO / TRAILER SLIDESHOW MODAL                  -->
+  <!-- ======================================================== -->
+  <div id="introModal" class="fixed inset-0 z-[260] bg-black/95 backdrop-blur-xl flex items-center justify-center p-4 hidden">
+    <div class="max-w-3xl w-full text-center relative px-4">
+      <button onclick="closeIntroModal()" class="absolute top-[-40px] right-2 text-mist hover:text-white p-2">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+
+      <span id="slideKicker" class="text-crimson font-mono text-xs font-bold tracking-[0.25em] uppercase block mb-3">ACT I : THE VISION</span>
+      <h3 id="slideTitle" class="font-display text-5xl sm:text-7xl text-white mb-6">AI That Solves Real Physical Dynamics</h3>
+      <p id="slideBody" class="font-serif italic text-lg sm:text-2xl text-bone/90 max-w-xl mx-auto leading-relaxed mb-8">
+        "Bridging deep geometric neural networks with autonomous reinforcement learning."
+      </p>
+
+      <!-- Slide Dots / Progress -->
+      <div class="flex items-center justify-center gap-2 mb-8">
+        <span class="slide-dot w-8 h-1 rounded-full bg-crimson transition-all"></span>
+        <span class="slide-dot w-2 h-1 rounded-full bg-white/20 transition-all"></span>
+        <span class="slide-dot w-2 h-1 rounded-full bg-white/20 transition-all"></span>
+        <span class="slide-dot w-2 h-1 rounded-full bg-white/20 transition-all"></span>
+      </div>
+
+      <div class="flex items-center justify-center gap-4">
+        <button onclick="prevSlide()" class="p-3 glass hover:bg-white/10 rounded-full text-white">
+          <i data-lucide="chevron-left" class="w-5 h-5"></i>
+        </button>
+        <button onclick="nextSlide()" class="px-8 py-3 bg-crimson hover:bg-crimson2 text-white font-bold text-xs tracking-widest uppercase rounded-full transition flex items-center gap-2">
+          <span>Next Beat</span>
+          <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- 8. RESUME VIEWER MODAL                                   -->
+  <!-- ======================================================== -->
+  <div id="resumeModal" class="fixed inset-0 z-[250] bg-black/90 backdrop-blur-md flex items-center justify-center p-4 hidden">
+    <div class="glass max-w-4xl w-full rounded-2xl border border-white/15 p-6 sm:p-8 relative max-h-[92vh] overflow-y-auto">
+      <button onclick="closeResumeModal()" class="absolute top-5 right-5 text-mist hover:text-white p-2">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-6 mb-6 border-b border-white/10 gap-4">
+        <div>
+          <h3 class="font-display text-4xl text-white">GOWTHAM K</h3>
+          <p class="text-crimson font-mono text-xs uppercase tracking-wider mt-0.5">AI / ML Engineer & Product Architect</p>
+          <p class="text-smoke text-xs font-mono mt-1">kgowtham1502@gmail.com • github.com/Gowthamk1502-cyber</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <button onclick="window.print()" class="px-5 py-2.5 bg-crimson hover:bg-crimson2 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center gap-2">
+            <i data-lucide="printer" class="w-4 h-4"></i>
+            <span>Print / Save PDF</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Resume Sections -->
+      <div class="space-y-6 text-sm text-mist">
+        <div>
+          <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Executive Summary</h4>
+          <p class="leading-relaxed">
+            AI & Machine Learning Engineer specializing in Spatio-Temporal Graph Attention Networks (STGAT), Hierarchical Proximal Policy Optimization (PPO), and LLM-powered autonomous multi-agent systems. Proven experience in turning algorithmic models into high-throughput scalable microservices and products.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Core AI / ML Research & Engineering</h4>
+          <div class="space-y-3">
+            <div>
+              <div class="flex justify-between text-white font-semibold">
+                <span>Intelligent Spatio-Temporal Quality Management Framework</span>
+                <span class="text-xs font-mono text-smoke">2026</span>
+              </div>
+              <p class="text-xs text-mist mt-1">
+                Authored novel PyTorch architecture integrating ResNet18 spatial feature extraction, dynamic cosine-similarity graph rewiring, temporal edge decay, and uncertainty-aware PPO reinforcement learning.
+              </p>
+            </div>
+            <div>
+              <div class="flex justify-between text-white font-semibold">
+                <span>Autonomous Multi-Agent AI Workflow Engine</span>
+                <span class="text-xs font-mono text-smoke">2026</span>
+              </div>
+              <p class="text-xs text-mist mt-1">
+                Built distributed agentic pipelines using LangChain, ChromaDB vector RAG, and FastAPI with sub-120ms orchestration latency.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Technical Skills</h4>
+          <p class="text-xs leading-relaxed">
+            <strong class="text-white">AI & ML:</strong> PyTorch, STGAT, PPO, Deep RL, Computer Vision, Transformers, Hugging Face, LangChain, NumPy, Pandas, Scikit-learn.<br />
+            <strong class="text-white">Backend & Systems:</strong> Python, C++, FastAPI, Docker, Docker Compose, Redis, PostgreSQL, Git, Linux, REST APIs.<br />
+            <strong class="text-white">Cloud & DevOps:</strong> AWS (EC2, S3, IAM), ONNX Runtime, TensorRT, Microservice Architecture.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- JAVASCRIPT: LOGIC, PROFILES, AUDIO FX, & DEMOS          -->
+  <!-- ======================================================== -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // State Variables
+    let audioEnabled = true;
+    let audioCtx = null;
+    let currentProfile = 'gowtham';
+    let currentSlide = 0;
+
+    // Project Data Store
+    const projectsData = {
+      stgat: {
+        category: 'AI / ML RESEARCH ORIGINAL',
+        title: 'Uncertainty-Aware STGAT with Hierarchical PPO',
+        logline: 'An end-to-end framework integrating Spatio-Temporal Graph Attention Networks with Hierarchical Proximal Policy Optimization (PPO) for real-time agricultural quality management under sensor and prediction uncertainty.',
+        metrics: [
+          { val: '98.4%', label: 'Prediction Accuracy' },
+          { val: '-35%', label: 'Waste Reduction' },
+          { val: '<45ms', label: 'Inference Latency' },
+          { val: 'PPO', label: 'Actor-Critic Policy' }
+        ],
+        features: [
+          'Pretrained ResNet18 feature extraction combined with physical environmental sensor fusion.',
+          'Adaptive Graph Rewiring: fruit nodes dynamically connected based on cosine-similarity thresholds.',
+          'Uncertainty-Aware STGAT: Spatio-Temporal Graph Attention (GATConv) + LSTM predicting quality and probabilistic uncertainty.',
+          'Hierarchical PPO with novel Risk-Aware Reward: R = Profit - \u03b1\u2022Uncertainty - \u03b2\u2022Waste.'
+        ],
+        stack: ['PyTorch 2.0+', 'GATConv', 'LSTM', 'ResNet18', 'PPO RL', 'FastAPI'],
+        github: 'https://github.com/Gowthamk1502-cyber'
+      },
+      agent: {
+        category: 'AUTONOMOUS SYSTEMS ORIGINAL',
+        title: 'Autonomous Multi-Agent Intelligence Mesh',
+        logline: 'A robust multi-agent orchestration architecture where specialized AI subagents (Researcher, Code Synthesizer, Verifier) collaborate asynchronously with scratchpad memory and self-healing error recovery.',
+        metrics: [
+          { val: '12+', label: 'Specialized Agents' },
+          { val: '0%', label: 'Infinite Loop Stalls' },
+          { val: '<120ms', label: 'Message Dispatch' },
+          { val: '100%', label: 'Tool Coverage' }
+        ],
+        features: [
+          'Dynamic task decomposition into dependency-resolved parallel execution stages.',
+          'Persistent Vector Memory using dense-sparse hybrid vector index for long-context recall.',
+          'Self-critique loop ensuring code and factual correctness before presenting output.',
+          'Interactive WebSockets-based live execution streaming for human oversight.'
+        ],
+        stack: ['Python', 'LangChain', 'ChromaDB', 'FastAPI', 'WebSockets', 'Docker'],
+        github: 'https://github.com/Gowthamk1502-cyber'
+      },
+      production: {
+        category: 'SYSTEMS & MLOPS ORIGINAL',
+        title: 'Distributed Neural Inference & Caching Gateway',
+        logline: 'Enterprise-grade inference reverse proxy and embedding caching cluster built for high-concurrency deep learning model serving with sub-millisecond cache lookups.',
+        metrics: [
+          { val: '3x', label: 'Throughput Under Load' },
+          { val: '99.9%', label: 'Service Uptime' },
+          { val: '70%', label: 'Deployment Reduction' },
+          { val: 'Sub-40ms', label: 'P95 Latency' }
+        ],
+        features: [
+          'Dynamic request batching for GPU inference maximizing matrix multiplication efficiency.',
+          'Semantic Redis cache preventing redundant LLM calls on similar user queries.',
+          'One-command Docker Compose deployment ready for cloud scalability.',
+          'Full Prometheus metrics telemetry and Grafana operational dashboard.'
+        ],
+        stack: ['Docker Compose', 'Redis', 'PostgreSQL', 'Python', 'FastAPI', 'AWS'],
+        github: 'https://github.com/Gowthamk1502-cyber'
+      },
+      dsa: {
+        category: 'ALGORITHMS ORIGINAL',
+        title: 'Algorithmic Mastery & Problem Solving',
+        logline: 'Over 850 solved problems in competitive programming and computer science theory, covering advanced Graph Theory, Dynamic Programming, Segment Trees, and Disjoint Set Unions.',
+        metrics: [
+          { val: '850+', label: 'Problems Solved' },
+          { val: '350+', label: 'LeetCode' },
+          { val: '300+', label: 'GeeksforGeeks' },
+          { val: '5-Star', label: 'HackerRank Badges' }
+        ],
+        features: [
+          'Top tier performance in time and memory complexity optimization.',
+          'Extensive algorithmic coverage in C, C++, and Python.',
+          'Winner / Semi-Finalist in national engineering coding hackathons.'
+        ],
+        stack: ['C++', 'Python', 'Algorithms', 'Data Structures', 'Dynamic Programming'],
+        github: 'https://github.com/Gowthamk1502-cyber'
+      }
+    };
+
+    // Trailer Slides Data
+    const slides = [
+      {
+        kicker: 'ACT I : THE VISION',
+        title: 'AI That Solves Real Physical Dynamics',
+        body: '"Bridging deep geometric neural networks with autonomous reinforcement learning."'
+      },
+      {
+        kicker: 'ACT II : CORE RESEARCH',
+        title: 'Spatio-Temporal Graph Attention',
+        body: '"Modeling dynamic entity relationships through adaptive rewiring and uncertainty quantification."'
+      },
+      {
+        kicker: 'ACT III : PRODUCTS & SCALE',
+        title: 'From Mathematics to Production',
+        body: '"Shipping autonomous agents, high-throughput inference engines, and intuitive SaaS products."'
+      },
+      {
+        kicker: 'ACT IV : WHAT\'S NEXT',
+        title: 'Frontier Intelligence Ready to Stream',
+        body: '"Let\'s build the next generation of intelligent software together."'
+      }
+    ];
+
+    // ========================================================
+    // WEB AUDIO SYNTHESIZER FOR NETFLIX "TA-DUM" SOUND
+    // ========================================================
+    function playTaDumSound() {
+      if (!audioEnabled) return;
+      try {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContext) return;
+        if (!audioCtx) audioCtx = new AudioContext();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+
+        const now = audioCtx.currentTime;
+
+        // 1. Low fundamental thud / celli chord (D2 -> D1)
+        const osc1 = audioCtx.createOscillator();
+        const osc2 = audioCtx.createOscillator();
+        const gain1 = audioCtx.createGain();
+
+        osc1.type = 'sawtooth';
+        osc2.type = 'sine';
+
+        osc1.frequency.setValueAtTime(73.42, now); // D2
+        osc1.frequency.exponentialRampToValueAtTime(36.71, now + 1.6); // D1
+
+        osc2.frequency.setValueAtTime(146.83, now); // D3
+        osc2.frequency.exponentialRampToValueAtTime(73.42, now + 1.8);
+
+        gain1.gain.setValueAtTime(0.001, now);
+        gain1.gain.linearRampToValueAtTime(0.7, now + 0.15);
+        gain1.gain.exponentialRampToValueAtTime(0.0001, now + 2.2);
+
+        // Lowpass filter for cinematic warmth
+        const filter = audioCtx.createBiquadFilter();
+        filter.type = 'lowpass';
+        filter.frequency.setValueAtTime(250, now);
+        filter.frequency.linearRampToValueAtTime(600, now + 0.3);
+        filter.frequency.exponentialRampToValueAtTime(100, now + 2.0);
+
+        osc1.connect(filter);
+        osc2.connect(filter);
+        filter.connect(gain1);
+        gain1.connect(audioCtx.destination);
+
+        osc1.start(now);
+        osc2.start(now);
+        osc1.stop(now + 2.3);
+        osc2.stop(now + 2.3);
+
+        // 2. High harmonic percussive metallic transient
+        const oscHigh = audioCtx.createOscillator();
+        const gainHigh = audioCtx.createGain();
+        oscHigh.type = 'triangle';
+        oscHigh.frequency.setValueAtTime(587.33, now); // D5
+        oscHigh.frequency.exponentialRampToValueAtTime(293.66, now + 0.8);
+
+        gainHigh.gain.setValueAtTime(0.001, now);
+        gainHigh.gain.linearRampToValueAtTime(0.25, now + 0.05);
+        gainHigh.gain.exponentialRampToValueAtTime(0.0001, now + 1.2);
+
+        oscHigh.connect(gainHigh);
+        gainHigh.connect(audioCtx.destination);
+        oscHigh.start(now);
+        oscHigh.stop(now + 1.3);
+      } catch (e) {
+        console.warn('Audio playback error:', e);
+      }
+    }
+
+    function toggleAudio() {
+      audioEnabled = !audioEnabled;
+      const icon = document.getElementById('audioIcon');
+      if (audioEnabled) {
+        icon.setAttribute('data-lucide', 'volume-2');
+        icon.classList.remove('text-smoke');
+        icon.classList.add('text-crimson');
+        showToast('Sound Effects Enabled');
+      } else {
+        icon.setAttribute('data-lucide', 'volume-x');
+        icon.classList.remove('text-crimson');
+        icon.classList.add('text-smoke');
+        showToast('Sound Effects Muted');
+      }
+      lucide.createIcons();
+    }
+
+    // ========================================================
+    // OPENING SEQUENCE ORCHESTRATION
+    // ========================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      // Timeline beats for opening sequence
+      setTimeout(() => {
+        document.getElementById('introStudio').classList.remove('opacity-0', 'scale-95');
+      }, 400);
+
+      setTimeout(() => {
+        document.getElementById('introTitle').classList.remove('opacity-0', 'scale-90');
+      }, 1600);
+
+      setTimeout(() => {
+        document.getElementById('introTagline').classList.remove('opacity-0', 'translate-y-4');
+      }, 2600);
+
+      setTimeout(() => {
+        document.getElementById('introActions').classList.remove('opacity-0', 'translate-y-4');
+        document.getElementById('letterboxTop').classList.add('-translate-y-full');
+        document.getElementById('letterboxBottom').classList.add('translate-y-full');
+      }, 3400);
+
+      // Check if user previously picked a profile
+      const stored = localStorage.getItem('gowtham_series_profile');
+      if (stored) {
+        currentProfile = stored;
+      }
+    });
+
+    function enterSeries(skipSound) {
+      if (!skipSound) {
+        playTaDumSound();
+      }
+      const opening = document.getElementById('openingSequence');
+      opening.classList.add('opacity-0', 'pointer-events-none');
+      
+      setTimeout(() => {
+        opening.classList.add('hidden');
+        // Show Profile Selector
+        document.getElementById('profileSelector').classList.remove('hidden');
+      }, 700);
+    }
+
+    function reopenIntro() {
+      const opening = document.getElementById('openingSequence');
+      opening.classList.remove('hidden', 'opacity-0', 'pointer-events-none');
+      document.getElementById('mainContent').classList.add('opacity-0');
+      document.getElementById('profileSelector').classList.add('hidden');
+    }
+
+    // ========================================================
+    // PROFILE SELECTION & DYNAMIC LAYOUT
+    // ========================================================
+    function openProfileSelector() {
+      document.getElementById('profileSelector').classList.remove('hidden');
+    }
+
+    function selectProfile(profileId) {
+      currentProfile = profileId;
+      localStorage.setItem('gowtham_series_profile', profileId);
+
+      // Hide selector, reveal main
+      document.getElementById('profileSelector').classList.add('hidden');
+      document.getElementById('mainContent').classList.remove('opacity-0');
+
+      // Update Nav Avatar & Label
+      const navAvatar = document.getElementById('navAvatarBox');
+      const navName = document.getElementById('navProfileName');
+      const cwLabel = document.getElementById('cwProfileLabel');
+
+      if (profileId === 'gowtham') {
+        navAvatar.innerText = 'GK';
+        navAvatar.className = 'w-7 h-7 rounded bg-crimson flex items-center justify-center font-display text-sm font-bold text-white';
+        navName.innerText = 'Gowtham';
+        cwLabel.innerText = 'GOWTHAM';
+        showToast('Now streaming as Gowtham — Director\'s Narrative Cut');
+      } else if (profileId === 'recruiter') {
+        navAvatar.innerText = 'R';
+        navAvatar.className = 'w-7 h-7 rounded bg-cyan-700 flex items-center justify-center font-display text-sm font-bold text-white';
+        navName.innerText = 'Recruiter';
+        cwLabel.innerText = 'RECRUITER';
+        showToast('Now streaming as Recruiter — Resume & Core Skills First');
+      } else if (profileId === 'researcher') {
+        navAvatar.innerText = '\u03bb';
+        navAvatar.className = 'w-7 h-7 rounded bg-emerald-700 flex items-center justify-center font-display text-sm font-bold text-white';
+        navName.innerText = 'Researcher';
+        cwLabel.innerText = 'AI RESEARCHER';
+        showToast('Now streaming as AI Researcher — Graph Nets & RL First');
+      } else if (profileId === 'product') {
+        navAvatar.innerText = 'P';
+        navAvatar.className = 'w-7 h-7 rounded bg-amber-700 flex items-center justify-center font-display text-sm font-bold text-white';
+        navName.innerText = 'Product Leader';
+        cwLabel.innerText = 'PRODUCT LEADER';
+        showToast('Now streaming as Product Leader — Live Products & Demos First');
+      }
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // ========================================================
+    // TOAST NOTIFICATIONS
+    // ========================================================
+    let toastTimeout = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMsg').innerText = msg;
+      toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+      }, 3500);
+    }
+
+    // ========================================================
+    // PRODUCT FILTER TABS
+    // ========================================================
+    function filterProducts(category) {
+      const items = document.querySelectorAll('.product-item');
+      const buttons = document.querySelectorAll('.prod-filter-btn');
+
+      buttons.forEach(btn => {
+        if (btn.getAttribute('data-filter') === category) {
+          btn.className = 'prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium bg-crimson text-white transition';
+        } else {
+          btn.className = 'prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium glass text-mist hover:text-white transition';
+        }
+      });
+
+      items.forEach(item => {
+        if (category === 'all' || item.getAttribute('data-category') === category) {
+          item.style.display = 'flex';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    // ========================================================
+    // SEASONS SWITCHER
+    // ========================================================
+    function showSeason(num) {
+      for (let i = 1; i <= 4; i++) {
+        const btn = document.getElementById(`seasonBtn${i}`);
+        const content = document.getElementById(`seasonContent${i}`);
+        if (i === num) {
+          btn.className = 'season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold bg-crimson text-white transition';
+          content.classList.remove('hidden');
+        } else {
+          btn.className = 'season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold glass text-mist hover:text-white transition';
+          content.classList.add('hidden');
+        }
+      }
+    }
+
+    // ========================================================
+    // PROJECT DETAIL MODAL
+    // ========================================================
+    function openProjectModal(key) {
+      const data = projectsData[key];
+      if (!data) return;
+
+      document.getElementById('modalProjectCategory').innerText = data.category;
+      document.getElementById('modalProjectTitle').innerText = data.title;
+      document.getElementById('modalProjectLogline').innerText = data.logline;
+      document.getElementById('modalProjectGithub').href = data.github;
+
+      // Metrics
+      const metricsBox = document.getElementById('modalProjectMetrics');
+      metricsBox.innerHTML = data.metrics.map(m => `
+        <div>
+          <span class="block text-crimson font-bold text-base sm:text-lg">${m.val}</span>
+          <span class="text-[10px] text-smoke uppercase">${m.label}</span>
+        </div>
+      `).join('');
+
+      // Features
+      const featuresBox = document.getElementById('modalProjectFeatures');
+      featuresBox.innerHTML = data.features.map(f => `<li>${f}</li>`).join('');
+
+      // Stack
+      const stackBox = document.getElementById('modalProjectStack');
+      stackBox.innerHTML = data.stack.map(s => `
+        <span class="px-2.5 py-1 rounded bg-white/10 text-bone">${s}</span>
+      `).join('');
+
+      document.getElementById('projectModal').classList.remove('hidden');
+    }
+
+    function closeProjectModal() {
+      document.getElementById('projectModal').classList.add('hidden');
+    }
+
+    // ========================================================
+    // INTERACTIVE PRODUCT DEMO SIMULATOR
+    // ========================================================
+    function openDemoSimulator(productKey) {
+      const modal = document.getElementById('demoSimulatorModal');
+      const title = document.getElementById('demoTitle');
+      const desc = document.getElementById('demoDesc');
+      const logs = document.getElementById('inferLogs');
+
+      if (productKey === 'agrivision') {
+        title.innerText = 'AgriVision AI: STGAT + PPO Simulator';
+        desc.innerText = 'Real-time Spatio-Temporal Graph Attention Network predicting entity decay and policy actions under uncertainty.';
+        logs.innerText = 'Simulator ready. Select batch input and click "Execute STGAT + PPO Inference".';
+      } else if (productKey === 'omniagent') {
+        title.innerText = 'OmniAgent Studio Simulator';
+        desc.innerText = 'Simulate asynchronous agent tool execution and consensus synthesis.';
+        logs.innerText = 'Agent swarm standing by. Ready to execute.';
+      } else if (productKey === 'deepguard') {
+        title.innerText = 'DeepGuard ML Guardrail Probe';
+        desc.innerText = 'Test real-time toxicity, PII redaction, and hallucination boundary detection.';
+        logs.innerText = 'Guardrail API active on localhost:8000/v1/guard.';
+      }
+
+      modal.classList.remove('hidden');
+    }
+
+    function closeDemoSimulator() {
+      document.getElementById('demoSimulatorModal').classList.add('hidden');
+    }
+
+    function updateDemoSample() {
+      document.getElementById('inferLogs').innerText = `Batch updated to: ${document.getElementById('demoSampleSelect').value}. Ready to infer.`;
+    }
+
+    function runInferenceSimulation() {
+      const status = document.getElementById('inferStatus');
+      const logs = document.getElementById('inferLogs');
+      const btn = document.getElementById('btnRunInference');
+      const alpha = document.getElementById('alphaVal').innerText;
+
+      status.innerText = 'Running GNN Forward Pass...';
+      status.className = 'text-gold animate-pulse';
+      btn.disabled = true;
+
+      logs.innerText = `[INFO] Initializing Spatio-Temporal Graph with 64 nodes...\n[INFO] Computing feature cosine similarity matrix...\n[INFO] Temporal edge decay factor applied: \u03bb = 0.92\n[INFO] Running GATConv layer (in_channels=512, heads=4)...`;
+
+      setTimeout(() => {
+        logs.innerText += `\n[INFO] LSTM temporal aggregator hidden state updated.\n[INFO] Evaluating Uncertainty Quantification head (\u03c3 = 0.042)...`;
+      }, 400);
+
+      setTimeout(() => {
+        logs.innerText += `\n[INFO] PPO Policy Actor-Critic evaluated with \u03b1 = ${alpha}.\n\n================ RESULT ================\nQuality Rating: 94.8% (Grade A - Prime)\nPredicted Days to Spoilage: 18.4 days\nUncertainty Score: 0.038 (Low Risk)\nPPO Optimal Action: [STORE_AT_4C_PRESERVE]\nReward Expected: +14.62 (Waste minimized)`;
+        status.innerText = 'Inference Complete (38ms)';
+        status.className = 'text-emerald';
+        btn.disabled = false;
+      }, 900);
+    }
+
+    // ========================================================
+    // INTRO SLIDESHOW MODAL
+    // ========================================================
+    function openIntroModal() {
+      currentSlide = 0;
+      updateSlide();
+      document.getElementById('introModal').classList.remove('hidden');
+    }
+
+    function closeIntroModal() {
+      document.getElementById('introModal').classList.add('hidden');
+    }
+
+    function updateSlide() {
+      const s = slides[currentSlide];
+      document.getElementById('slideKicker').innerText = s.kicker;
+      document.getElementById('slideTitle').innerText = s.title;
+      document.getElementById('slideBody').innerText = s.body;
+
+      const dots = document.querySelectorAll('.slide-dot');
+      dots.forEach((dot, idx) => {
+        if (idx === currentSlide) {
+          dot.className = 'slide-dot w-8 h-1 rounded-full bg-crimson transition-all';
+        } else {
+          dot.className = 'slide-dot w-2 h-1 rounded-full bg-white/20 transition-all';
+        }
+      });
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      updateSlide();
+    }
+
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      updateSlide();
+    }
+
+    // ========================================================
+    // RESUME MODAL
+    // ========================================================
+    function openResumeModal() {
+      document.getElementById('resumeModal').classList.remove('hidden');
+    }
+
+    function closeResumeModal() {
+      document.getElementById('resumeModal').classList.add('hidden');
+    }
+
+    // ========================================================
+    // CONTACT FORM
+    // ========================================================
+    function handleContact(e) {
+      e.preventDefault();
+      const email = document.getElementById('contactEmail').value;
+      if (!email) return;
+      window.location.href = `mailto:kgowtham1502@gmail.com?subject=Inquiry from Portfolio Series&body=Hi Gowtham,%0D%0A%0D%0AMy email is ${encodeURIComponent(email)}. I would love to connect with you regarding...`;
+      showToast('Opening your email client to reach Gowtham!');
+      document.getElementById('contactEmail').value = '';
+    }
+
+    // ========================================================
+    // MOBILE MENU
+    // ========================================================
+    let mobileOpen = false;
+    function toggleMobileMenu() {
+      mobileOpen = !mobileOpen;
+      const drawer = document.getElementById('mobileDrawer');
+      if (mobileOpen) {
+        drawer.classList.remove('opacity-0', 'pointer-events-none');
+        drawer.classList.add('opacity-100');
+      } else {
+        drawer.classList.add('opacity-0', 'pointer-events-none');
+        drawer.classList.remove('opacity-100');
+      }
+    }
+
+    // ========================================================
+    // CUSTOM CURSOR
+    // ========================================================
+    const dot = document.getElementById('cursorDot');
+    const ring = document.getElementById('cursorRing');
+
+    window.addEventListener('mousemove', (e) => {
+      dot.style.left = `${e.clientX}px`;
+      dot.style.top = `${e.clientY}px`;
+      ring.style.left = `${e.clientX}px`;
+      ring.style.top = `${e.clientY}px`;
+    });
+
+    // Enlarge cursor on interactive links
+    document.querySelectorAll('a, button, input, select, .poster-card').forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        ring.style.width = '48px';
+        ring.style.height = '48px';
+        ring.style.borderColor = '#ff3d5a';
+      });
+      el.addEventListener('mouseleave', () => {
+        ring.style.width = '32px';
+        ring.style.height = '32px';
+        ring.style.borderColor = 'rgba(229, 9, 20, 0.5)';
+      });
+    });
+
+    // Keyboard Shortcuts
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const opening = document.getElementById('openingSequence');
+        if (!opening.classList.contains('hidden')) {
+          enterSeries(true);
+        } else {
+          closeProjectModal();
+          closeDemoSimulator();
+          closeIntroModal();
+          closeResumeModal();
+          document.getElementById('profileSelector').classList.add('hidden');
+        }
+      }
+    });
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('mainNav');
+      if (window.scrollY > 50) {
+        nav.classList.add('bg-ink/90', 'backdrop-blur-md', 'shadow-2xl', 'border-b', 'border-white/5');
+      } else {
+        nav.classList.remove('bg-ink/90', 'backdrop-blur-md', 'shadow-2xl', 'border-b', 'border-white/5');
+      }
+    });
+  </script>
+</body>
 </html>

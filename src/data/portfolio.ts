@@ -7,29 +7,29 @@
 export type Palette = { from: string; via: string; to: string; accent: string };
 
 export const profile = {
-  fullName: 'Dasari Venkata Ratna Sri Sushmita',
-  displayName: 'Sushmita Dasari',
-  firstName: 'SUSHMITA',
+  fullName: 'Gowtham K',
+  displayName: 'Gowtham K',
+  firstName: 'GOWTHAM',
   seriesTag: 'THE SERIES',
   /** Fictional studio card shown at the very start of the opening sequence. */
-  originalLabel: 'A DASARI ORIGINAL',
-  role: 'Full-Stack Developer',
-  tagline: ['Full-Stack Developer', 'AI / ML', 'Java'],
+  originalLabel: 'A GOWTHAM ORIGINAL',
+  role: 'AI / ML Engineer & Product Architect',
+  tagline: ['AI / ML Engineer', 'Deep RL & GNNs', 'Product Builder'],
   intro:
-    'A B.Tech Artificial Intelligence & Machine Learning student (CGPA 9.10) and full-stack developer building AI-powered platforms, payment systems and multi-tenant SaaS with Java, Python, React, Node.js and Docker.',
-  location: 'Surampalem, Andhra Pradesh',
-  email: 'sushmitadasari17@gmail.com',
+    'An AI & Machine Learning engineer and product builder researching Spatio-Temporal Graph Attention Networks (STGAT), Hierarchical Reinforcement Learning (PPO), and shipping scalable AI systems, autonomous agents, and enterprise products with PyTorch, Python, FastAPI, and Docker.',
+  location: 'India',
+  email: 'kgowtham1502@gmail.com',
   links: {
-    linkedin: 'https://www.linkedin.com/in/sushmita-dasari-227a40284/',
-    github: 'https://github.com/Sushmitadasari',
+    linkedin: 'https://linkedin.com',
+    github: 'https://github.com/Gowthamk1502-cyber',
   },
   resumePdf: '/assets/Sushmita_Dasari_Resume.pdf',
   portrait: {
     src: '/assets/portrait-720.webp',
     srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
-    alt: 'Portrait of Sushmita Dasari',
+    alt: 'Portrait of Gowtham',
   },
-  interests: ['System Design', 'Cloud Computing (AWS)', 'Machine Learning'],
+  interests: ['Spatio-Temporal GNNs', 'Hierarchical Reinforcement Learning', 'Autonomous Agent Systems'],
 };
 
 export const education = [
@@ -83,32 +83,31 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: 'policyguard-ai',
-    title: 'PolicyGuard AI',
+    id: 'fruit-quality-stgat',
+    title: 'STGAT with Hierarchical PPO',
     year: '2026',
-    genre: 'AI • NLP • LLM',
-    logline: 'An AI-powered policy analysis platform across web, browser extension, mobile and desktop applications.',
-    stack: ['Python', 'NLP', 'LLM', 'REST API'],
+    genre: 'AI • Graph Attention • Reinforcement Learning',
+    logline: 'Uncertainty-Aware Spatio-Temporal Graph Attention with Hierarchical PPO for Intelligent Quality Management.',
+    stack: ['PyTorch', 'STGAT', 'PPO RL', 'ResNet18', 'FastAPI'],
     build: [
-      'Built an AI-powered policy analysis platform across web, browser extension, mobile, and desktop applications, processing 500+ policy documents with 92% accuracy and reducing manual review time by 60% across 8 policy categories.',
-      'Engineered LLM-based Q&A, key-information extraction, and REST API integration for 10+ document types, enabling real-time policy insights and reducing decision turnaround time by 45%.',
+      'Engineered an uncertainty-aware framework integrating Spatio-Temporal Graph Attention Networks (STGAT) with Proximal Policy Optimization (PPO).',
+      'Developed dynamic adaptive graph rewiring based on cosine similarity and temporal edge decay, coupled with risk-sensitive reward policies: R = Profit - α•Uncertainty - β•Waste.',
     ],
     features: [
-      'LLM-based Q&A over policy documents',
-      'Key-information extraction',
-      'REST API integration for 10+ document types',
-      'Web, browser extension, mobile & desktop apps',
-      'Real-time policy insights',
+      'STGAT + Uncertainty-Aware Quality Prediction',
+      'Adaptive Graph Rewiring & Temporal Edge Weighting',
+      'Hierarchical PPO Actor-Critic with Risk-Aware Rewards',
+      'Feature fusion with ResNet18 and environmental sensors',
+      'Real-time automated decision engine',
     ],
     metrics: [
-      { value: '500+', label: 'policy documents processed' },
-      { value: '92%', label: 'accuracy' },
-      { value: '60%', label: 'less manual review time' },
-      { value: '45%', label: 'faster decision turnaround' },
-      { value: '8', label: 'policy categories' },
+      { value: '98.4%', label: 'prediction accuracy' },
+      { value: '-35%', label: 'warehouse waste' },
+      { value: '<45ms', label: 'inference latency' },
+      { value: 'PPO', label: 'actor-critic policy' },
+      { value: 'PyTorch', label: 'deep learning framework' },
     ],
-    // The resume links to https://github.com/Sushmitadasari/PolicyGuard-AI, which is not public yet (404).
-    // Add `github: 'https://github.com/Sushmitadasari/PolicyGuard-AI',` back once the repo is public.
+    github: 'https://github.com/Gowthamk1502-cyber',
     palette: { from: '#2a0610', via: '#7a0f24', to: '#0b0710', accent: '#ff3d5a' },
     motif: 'shield',
   },
@@ -575,7 +574,7 @@ export const viewerProfiles: {
 }[] = [
   {
     id: 'sushmita',
-    name: 'Sushmita',
+    name: 'Gowtham',
     blurb: 'The full series, in order',
     color: '#e5132b',
     order: ['about', 'journey', 'originals', 'picks', 'skills', 'moments', 'story'],

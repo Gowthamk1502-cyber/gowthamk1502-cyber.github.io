@@ -44,9 +44,9 @@ export default function Hero({ onPlay, onResume, profileId }: { onPlay: () => vo
   ];
 
   const floating = [
-    { text: education[0].score, sub: 'B.Tech AI & ML', pos: 'left-[2%] top-[30%]', depth: 1 },
-    { text: `${achievements[0].title}`, sub: achievements[0].org, pos: 'right-[0%] top-[18%]', depth: -1 },
-    { text: 'Java · React · Node.js', sub: 'Primary stack', pos: 'right-[4%] bottom-[24%]', depth: 0.6 },
+    { text: 'AI & ML', sub: 'Research & Engineering', pos: 'left-[2%] top-[30%]', depth: 1 },
+    { text: 'STGAT + PPO', sub: 'Graph Attention & RL', pos: 'right-[0%] top-[18%]', depth: -1 },
+    { text: 'PyTorch · Python · FastAPI', sub: 'Primary AI stack', pos: 'right-[4%] bottom-[24%]', depth: 0.6 },
   ];
 
   return (
