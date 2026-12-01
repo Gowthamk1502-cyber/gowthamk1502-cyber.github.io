@@ -37,16 +37,16 @@ export default function Hero({ onPlay, onResume, profileId }: { onPlay: () => vo
   const glowX = useTransform(px, [-1, 1], ['-6%', '6%']);
 
   const meta = [
-    education[0].period.split(' – ')[0].split(' ')[1] + ' – Present',
-    'B.Tech AI & ML',
-    `${projects.length} Originals`,
-    `${certifications.length} Certifications`,
+    experience[0].period,
+    'ML Engineer',
+    `${projects.length} AI Suites`,
+    'Vision · RL · STGAT',
   ];
 
   const floating = [
-    { text: 'AI & ML', sub: 'Research & Engineering', pos: 'left-[2%] top-[30%]', depth: 1 },
-    { text: 'STGAT + PPO', sub: 'Graph Attention & RL', pos: 'right-[0%] top-[18%]', depth: -1 },
-    { text: 'PyTorch · Python · FastAPI', sub: 'Primary AI stack', pos: 'right-[4%] bottom-[24%]', depth: 0.6 },
+    { text: '2 Years ML', sub: experience[0].company, pos: 'left-[2%] top-[30%]', depth: 1 },
+    { text: 'Vision & Deep RL', sub: 'Swin · PVT · PPO · STGAT', pos: 'right-[0%] top-[18%]', depth: -1 },
+    { text: 'Python · PyTorch · TF', sub: 'Primary ML stack', pos: 'right-[4%] bottom-[24%]', depth: 0.6 },
   ];
 
   return (

@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Gowtham — The Series | AI/ML Engineer & Product Architect</title>
-  <meta name="description" content="Gowtham K — AI/ML Engineer, Deep Reinforcement Learning Researcher, and Product Builder. A cinematic, streaming-inspired portfolio." />
+  <title>Gowtham K — The Series | ML Engineer & AI Product Builder</title>
+  <meta name="description" content="Gowtham K — Machine Learning Engineer specializing in Computer Vision, Vision Transformers, Deep Reinforcement Learning (PPO/DDQN), Healthcare AI, and Graph Attention (STGAT)." />
   <meta name="theme-color" content="#07070a" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Gowtham — The Series" />
-  <meta property="og:description" content="AI/ML Engineer • Deep RL & GNNs • Product Builder. Every project is an Original." />
+  <meta property="og:title" content="Gowtham K — The Series" />
+  <meta property="og:description" content="ML Engineer • Computer Vision • Deep Learning & Reinforcement Learning. Every model is an Original." />
   <meta property="og:type" content="website" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2307070a'/><text x='50%' y='54%' dominant-baseline='central' text-anchor='middle' font-family='Impact,sans-serif' font-size='56' fill='%23e50914'>G</text></svg>" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -116,16 +116,6 @@
       transform: translate(-50%, -50%);
     }
 
-    /* Horizontal scroll rail */
-    .rail {
-      scrollbar-width: none;
-      -webkit-overflow-scrolling: touch;
-      overscroll-behavior-x: contain;
-    }
-    .rail::-webkit-scrollbar {
-      display: none;
-    }
-
     /* Glass effect */
     .glass {
       background: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02));
@@ -139,19 +129,16 @@
       transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.3, 1), box-shadow 0.35s ease, border-color 0.35s ease;
     }
     .poster-card:hover {
-      transform: translateY(-8px) scale(1.03);
+      transform: translateY(-6px) scale(1.02);
       box-shadow: 0 20px 40px -15px rgba(229, 9, 20, 0.35);
       border-color: rgba(229, 9, 20, 0.6);
       z-index: 20;
     }
 
-    /* Red highlight gradient */
-    .crimson-glow {
-      box-shadow: 0 0 50px -10px rgba(229, 9, 20, 0.45);
-    }
-    .text-outline {
-      color: transparent;
-      -webkit-text-stroke: 1.5px rgba(244, 241, 236, 0.25);
+    @media print {
+      body * { visibility: hidden; }
+      #resumeModal, #resumeModal * { visibility: visible; }
+      #resumeModal { position: absolute; left: 0; top: 0; background: #07070a !important; }
     }
   </style>
 </head>
@@ -187,13 +174,13 @@
     <div class="relative z-10 text-center px-4 max-w-4xl mx-auto flex flex-col items-center">
       <!-- Studio Card -->
       <div id="introStudio" class="transition-all duration-700 opacity-0 transform scale-95 mb-6">
-        <p class="font-sans text-xs sm:text-sm font-semibold tracking-[0.4em] text-mist uppercase">A GOWTHAM ORIGINAL PRODUCTION</p>
+        <p class="font-sans text-xs sm:text-sm font-semibold tracking-[0.4em] text-mist uppercase">A GOWTHAM K ORIGINAL</p>
       </div>
 
       <!-- Main Title Reveal -->
       <div id="introTitle" class="transition-all duration-1000 opacity-0 transform scale-90 mb-4">
         <h1 class="font-display text-7xl sm:text-9xl md:text-[11rem] leading-none tracking-tight text-white drop-shadow-[0_10px_35px_rgba(229,9,20,0.6)]">
-          GOWTHAM
+          GOWTHAM K
         </h1>
         <div class="flex items-center justify-center gap-3 sm:gap-6 mt-1 sm:mt-2">
           <div class="h-[2px] w-12 sm:w-24 bg-gradient-to-r from-transparent to-crimson"></div>
@@ -205,13 +192,13 @@
       <!-- Tagline & Description -->
       <div id="introTagline" class="transition-all duration-700 opacity-0 transform translate-y-4 mb-8">
         <p class="font-serif italic text-lg sm:text-2xl text-bone/90 max-w-2xl">
-          AI & Machine Learning Engineer • Spatio-Temporal Graph Attention & Deep RL • Product Architect
+          Machine Learning Engineer • Computer Vision &amp; Transformers • Deep Reinforcement Learning
         </p>
-        <div class="flex items-center justify-center gap-3 mt-4 text-xs tracking-wider text-mist font-mono uppercase">
+        <div class="flex flex-wrap items-center justify-center gap-3 mt-4 text-xs tracking-wider text-mist font-mono uppercase">
           <span>● PyTorch</span>
-          <span>● STGAT + PPO</span>
-          <span>● Multimodal AI</span>
-          <span>● Full-Stack Products</span>
+          <span>● TensorFlow</span>
+          <span>● Swin / PVT / YOLO</span>
+          <span>● PPO &amp; STGAT</span>
         </div>
       </div>
 
@@ -230,7 +217,7 @@
     <!-- Audio indicator -->
     <div class="absolute bottom-6 right-6 z-20 flex items-center gap-2 text-xs text-smoke font-mono">
       <i data-lucide="volume-2" class="w-4 h-4 text-crimson"></i>
-      <span>Netflix "Ta-Dum" Audio Synthesized</span>
+      <span>Web Audio FX</span>
     </div>
   </div>
 
@@ -245,18 +232,18 @@
         Who's watching?
       </h2>
       <p class="text-smoke text-sm mb-12 max-w-md mx-auto">
-        Choose your persona. The story remains true to Gowtham, but the sequence adapts to what you value most.
+        Pick a profile to dynamically tailor the section order to what matters most to you.
       </p>
 
       <div class="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 justify-center max-w-3xl mx-auto">
-        <!-- Profile 1: Gowtham (Creator) -->
+        <!-- Profile 1: Gowtham -->
         <button onclick="selectProfile('gowtham')" class="group flex flex-col items-center text-center focus:outline-none">
           <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-bone group-focus:ring-bone transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-red-950 via-crimson to-black flex items-center justify-center">
             <span class="font-display text-4xl sm:text-5xl text-white font-bold">GK</span>
             <span class="absolute top-2 right-2 bg-crimson px-1.5 py-0.5 rounded text-[9px] font-bold text-white tracking-widest uppercase">MAIN</span>
           </div>
           <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-bone">Gowtham</span>
-          <span class="text-xs text-smoke mt-0.5">The Full Series (Director's Cut)</span>
+          <span class="text-xs text-smoke mt-0.5">Full Series (Products First)</span>
         </button>
 
         <!-- Profile 2: Recruiter -->
@@ -265,16 +252,16 @@
             <span class="font-display text-4xl sm:text-5xl text-cyan font-bold">R</span>
           </div>
           <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-cyan">Recruiter</span>
-          <span class="text-xs text-smoke mt-0.5">Resume, Skills & Impact First</span>
+          <span class="text-xs text-smoke mt-0.5">Experience, Skills &amp; CV First</span>
         </button>
 
-        <!-- Profile 3: AI/ML Researcher -->
+        <!-- Profile 3: AI/ML Tech -->
         <button onclick="selectProfile('researcher')" class="group flex flex-col items-center text-center focus:outline-none">
           <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-emerald group-focus:ring-emerald transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-emerald-950 via-teal-800 to-black flex items-center justify-center">
             <span class="font-display text-4xl sm:text-5xl text-emerald font-bold">&lambda;</span>
           </div>
-          <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-emerald">AI / ML Tech</span>
-          <span class="text-xs text-smoke mt-0.5">Graph Neural Nets, RL & Code</span>
+          <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-emerald">AI / ML Lead</span>
+          <span class="text-xs text-smoke mt-0.5">Models, Vision, RL &amp; STGAT</span>
         </button>
 
         <!-- Profile 4: Product Leader -->
@@ -282,14 +269,14 @@
           <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-gold group-focus:ring-gold transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-amber-950 via-amber-700 to-black flex items-center justify-center">
             <span class="font-display text-4xl sm:text-5xl text-gold font-bold">P</span>
           </div>
-          <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-gold">Product Leader</span>
-          <span class="text-xs text-smoke mt-0.5">Live Products & Architecture</span>
+          <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-gold">Product Builder</span>
+          <span class="text-xs text-smoke mt-0.5">Applied AI Suite &amp; Demos</span>
         </button>
       </div>
 
-      <div class="mt-14">
+      <div class="mt-12">
         <button onclick="selectProfile('gowtham')" class="px-8 py-2.5 border border-white/20 hover:border-bone text-mist hover:text-bone text-xs tracking-widest uppercase transition-all rounded">
-          Manage Profiles
+          Continue as Main Profile
         </button>
       </div>
     </div>
@@ -311,25 +298,25 @@
         <a href="#hero" class="hover:text-white transition">Home</a>
         <a href="#products" class="hover:text-white transition flex items-center gap-1.5 text-bone font-semibold">
           <span>Products</span>
-          <span class="bg-crimson text-[9px] text-white font-bold px-1.5 py-0.2 rounded-full uppercase tracking-wider">NEW</span>
+          <span class="bg-crimson text-[9px] text-white font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider">SUITE</span>
         </a>
-        <a href="#originals" class="hover:text-white transition">Originals</a>
+        <a href="#originals" class="hover:text-white transition">Models</a>
         <a href="#seasons" class="hover:text-white transition">Journey</a>
         <a href="#skills" class="hover:text-white transition">Skills</a>
-        <a href="#achievements" class="hover:text-white transition">Milestones</a>
-        <a href="#resume" onclick="openResumeModal()" class="hover:text-white transition">Resume</a>
+        <a href="#about" class="hover:text-white transition">About</a>
+        <button type="button" onclick="openResumeModal()" class="hover:text-white transition">Resume</button>
       </nav>
     </div>
 
     <!-- Right Controls -->
-    <div class="flex items-center gap-4">
+    <div class="flex items-center gap-3 sm:gap-4">
       <!-- Sound Toggle -->
-      <button id="btnAudioToggle" onclick="toggleAudio()" class="w-9 h-9 rounded-full glass hover:bg-white/10 flex items-center justify-center text-mist hover:text-white transition" title="Toggle Netflix Audio FX">
+      <button id="btnAudioToggle" onclick="toggleAudio()" class="w-9 h-9 rounded-full glass hover:bg-white/10 flex items-center justify-center text-mist hover:text-white transition" title="Toggle Audio FX">
         <i id="audioIcon" data-lucide="volume-2" class="w-4 h-4 text-crimson"></i>
       </button>
 
-      <!-- Profile Indicator / Switcher -->
-      <button onclick="openProfileSelector()" class="flex items-center gap-2 group p-1 pr-2 rounded-lg glass hover:bg-white/10 transition">
+      <!-- Profile Switcher -->
+      <button onclick="openProfileSelector()" class="flex items-center gap-2 group p-1 pr-2 rounded-lg glass hover:bg-white/10 transition" title="Switch Viewer Profile">
         <div id="navAvatarBox" class="w-7 h-7 rounded bg-crimson flex items-center justify-center font-display text-sm font-bold text-white">
           GK
         </div>
@@ -339,11 +326,11 @@
 
       <!-- Contact CTA -->
       <a href="#contact" class="hidden sm:flex items-center gap-1.5 px-4 py-2 bg-crimson hover:bg-crimson2 text-white font-medium text-xs tracking-wider uppercase rounded transition shadow-md">
-        <span>Get in Touch</span>
+        <span>Connect</span>
       </a>
 
       <!-- Mobile Menu Button -->
-      <button onclick="toggleMobileMenu()" class="lg:hidden w-9 h-9 rounded-lg glass flex items-center justify-center text-white">
+      <button onclick="toggleMobileMenu()" class="lg:hidden w-9 h-9 rounded-lg glass flex items-center justify-center text-white" aria-label="Open menu">
         <i data-lucide="menu" class="w-5 h-5"></i>
       </button>
     </div>
@@ -351,19 +338,19 @@
 
   <!-- Mobile Drawer -->
   <div id="mobileDrawer" class="fixed inset-0 z-40 bg-black/95 backdrop-blur-xl flex flex-col justify-center items-center gap-6 text-xl font-medium transition-all duration-300 opacity-0 pointer-events-none lg:hidden">
-    <button onclick="toggleMobileMenu()" class="absolute top-6 right-6 text-mist hover:text-white p-2">
+    <button onclick="toggleMobileMenu()" class="absolute top-6 right-6 text-mist hover:text-white p-2" aria-label="Close menu">
       <i data-lucide="x" class="w-8 h-8"></i>
     </button>
     <a href="#hero" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Home</a>
     <a href="#products" onclick="toggleMobileMenu()" class="hover:text-crimson transition flex items-center gap-2">
       <span>Products</span>
-      <span class="bg-crimson text-[10px] text-white px-2 py-0.5 rounded-full">NEW</span>
+      <span class="bg-crimson text-[10px] text-white px-2 py-0.5 rounded-full">SUITE</span>
     </a>
-    <a href="#originals" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Originals</a>
+    <a href="#originals" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Models &amp; Research</a>
     <a href="#seasons" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Journey (Seasons)</a>
     <a href="#skills" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Skills Matrix</a>
-    <a href="#achievements" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Milestones</a>
-    <a href="#resume" onclick="toggleMobileMenu(); openResumeModal()" class="hover:text-crimson transition">Resume</a>
+    <a href="#about" onclick="toggleMobileMenu()" class="hover:text-crimson transition">About</a>
+    <button type="button" onclick="toggleMobileMenu(); openResumeModal()" class="hover:text-crimson transition">Resume</button>
     <a href="#contact" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Contact</a>
   </div>
 
@@ -379,281 +366,321 @@
       <!-- Background Ambient Glow & Lighting -->
       <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/90 to-transparent z-10"></div>
       <div class="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-black/60 z-10"></div>
-      
-      <!-- Abstract Neural Mesh Graphics / Hero Backdrop -->
-      <div class="absolute right-0 top-0 w-full md:w-3/5 h-full opacity-40 z-0 overflow-hidden pointer-events-none">
+
+      <!-- Abstract Neural Graph Visual Backdrop -->
+      <div class="absolute right-0 top-0 w-full md:w-3/5 h-full opacity-45 z-0 overflow-hidden pointer-events-none">
         <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(229,9,20,0.35),transparent_70%)]"></div>
-        <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(76,201,255,0.15),transparent_60%)]"></div>
-        <!-- Stylized Neural Graph Node SVG -->
-        <svg class="w-full h-full object-cover opacity-25" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="450" cy="200" r="4" fill="#e50914" />
-          <circle cx="600" cy="150" r="5" fill="#ffffff" />
-          <circle cx="700" cy="300" r="6" fill="#e50914" />
-          <circle cx="550" cy="350" r="4" fill="#4cc9ff" />
-          <circle cx="650" cy="450" r="5" fill="#ffb547" />
-          <circle cx="400" cy="420" r="5" fill="#46e3a8" />
-          <line x1="450" y1="200" x2="600" y2="150" stroke="#e50914" stroke-width="1" stroke-opacity="0.4" />
-          <line x1="600" y1="150" x2="700" y2="300" stroke="#ffffff" stroke-width="1" stroke-opacity="0.4" />
-          <line x1="700" y1="300" x2="550" y2="350" stroke="#4cc9ff" stroke-width="1" stroke-opacity="0.4" />
-          <line x1="550" y1="350" x2="650" y2="450" stroke="#ffb547" stroke-width="1" stroke-opacity="0.4" />
-          <line x1="550" y1="350" x2="400" y2="420" stroke="#46e3a8" stroke-width="1" stroke-opacity="0.4" />
-          <line x1="450" y1="200" x2="550" y2="350" stroke="#ffffff" stroke-width="1" stroke-opacity="0.3" />
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(76,201,255,0.16),transparent_60%)]"></div>
+        <svg class="w-full h-full object-cover opacity-30" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="450" cy="200" r="5" fill="#e50914" />
+          <circle cx="600" cy="140" r="5" fill="#ffffff" />
+          <circle cx="710" cy="280" r="6" fill="#e50914" />
+          <circle cx="550" cy="340" r="5" fill="#4cc9ff" />
+          <circle cx="660" cy="450" r="5" fill="#ffb547" />
+          <circle cx="390" cy="410" r="5" fill="#46e3a8" />
+          <circle cx="500" cy="490" r="4" fill="#ffffff" />
+          <line x1="450" y1="200" x2="600" y2="140" stroke="#e50914" stroke-width="1.2" stroke-opacity="0.45" />
+          <line x1="600" y1="140" x2="710" y2="280" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.35" />
+          <line x1="710" y1="280" x2="550" y2="340" stroke="#4cc9ff" stroke-width="1.2" stroke-opacity="0.45" />
+          <line x1="550" y1="340" x2="660" y2="450" stroke="#ffb547" stroke-width="1.2" stroke-opacity="0.45" />
+          <line x1="550" y1="340" x2="390" y2="410" stroke="#46e3a8" stroke-width="1.2" stroke-opacity="0.45" />
+          <line x1="450" y1="200" x2="550" y2="340" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.3" />
+          <line x1="390" y1="410" x2="500" y2="490" stroke="#46e3a8" stroke-width="1" stroke-opacity="0.35" />
+          <line x1="500" y1="490" x2="660" y2="450" stroke="#ffb547" stroke-width="1" stroke-opacity="0.35" />
         </svg>
       </div>
 
       <!-- Billboard Content -->
       <div class="relative z-20 max-w-3xl">
-        <!-- Netflix Badge -->
-        <div class="flex items-center gap-3 mb-4">
+        <div class="flex flex-wrap items-center gap-3 mb-4">
           <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-crimson/20 border border-crimson/40 text-crimson text-[11px] font-bold tracking-widest uppercase">
             <span class="w-1.5 h-1.5 rounded-full bg-crimson animate-ping"></span>
-            #1 IN AI & MACHINE LEARNING
+            ML ENGINEER • 2 YEARS EXPERIENCE
           </span>
-          <span class="text-xs text-smoke font-mono tracking-wider">TOP 10 IN TECH TODAY</span>
+          <span class="text-xs text-smoke font-mono tracking-wider">RESEARCHER LYCEUM (2024–2026)</span>
         </div>
 
-        <!-- Title -->
         <h1 class="font-display text-6xl sm:text-8xl md:text-9xl leading-[0.9] tracking-tight text-white mb-4">
-          GOWTHAM: <br /><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-bone to-mist">THE ARCHITECT</span>
+          GOWTHAM K: <br /><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-bone to-mist">APPLIED AI</span>
         </h1>
 
-        <!-- Badges & Rating -->
         <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-mist mb-6">
-          <span class="text-emerald font-bold border border-emerald/40 px-1.5 py-0.5 rounded">98% MATCH</span>
-          <span class="border border-white/20 px-1.5 py-0.5 rounded text-white">2026</span>
-          <span class="bg-white/10 px-1.5 py-0.5 rounded text-white">4K ULTRA HD</span>
-          <span class="bg-white/10 px-1.5 py-0.5 rounded text-white">5.1 SPATIAL</span>
-          <span class="text-gold font-semibold">5 SEASONS</span>
+          <span class="text-emerald font-bold border border-emerald/40 px-1.5 py-0.5 rounded">PYTORCH &amp; TF</span>
+          <span class="border border-white/20 px-1.5 py-0.5 rounded text-white">2024–2026</span>
+          <span class="bg-white/10 px-1.5 py-0.5 rounded text-white">COMPUTER VISION</span>
+          <span class="bg-white/10 px-1.5 py-0.5 rounded text-white">DEEP RL</span>
+          <span class="text-gold font-semibold">4 DOMAINS</span>
           <span class="text-smoke">|</span>
-          <span class="text-bone">STGAT • Deep RL (PPO) • Multimodal AI</span>
+          <span class="text-bone">NLP • Vision Transformers • STGAT • PPO</span>
         </div>
 
-        <!-- Logline / Bio -->
         <p class="font-sans text-base sm:text-lg text-bone/90 leading-relaxed mb-8 max-w-2xl">
-          An AI & Machine Learning engineer pioneering <strong class="text-white">Uncertainty-Aware Spatio-Temporal Graph Attention Networks</strong> and <strong class="text-white">Hierarchical Reinforcement Learning</strong>. Architecting and shipping production AI platforms, autonomous agents, and scalable SaaS solutions.
+          Machine Learning Engineer with 2 years of hands-on experience building end-to-end models across <strong class="text-white">Computer Vision</strong>, <strong class="text-white">Healthcare AI</strong>, <strong class="text-white">Cybersecurity</strong>, and <strong class="text-white">Reinforcement Learning</strong> — from Vision Transformers (Swin, CSWin, PVT) to STGAT and PPO control.
         </p>
 
         <!-- CTAs -->
-        <div class="flex flex-wrap items-center gap-4">
-          <!-- Play Intro / Trailer -->
-          <button onclick="openIntroModal()" class="px-7 py-3.5 bg-bone hover:bg-white text-ink font-bold text-sm tracking-wider uppercase rounded-lg transition-all flex items-center gap-2.5 shadow-xl hover:scale-105">
+        <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+          <button onclick="openIntroModal()" class="px-6 sm:px-7 py-3.5 bg-bone hover:bg-white text-ink font-bold text-sm tracking-wider uppercase rounded-lg transition-all flex items-center gap-2.5 shadow-xl hover:scale-105">
             <i data-lucide="play" class="w-5 h-5 fill-ink"></i>
             <span>Play Trailer</span>
           </button>
 
-          <!-- Explore Products -->
-          <a href="#products" class="px-7 py-3.5 bg-crimson hover:bg-crimson2 text-white font-bold text-sm tracking-wider uppercase rounded-lg transition-all flex items-center gap-2.5 shadow-[0_0_25px_rgba(229,9,20,0.5)] hover:scale-105">
-            <i data-lucide="sparkles" class="w-5 h-5"></i>
+          <a href="#products" class="px-6 sm:px-7 py-3.5 bg-crimson hover:bg-crimson2 text-white font-bold text-sm tracking-wider uppercase rounded-lg transition-all flex items-center gap-2.5 shadow-[0_0_25px_rgba(229,9,20,0.5)] hover:scale-105">
+            <i data-lucide="layers" class="w-5 h-5"></i>
             <span>Explore Products</span>
           </a>
 
-          <!-- View Resume -->
-          <button onclick="openResumeModal()" class="px-6 py-3.5 glass hover:bg-white/15 text-bone font-medium text-sm tracking-wider rounded-lg transition-all flex items-center gap-2">
+          <button onclick="openResumeModal()" class="px-5 sm:px-6 py-3.5 glass hover:bg-white/15 text-bone font-medium text-sm tracking-wider rounded-lg transition-all flex items-center gap-2">
             <i data-lucide="file-text" class="w-4 h-4 text-mist"></i>
             <span>Resume</span>
           </button>
 
-          <!-- GitHub -->
-          <a href="https://github.com/Gowthamk1502-cyber" target="_blank" rel="noopener noreferrer" class="w-12 h-12 glass hover:bg-white/15 rounded-lg flex items-center justify-center text-bone hover:text-white transition" title="GitHub Profile">
+          <a href="https://github.com/Gowthamk1502-cyber" target="_blank" rel="noopener noreferrer" class="w-12 h-12 glass hover:bg-white/15 rounded-lg flex items-center justify-center text-bone hover:text-white transition" title="GitHub">
             <i data-lucide="github" class="w-5 h-5"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/gowtham-k-49517839a" target="_blank" rel="noopener noreferrer" class="w-12 h-12 glass hover:bg-white/15 rounded-lg flex items-center justify-center text-bone hover:text-white transition" title="LinkedIn">
+            <i data-lucide="linkedin" class="w-5 h-5"></i>
           </a>
         </div>
       </div>
     </section>
 
     <!-- ====================================================== -->
-    <!-- DYNAMIC SECTION CONTAINER (ORDERED BY SELECTED PROFILE) -->
+    <!-- DYNAMIC SECTION CONTAINER (REORDERED BY PROFILE)       -->
     <!-- ====================================================== -->
     <div id="dynamicSectionsContainer">
 
       <!-- ==================================================== -->
-      <!-- SECTION: PRODUCTS SHOWCASE (USER REQUESTED DEDICATED) -->
+      <!-- SECTION: PRODUCTS SHOWCASE                           -->
       <!-- ==================================================== -->
-      <section id="products" class="py-16 gutter border-t border-white/5 relative">
+      <section id="products" data-section="products" class="py-16 gutter border-t border-white/5 relative">
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
           <div>
             <div class="flex items-center gap-2 mb-2">
               <span class="w-2 h-2 rounded-full bg-crimson animate-ping"></span>
-              <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">PRODUCT RELEASES & APPS</span>
+              <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">APPLIED AI PRODUCT SUITE</span>
             </div>
             <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
-              GOWTHAM'S PRODUCTS & AI SUITE
+              AI PRODUCTS &amp; SYSTEMS
             </h2>
-            <p class="text-smoke text-sm mt-1 max-w-xl">
-              Turnkey AI products, autonomous systems, and enterprise tools engineered from research to deployment.
+            <p class="text-smoke text-sm mt-1 max-w-2xl">
+              Productized interfaces built around my production ML architectures across medical imaging, underwater &amp; blind vision, smart-grid RL, and clinical EEG monitoring.
             </p>
           </div>
 
           <!-- Product Filter Tabs -->
-          <div class="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
+          <div class="flex items-center gap-2 overflow-x-auto pb-2">
             <button onclick="filterProducts('all')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium bg-crimson text-white transition" data-filter="all">All</button>
-            <button onclick="filterProducts('ai')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium glass text-mist hover:text-white transition" data-filter="ai">AI / ML Core</button>
-            <button onclick="filterProducts('saas')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium glass text-mist hover:text-white transition" data-filter="saas">SaaS & Agents</button>
-            <button onclick="filterProducts('systems')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium glass text-mist hover:text-white transition" data-filter="systems">Infra & APIs</button>
+            <button onclick="filterProducts('vision')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium glass text-mist hover:text-white transition" data-filter="vision">Vision AI</button>
+            <button onclick="filterProducts('rl')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium glass text-mist hover:text-white transition" data-filter="rl">RL &amp; Smart Grid</button>
+            <button onclick="filterProducts('healthsec')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium glass text-mist hover:text-white transition" data-filter="healthsec">Healthcare &amp; Security</button>
           </div>
         </div>
 
-        <!-- Products Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="productsGrid">
+        <!-- Products Grid (2x2 Balanced Layout) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="productsGrid">
 
-          <!-- Product 1: AgriVision / Fruit Quality STGAT -->
-          <div class="product-item glass rounded-2xl overflow-hidden border border-white/10 hover:border-crimson/50 transition-all duration-300 flex flex-col group" data-category="ai">
+          <!-- Product 1: DermaVision AI -->
+          <div class="product-item glass rounded-2xl overflow-hidden border border-white/10 hover:border-crimson/50 transition-all duration-300 flex flex-col group" data-category="vision">
             <div class="p-6 flex-1 flex flex-col justify-between">
               <div>
                 <div class="flex items-center justify-between mb-3">
-                  <span class="px-2.5 py-1 rounded bg-emerald-500/10 border border-emerald-500/30 text-emerald text-[11px] font-mono font-bold uppercase tracking-wider flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-emerald animate-pulse"></span>
-                    Production Ready
+                  <span class="px-2.5 py-1 rounded bg-crimson/10 border border-crimson/30 text-crimson text-[11px] font-mono font-bold uppercase tracking-wider flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-crimson"></span>
+                    Medical Vision AI
                   </span>
-                  <span class="text-xs font-mono text-smoke">v2.4.0</span>
+                  <span class="text-xs font-mono text-smoke">Dermoscopy</span>
                 </div>
-                <h3 class="font-display text-2xl sm:text-3xl text-white group-hover:text-crimson transition">
-                  AgriVision AI (STGAT Engine)
+                <h3 class="font-display text-3xl text-white group-hover:text-crimson transition">
+                  DermaVision AI
                 </h3>
-                <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
-                  Intelligent Spatio-Temporal Graph Attention Network fused with Hierarchical PPO for autonomous fruit quality inspection, decay forecasting, and risk-aware warehouse decisions.
+                <p class="text-mist text-sm mt-2 leading-relaxed">
+                  Pixel-level skin cancer lesion segmentation product combining U-Net spatial skip-connections with a Swin Transformer backbone for boundary-accurate dermoscopic screening.
                 </p>
-                <!-- Key Stats -->
                 <div class="grid grid-cols-3 gap-2 my-5 p-3 rounded-xl bg-black/40 border border-white/5 font-mono text-center">
                   <div>
-                    <span class="block text-emerald font-bold text-sm sm:text-base">98.4%</span>
-                    <span class="text-[10px] text-smoke uppercase">Accuracy</span>
+                    <span class="block text-bone font-bold text-xs sm:text-sm">U-Net + Swin</span>
+                    <span class="text-[10px] text-smoke uppercase">Architecture</span>
                   </div>
                   <div>
-                    <span class="block text-cyan font-bold text-sm sm:text-base">-35%</span>
-                    <span class="text-[10px] text-smoke uppercase">Spoilage</span>
+                    <span class="block text-emerald font-bold text-xs sm:text-sm">Pixel-Level</span>
+                    <span class="text-[10px] text-smoke uppercase">Segmentation</span>
                   </div>
                   <div>
-                    <span class="block text-gold font-bold text-sm sm:text-base">&lt;45ms</span>
-                    <span class="text-[10px] text-smoke uppercase">Inference</span>
+                    <span class="block text-cyan font-bold text-xs sm:text-sm">Dermoscopic</span>
+                    <span class="text-[10px] text-smoke uppercase">Modality</span>
                   </div>
                 </div>
-                <!-- Stack Pills -->
                 <div class="flex flex-wrap gap-1.5 mb-6 text-[11px] font-mono text-mist">
                   <span class="px-2 py-0.5 rounded bg-white/5">PyTorch</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">STGAT</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">PPO RL</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">FastAPI</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">Swin Transformer</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">U-Net</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">OpenCV</span>
                 </div>
               </div>
 
-              <!-- Product CTAs -->
               <div class="flex items-center gap-3 pt-4 border-t border-white/5">
-                <button onclick="openDemoSimulator('agrivision')" class="flex-1 py-2.5 bg-crimson hover:bg-crimson2 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center justify-center gap-1.5 shadow-md">
+                <button onclick="openDemoSimulator('dermavision')" class="flex-1 py-2.5 bg-crimson hover:bg-crimson2 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center justify-center gap-1.5 shadow-md">
                   <i data-lucide="play-circle" class="w-4 h-4"></i>
-                  <span>Test Live Demo</span>
+                  <span>Interactive Demo</span>
                 </button>
-                <button onclick="openProjectModal('stgat')" class="p-2.5 glass hover:bg-white/10 rounded-lg text-mist hover:text-white transition" title="Architecture Details">
+                <button onclick="openProjectModal('vision')" class="p-2.5 glass hover:bg-white/10 rounded-lg text-mist hover:text-white transition" title="Model Architecture">
                   <i data-lucide="info" class="w-4 h-4"></i>
                 </button>
               </div>
             </div>
           </div>
 
-          <!-- Product 2: OmniAgent Studio -->
-          <div class="product-item glass rounded-2xl overflow-hidden border border-white/10 hover:border-crimson/50 transition-all duration-300 flex flex-col group" data-category="saas">
+          <!-- Product 2: GridGuard & PowerRL -->
+          <div class="product-item glass rounded-2xl overflow-hidden border border-white/10 hover:border-cyan/50 transition-all duration-300 flex flex-col group" data-category="rl">
             <div class="p-6 flex-1 flex flex-col justify-between">
               <div>
                 <div class="flex items-center justify-between mb-3">
-                  <span class="px-2.5 py-1 rounded bg-cyan-500/10 border border-cyan-500/30 text-cyan text-[11px] font-mono font-bold uppercase tracking-wider flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-cyan animate-pulse"></span>
-                    Beta SaaS
+                  <span class="px-2.5 py-1 rounded bg-cyan/10 border border-cyan/30 text-cyan text-[11px] font-mono font-bold uppercase tracking-wider flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-cyan"></span>
+                    Graph AI &amp; Deep RL
                   </span>
-                  <span class="text-xs font-mono text-smoke">Multi-Agent</span>
+                  <span class="text-xs font-mono text-smoke">Smart Grid &amp; Traffic</span>
                 </div>
-                <h3 class="font-display text-2xl sm:text-3xl text-white group-hover:text-cyan transition">
-                  OmniAgent Studio
+                <h3 class="font-display text-3xl text-white group-hover:text-cyan transition">
+                  GridGuard &amp; PowerRL
                 </h3>
-                <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
-                  Autonomous Multi-Agent Collaboration Studio enabling self-correcting research workflows, tool calling, vector database retrieval, and human-in-the-loop governance.
+                <p class="text-mist text-sm mt-2 leading-relaxed">
+                  Autonomous energy &amp; smart-infrastructure control suite pairing STGAT cyber-attack detection with DDQN and PPO reinforcement learning agents for load balancing and islanding.
                 </p>
-                <!-- Key Stats -->
                 <div class="grid grid-cols-3 gap-2 my-5 p-3 rounded-xl bg-black/40 border border-white/5 font-mono text-center">
                   <div>
-                    <span class="block text-cyan font-bold text-sm sm:text-base">12+</span>
-                    <span class="text-[10px] text-smoke uppercase">Agent Types</span>
+                    <span class="block text-cyan font-bold text-xs sm:text-sm">STGAT</span>
+                    <span class="text-[10px] text-smoke uppercase">Attack Detection</span>
                   </div>
                   <div>
-                    <span class="block text-emerald font-bold text-sm sm:text-base">0%</span>
-                    <span class="text-[10px] text-smoke uppercase">Loop Stalls</span>
+                    <span class="block text-emerald font-bold text-xs sm:text-sm">PPO / DDQN</span>
+                    <span class="text-[10px] text-smoke uppercase">Control Policy</span>
                   </div>
                   <div>
-                    <span class="block text-gold font-bold text-sm sm:text-base">10k+</span>
-                    <span class="text-[10px] text-smoke uppercase">Tokens/sec</span>
+                    <span class="block text-gold font-bold text-xs sm:text-sm">Real-Time</span>
+                    <span class="text-[10px] text-smoke uppercase">Grid &amp; Traffic</span>
                   </div>
                 </div>
-                <!-- Stack Pills -->
                 <div class="flex flex-wrap gap-1.5 mb-6 text-[11px] font-mono text-mist">
-                  <span class="px-2 py-0.5 rounded bg-white/5">Python</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">LangChain</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">Pinecone</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">WebSockets</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">PyTorch</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">STGAT</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">PPO</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">DDQN</span>
                 </div>
               </div>
 
-              <!-- Product CTAs -->
               <div class="flex items-center gap-3 pt-4 border-t border-white/5">
-                <button onclick="openDemoSimulator('omniagent')" class="flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center justify-center gap-1.5">
-                  <i data-lucide="terminal" class="w-4 h-4 text-cyan"></i>
-                  <span>Launch Agent Demo</span>
+                <button onclick="openDemoSimulator('gridguard')" class="flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center justify-center gap-1.5">
+                  <i data-lucide="cpu" class="w-4 h-4 text-cyan"></i>
+                  <span>Simulate Policy</span>
                 </button>
-                <a href="https://github.com/Gowthamk1502-cyber" target="_blank" class="p-2.5 glass hover:bg-white/10 rounded-lg text-mist hover:text-white transition" title="GitHub Repo">
-                  <i data-lucide="github" class="w-4 h-4"></i>
-                </a>
+                <button onclick="openProjectModal('rl')" class="p-2.5 glass hover:bg-white/10 rounded-lg text-mist hover:text-white transition" title="Model Architecture">
+                  <i data-lucide="info" class="w-4 h-4"></i>
+                </button>
               </div>
             </div>
           </div>
 
-          <!-- Product 3: DeepGuard ML (LLM Guardrails) -->
-          <div class="product-item glass rounded-2xl overflow-hidden border border-white/10 hover:border-crimson/50 transition-all duration-300 flex flex-col group" data-category="systems">
+          <!-- Product 3: AquaSight & RestoreNet -->
+          <div class="product-item glass rounded-2xl overflow-hidden border border-white/10 hover:border-gold/50 transition-all duration-300 flex flex-col group" data-category="vision">
             <div class="p-6 flex-1 flex flex-col justify-between">
               <div>
                 <div class="flex items-center justify-between mb-3">
                   <span class="px-2.5 py-1 rounded bg-gold/10 border border-gold/30 text-gold text-[11px] font-mono font-bold uppercase tracking-wider flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-gold animate-pulse"></span>
-                    Open Source
+                    <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+                    Subsurface &amp; Restoration
                   </span>
-                  <span class="text-xs font-mono text-smoke">v1.1.0</span>
+                  <span class="text-xs font-mono text-smoke">Vision Transformers</span>
                 </div>
-                <h3 class="font-display text-2xl sm:text-3xl text-white group-hover:text-gold transition">
-                  DeepGuard ML API
+                <h3 class="font-display text-3xl text-white group-hover:text-gold transition">
+                  AquaSight &amp; RestoreNet
                 </h3>
-                <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
-                  High-speed inference guardrail engine for LLM applications. Real-time uncertainty estimation, hallucination boundary detection, and PII anonymization in sub-40ms.
+                <p class="text-mist text-sm mt-2 leading-relaxed">
+                  Dual visual intelligence toolkit uniting real-time underwater detection (YOLO + CSWin Transformer) with blind image restoration (Pyramid Vision Transformer) for degraded imagery.
                 </p>
-                <!-- Key Stats -->
                 <div class="grid grid-cols-3 gap-2 my-5 p-3 rounded-xl bg-black/40 border border-white/5 font-mono text-center">
                   <div>
-                    <span class="block text-gold font-bold text-sm sm:text-base">38ms</span>
-                    <span class="text-[10px] text-smoke uppercase">Latency</span>
+                    <span class="block text-gold font-bold text-xs sm:text-sm">YOLO+CSWin</span>
+                    <span class="text-[10px] text-smoke uppercase">Underwater</span>
                   </div>
                   <div>
-                    <span class="block text-emerald font-bold text-sm sm:text-base">99.2%</span>
-                    <span class="text-[10px] text-smoke uppercase">Catch Rate</span>
+                    <span class="block text-bone font-bold text-xs sm:text-sm">PVT</span>
+                    <span class="text-[10px] text-smoke uppercase">Restoration</span>
                   </div>
                   <div>
-                    <span class="block text-cyan font-bold text-sm sm:text-base">0-Leak</span>
-                    <span class="text-[10px] text-smoke uppercase">Privacy</span>
+                    <span class="block text-emerald font-bold text-xs sm:text-sm">LS-ViT</span>
+                    <span class="text-[10px] text-smoke uppercase">Facial Micro</span>
                   </div>
                 </div>
-                <!-- Stack Pills -->
                 <div class="flex flex-wrap gap-1.5 mb-6 text-[11px] font-mono text-mist">
-                  <span class="px-2 py-0.5 rounded bg-white/5">ONNX</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">Transformers</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">Docker</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">Redis</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">YOLO</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">CSWin</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">PVT</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">MATLAB / LS-ViT</span>
                 </div>
               </div>
 
-              <!-- Product CTAs -->
               <div class="flex items-center gap-3 pt-4 border-t border-white/5">
-                <button onclick="openDemoSimulator('deepguard')" class="flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center justify-center gap-1.5">
-                  <i data-lucide="shield-check" class="w-4 h-4 text-gold"></i>
-                  <span>Test Guardrail</span>
+                <button onclick="openDemoSimulator('aquasight')" class="flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center justify-center gap-1.5">
+                  <i data-lucide="scan-eye" class="w-4 h-4 text-gold"></i>
+                  <span>Test Vision Pipeline</span>
                 </button>
-                <a href="https://github.com/Gowthamk1502-cyber" target="_blank" class="p-2.5 glass hover:bg-white/10 rounded-lg text-mist hover:text-white transition" title="GitHub Repo">
-                  <i data-lucide="github" class="w-4 h-4"></i>
-                </a>
+                <button onclick="openProjectModal('vision')" class="p-2.5 glass hover:bg-white/10 rounded-lg text-mist hover:text-white transition" title="Model Architecture">
+                  <i data-lucide="info" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 4: NeuroWatch & SecAI -->
+          <div class="product-item glass rounded-2xl overflow-hidden border border-white/10 hover:border-emerald/50 transition-all duration-300 flex flex-col group" data-category="healthsec">
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="px-2.5 py-1 rounded bg-emerald/10 border border-emerald/30 text-emerald text-[11px] font-mono font-bold uppercase tracking-wider flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald"></span>
+                    Clinical &amp; Cyber AI
+                  </span>
+                  <span class="text-xs font-mono text-smoke">Signals &amp; Telemetry</span>
+                </div>
+                <h3 class="font-display text-3xl text-white group-hover:text-emerald transition">
+                  NeuroWatch &amp; SecAI
+                </h3>
+                <p class="text-mist text-sm mt-2 leading-relaxed">
+                  Time-series &amp; sequence intelligence product featuring neonatal seizure detection from multi-channel EEG (CNN-RNN) alongside Android malware classification from system calls.
+                </p>
+                <div class="grid grid-cols-3 gap-2 my-5 p-3 rounded-xl bg-black/40 border border-white/5 font-mono text-center">
+                  <div>
+                    <span class="block text-emerald font-bold text-xs sm:text-sm">CNN-RNN</span>
+                    <span class="text-[10px] text-smoke uppercase">Neonatal EEG</span>
+                  </div>
+                  <div>
+                    <span class="block text-cyan font-bold text-xs sm:text-sm">CNN</span>
+                    <span class="text-[10px] text-smoke uppercase">Malware Calls</span>
+                  </div>
+                  <div>
+                    <span class="block text-gold font-bold text-xs sm:text-sm">RNN</span>
+                    <span class="text-[10px] text-smoke uppercase">IoT Forecast</span>
+                  </div>
+                </div>
+                <div class="flex flex-wrap gap-1.5 mb-6 text-[11px] font-mono text-mist">
+                  <span class="px-2 py-0.5 rounded bg-white/5">TensorFlow</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">Keras</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">CNN-RNN</span>
+                  <span class="px-2 py-0.5 rounded bg-white/5">Time Series</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-3 pt-4 border-t border-white/5">
+                <button onclick="openDemoSimulator('neurowatch')" class="flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center justify-center gap-1.5">
+                  <i data-lucide="activity" class="w-4 h-4 text-emerald"></i>
+                  <span>Run Signal Analysis</span>
+                </button>
+                <button onclick="openProjectModal('healthsec')" class="p-2.5 glass hover:bg-white/10 rounded-lg text-mist hover:text-white transition" title="Model Architecture">
+                  <i data-lucide="info" class="w-4 h-4"></i>
+                </button>
               </div>
             </div>
           </div>
@@ -662,99 +689,93 @@
       </section>
 
       <!-- ==================================================== -->
-      <!-- SECTION: CONTINUE WATCHING (NETFLIX SIGNATURE ROW)   -->
+      <!-- SECTION: CONTINUE WATCHING (SIGNATURE ROW)           -->
       <!-- ==================================================== -->
-      <section class="py-12 gutter border-t border-white/5 relative">
+      <section id="watching" data-section="watching" class="py-12 gutter border-t border-white/5 relative">
         <div class="flex items-center justify-between mb-6">
-          <div class="flex items-center gap-3">
-            <h2 class="font-display text-3xl sm:text-4xl text-white tracking-wide">
-              CONTINUE WATCHING FOR <span id="cwProfileLabel" class="text-crimson uppercase">GOWTHAM</span>
-            </h2>
-          </div>
-          <span class="text-xs font-mono text-smoke hidden sm:inline">EPISODES IN PROGRESS</span>
+          <h2 class="font-display text-3xl sm:text-4xl text-white tracking-wide">
+            CONTINUE WATCHING FOR <span id="cwProfileLabel" class="text-crimson uppercase">GOWTHAM</span>
+          </h2>
+          <span class="text-xs font-mono text-smoke hidden sm:inline">ACTIVE RESEARCH ARCS</span>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <!-- CW Item 1 -->
           <div class="glass rounded-xl overflow-hidden group hover:border-crimson/50 transition">
             <div class="h-32 bg-gradient-to-br from-red-950 via-zinc-900 to-black p-4 flex flex-col justify-between relative">
-              <span class="text-xs font-mono text-crimson font-bold">S02 : E01</span>
+              <span class="text-xs font-mono text-crimson font-bold">ARC 01 : VISION</span>
               <div>
-                <h4 class="font-bold text-white text-sm group-hover:text-crimson transition">The Spatio-Temporal Frontier</h4>
-                <p class="text-[11px] text-smoke mt-0.5">Graph Attention & PPO Formulation</p>
+                <h4 class="font-bold text-white text-sm group-hover:text-crimson transition">Vision Transformers at Scale</h4>
+                <p class="text-[11px] text-smoke mt-0.5">U-Net, Swin, CSWin, PVT &amp; LS-ViT</p>
               </div>
               <div class="absolute inset-x-0 bottom-0 h-1 bg-white/10">
-                <div class="h-full bg-crimson w-[85%]"></div>
+                <div class="h-full bg-crimson w-[90%]"></div>
               </div>
             </div>
             <div class="p-3 flex items-center justify-between text-xs text-mist">
-              <span>85% watched</span>
-              <button onclick="openProjectModal('stgat')" class="text-white hover:text-crimson font-medium flex items-center gap-1">
-                <span>Resume</span>
+              <span>4 Production Pipelines</span>
+              <button onclick="openProjectModal('vision')" class="text-white hover:text-crimson font-medium flex items-center gap-1">
+                <span>Inspect</span>
                 <i data-lucide="play" class="w-3 h-3 fill-current"></i>
               </button>
             </div>
           </div>
 
-          <!-- CW Item 2 -->
           <div class="glass rounded-xl overflow-hidden group hover:border-cyan/50 transition">
             <div class="h-32 bg-gradient-to-br from-blue-950 via-zinc-900 to-black p-4 flex flex-col justify-between relative">
-              <span class="text-xs font-mono text-cyan font-bold">S03 : E02</span>
+              <span class="text-xs font-mono text-cyan font-bold">ARC 02 : DEEP RL</span>
               <div>
-                <h4 class="font-bold text-white text-sm group-hover:text-cyan transition">Multi-Agent Autonomy</h4>
-                <p class="text-[11px] text-smoke mt-0.5">Tool Calling & Memory Engines</p>
+                <h4 class="font-bold text-white text-sm group-hover:text-cyan transition">Adaptive Smart Grid &amp; Traffic</h4>
+                <p class="text-[11px] text-smoke mt-0.5">PPO &amp; DDQN Real-Time Policies</p>
               </div>
               <div class="absolute inset-x-0 bottom-0 h-1 bg-white/10">
-                <div class="h-full bg-cyan w-[60%]"></div>
+                <div class="h-full bg-cyan w-[80%]"></div>
               </div>
             </div>
             <div class="p-3 flex items-center justify-between text-xs text-mist">
-              <span>60% watched</span>
-              <button onclick="openProjectModal('agent')" class="text-white hover:text-cyan font-medium flex items-center gap-1">
-                <span>Resume</span>
+              <span>Control Systems</span>
+              <button onclick="openProjectModal('rl')" class="text-white hover:text-cyan font-medium flex items-center gap-1">
+                <span>Inspect</span>
                 <i data-lucide="play" class="w-3 h-3 fill-current"></i>
               </button>
             </div>
           </div>
 
-          <!-- CW Item 3 -->
           <div class="glass rounded-xl overflow-hidden group hover:border-gold/50 transition">
             <div class="h-32 bg-gradient-to-br from-amber-950 via-zinc-900 to-black p-4 flex flex-col justify-between relative">
-              <span class="text-xs font-mono text-gold font-bold">S04 : E01</span>
+              <span class="text-xs font-mono text-gold font-bold">ARC 03 : GRAPH &amp; CYBER</span>
               <div>
-                <h4 class="font-bold text-white text-sm group-hover:text-gold transition">Scaling to Production</h4>
-                <p class="text-[11px] text-smoke mt-0.5">Docker, FastAPI & TensorRT</p>
+                <h4 class="font-bold text-white text-sm group-hover:text-gold transition">STGAT &amp; Android Malware AI</h4>
+                <p class="text-[11px] text-smoke mt-0.5">Sensor Graphs &amp; System Call CNNs</p>
               </div>
               <div class="absolute inset-x-0 bottom-0 h-1 bg-white/10">
-                <div class="h-full bg-gold w-[45%]"></div>
+                <div class="h-full bg-gold w-[75%]"></div>
               </div>
             </div>
             <div class="p-3 flex items-center justify-between text-xs text-mist">
-              <span>45% watched</span>
-              <button onclick="openProjectModal('production')" class="text-white hover:text-gold font-medium flex items-center gap-1">
-                <span>Resume</span>
+              <span>IoT &amp; Security</span>
+              <button onclick="openProjectModal('cyber')" class="text-white hover:text-gold font-medium flex items-center gap-1">
+                <span>Inspect</span>
                 <i data-lucide="play" class="w-3 h-3 fill-current"></i>
               </button>
             </div>
           </div>
 
-          <!-- CW Item 4 -->
           <div class="glass rounded-xl overflow-hidden group hover:border-emerald/50 transition">
             <div class="h-32 bg-gradient-to-br from-emerald-950 via-zinc-900 to-black p-4 flex flex-col justify-between relative">
-              <span class="text-xs font-mono text-emerald font-bold">S01 : E03</span>
+              <span class="text-xs font-mono text-emerald font-bold">ARC 04 : HEALTHCARE</span>
               <div>
-                <h4 class="font-bold text-white text-sm group-hover:text-emerald transition">Algorithmic Mastery</h4>
-                <p class="text-[11px] text-smoke mt-0.5">850+ Competitive Problems</p>
+                <h4 class="font-bold text-white text-sm group-hover:text-emerald transition">Neonatal Seizure &amp; Agri RNN</h4>
+                <p class="text-[11px] text-smoke mt-0.5">EEG Signals &amp; IoT Time Series</p>
               </div>
               <div class="absolute inset-x-0 bottom-0 h-1 bg-white/10">
-                <div class="h-full bg-emerald w-[100%]"></div>
+                <div class="h-full bg-emerald w-[85%]"></div>
               </div>
             </div>
             <div class="p-3 flex items-center justify-between text-xs text-mist">
-              <span>Rewatch</span>
-              <button onclick="openProjectModal('dsa')" class="text-white hover:text-emerald font-medium flex items-center gap-1">
-                <span>Replay</span>
-                <i data-lucide="rotate-ccw" class="w-3 h-3"></i>
+              <span>Sequence Models</span>
+              <button onclick="openProjectModal('healthsec')" class="text-white hover:text-emerald font-medium flex items-center gap-1">
+                <span>Inspect</span>
+                <i data-lucide="play" class="w-3 h-3 fill-current"></i>
               </button>
             </div>
           </div>
@@ -762,120 +783,101 @@
       </section>
 
       <!-- ==================================================== -->
-      <!-- SECTION: ORIGINALS (FLAGSHIP AI/ML PROJECTS)         -->
+      <!-- SECTION: ORIGINALS (CURATED ML CASE STUDIES)         -->
       <!-- ==================================================== -->
-      <section id="originals" class="py-16 gutter border-t border-white/5 relative">
+      <section id="originals" data-section="originals" class="py-16 gutter border-t border-white/5 relative">
         <div class="flex items-center justify-between mb-8">
           <div>
-            <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">RESEARCH & CODE ORIGINALS</span>
+            <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">RESEARCHER LYCEUM • 2024–2026</span>
             <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
-              GOWTHAM'S ORIGINALS
+              FLAGSHIP AI ORIGINALS
             </h2>
           </div>
           <span class="text-smoke text-xs font-mono hidden sm:inline">CLICK A CARD TO INSPECT ARCHITECTURE</span>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
-          <!-- Original 1: STGAT + PPO Research Paper -->
-          <div onclick="openProjectModal('stgat')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col">
-            <div class="h-48 bg-gradient-to-br from-red-950 via-zinc-900 to-black p-6 flex flex-col justify-between relative overflow-hidden">
-              <div class="absolute right-0 top-0 w-32 h-32 bg-crimson/10 rounded-full blur-2xl"></div>
+          <!-- Original 1: Computer Vision & Vision Transformers -->
+          <div onclick="openProjectModal('vision')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col">
+            <div class="h-44 bg-gradient-to-br from-red-950 via-zinc-900 to-black p-6 flex flex-col justify-between relative overflow-hidden">
+              <div class="absolute right-0 top-0 w-32 h-32 bg-crimson/15 rounded-full blur-2xl"></div>
               <div class="flex items-center justify-between z-10">
-                <span class="px-2 py-0.5 rounded bg-crimson text-white text-[10px] font-bold tracking-widest uppercase">FEATURED ORIGINAL</span>
-                <span class="text-xs font-mono text-mist">2026</span>
+                <span class="px-2 py-0.5 rounded bg-crimson text-white text-[10px] font-bold tracking-widest uppercase">COMPUTER VISION</span>
+                <span class="text-xs font-mono text-mist">4 MODELS</span>
               </div>
               <div class="z-10">
-                <span class="text-xs font-mono text-crimson2 font-bold tracking-wider">AI • SPATIO-TEMPORAL • RL</span>
+                <span class="text-xs font-mono text-crimson2 font-bold tracking-wider">U-NET • SWIN • CSWIN • PVT</span>
                 <h3 class="font-display text-3xl text-white mt-1 leading-tight">
-                  Uncertainty-Aware STGAT with Hierarchical PPO
+                  Medical, Subsurface &amp; Restoration Vision
                 </h3>
               </div>
             </div>
             <div class="p-6 flex-1 flex flex-col justify-between">
-              <p class="text-mist text-xs sm:text-sm leading-relaxed mb-4">
-                Research framework integrating Spatio-Temporal Graph Attention (GATConv + LSTM) with Reinforcement Learning (PPO) for real-time quality prediction and dynamic risk-aware actions.
+              <p class="text-mist text-sm leading-relaxed mb-4">
+                Built skin cancer segmentation (U-Net + Swin), low-visibility underwater detection (YOLO + CSWin), blind image restoration (PVT), and micro/macro facial expression recognition (LS-ViT).
               </p>
-              <div>
-                <div class="flex items-center gap-2 mb-4 text-xs font-mono text-bone">
-                  <span class="text-crimson font-bold">R = Profit - &alpha;&bull;Uncertainty - &beta;&bull;Waste</span>
-                </div>
-                <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-mist">
-                  <span class="px-2 py-0.5 rounded bg-white/5">PyTorch 2.0+</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">ResNet18</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">PPO Agent</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">Graph Attention</span>
-                </div>
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-mist">
+                <span class="px-2 py-0.5 rounded bg-white/5">PyTorch</span>
+                <span class="px-2 py-0.5 rounded bg-white/5">YOLO</span>
+                <span class="px-2 py-0.5 rounded bg-white/5">Swin / PVT</span>
+                <span class="px-2 py-0.5 rounded bg-white/5">MATLAB</span>
               </div>
             </div>
           </div>
 
-          <!-- Original 2: Autonomous Multi-Agent Research System -->
-          <div onclick="openProjectModal('agent')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col">
-            <div class="h-48 bg-gradient-to-br from-blue-950 via-zinc-900 to-black p-6 flex flex-col justify-between relative overflow-hidden">
-              <div class="absolute right-0 top-0 w-32 h-32 bg-cyan/10 rounded-full blur-2xl"></div>
+          <!-- Original 2: Smart Systems & Deep RL -->
+          <div onclick="openProjectModal('rl')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col">
+            <div class="h-44 bg-gradient-to-br from-blue-950 via-zinc-900 to-black p-6 flex flex-col justify-between relative overflow-hidden">
+              <div class="absolute right-0 top-0 w-32 h-32 bg-cyan/15 rounded-full blur-2xl"></div>
               <div class="flex items-center justify-between z-10">
-                <span class="px-2 py-0.5 rounded bg-cyan/20 text-cyan text-[10px] font-bold tracking-widest uppercase">ORIGINAL</span>
-                <span class="text-xs font-mono text-mist">2026</span>
+                <span class="px-2 py-0.5 rounded bg-cyan/20 text-cyan text-[10px] font-bold tracking-widest uppercase">REINFORCEMENT LEARNING</span>
+                <span class="text-xs font-mono text-mist">SMART SYSTEMS</span>
               </div>
               <div class="z-10">
-                <span class="text-xs font-mono text-cyan font-bold tracking-wider">AGENTS • RAG • LLM</span>
+                <span class="text-xs font-mono text-cyan font-bold tracking-wider">PPO • DDQN • ADAPTIVE CONTROL</span>
                 <h3 class="font-display text-3xl text-white mt-1 leading-tight">
-                  Autonomous Multi-Agent Intelligence Mesh
+                  Smart Grid &amp; City Traffic RL Control
                 </h3>
               </div>
             </div>
             <div class="p-6 flex-1 flex flex-col justify-between">
-              <p class="text-mist text-xs sm:text-sm leading-relaxed mb-4">
-                Distributed multi-agent pipeline executing goal decomposition, asynchronous web and database retrieval, self-critique, and unified structured synthesis.
+              <p class="text-mist text-sm leading-relaxed mb-4">
+                Developed adaptive smart grid load management &amp; islanding detection with DDQN and PPO, plus dynamic smart-city traffic signal timing optimization using PPO.
               </p>
-              <div>
-                <div class="flex items-center gap-3 mb-4 text-xs font-mono text-bone">
-                  <span class="text-cyan font-bold">&gt;15 agents parallel</span>
-                  <span class="text-smoke">|</span>
-                  <span class="text-mist">Vector RAG</span>
-                </div>
-                <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-mist">
-                  <span class="px-2 py-0.5 rounded bg-white/5">Python</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">LangChain</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">ChromaDB</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">FastAPI</span>
-                </div>
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-mist">
+                <span class="px-2 py-0.5 rounded bg-white/5">PPO</span>
+                <span class="px-2 py-0.5 rounded bg-white/5">DDQN</span>
+                <span class="px-2 py-0.5 rounded bg-white/5">Deep Q-Learning</span>
+                <span class="px-2 py-0.5 rounded bg-white/5">PyTorch</span>
               </div>
             </div>
           </div>
 
-          <!-- Original 3: High-Throughput Distributed AI Inference Platform -->
-          <div onclick="openProjectModal('production')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col">
-            <div class="h-48 bg-gradient-to-br from-amber-950 via-zinc-900 to-black p-6 flex flex-col justify-between relative overflow-hidden">
-              <div class="absolute right-0 top-0 w-32 h-32 bg-gold/10 rounded-full blur-2xl"></div>
+          <!-- Original 3: Healthcare AI, Cybersecurity & IoT -->
+          <div onclick="openProjectModal('cyber')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col">
+            <div class="h-44 bg-gradient-to-br from-emerald-950 via-zinc-900 to-black p-6 flex flex-col justify-between relative overflow-hidden">
+              <div class="absolute right-0 top-0 w-32 h-32 bg-emerald/15 rounded-full blur-2xl"></div>
               <div class="flex items-center justify-between z-10">
-                <span class="px-2 py-0.5 rounded bg-gold/20 text-gold text-[10px] font-bold tracking-widest uppercase">ORIGINAL</span>
-                <span class="text-xs font-mono text-mist">2026</span>
+                <span class="px-2 py-0.5 rounded bg-emerald/20 text-emerald text-[10px] font-bold tracking-widest uppercase">GRAPH &amp; HEALTHCARE AI</span>
+                <span class="text-xs font-mono text-mist">EEG &amp; IOT</span>
               </div>
               <div class="z-10">
-                <span class="text-xs font-mono text-gold font-bold tracking-wider">SYSTEMS • CLOUD • MLOPs</span>
+                <span class="text-xs font-mono text-emerald font-bold tracking-wider">STGAT • CNN-RNN • TIME SERIES</span>
                 <h3 class="font-display text-3xl text-white mt-1 leading-tight">
-                  Distributed Neural Inference & Caching Gateway
+                  Seizure EEG, Grid STGAT &amp; Malware CNN
                 </h3>
               </div>
             </div>
             <div class="p-6 flex-1 flex flex-col justify-between">
-              <p class="text-mist text-xs sm:text-sm leading-relaxed mb-4">
-                Scalable microservice architecture for serving deep learning models with GPU batching, semantic embedding caching, and Dockerized orchestration under high concurrent load.
+              <p class="text-mist text-sm leading-relaxed mb-4">
+                Engineered multi-channel EEG neonatal seizure classification (CNN-RNN), smart grid cyber-attack detection (STGAT), Android system-call malware classification (CNN), and IoT crop yield forecasting (RNN).
               </p>
-              <div>
-                <div class="flex items-center gap-3 mb-4 text-xs font-mono text-bone">
-                  <span class="text-gold font-bold">99.9% Uptime</span>
-                  <span class="text-smoke">|</span>
-                  <span class="text-emerald">3x Throughput</span>
-                </div>
-                <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-mist">
-                  <span class="px-2 py-0.5 rounded bg-white/5">Docker</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">Redis</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">PostgreSQL</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">AWS</span>
-                </div>
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-mist">
+                <span class="px-2 py-0.5 rounded bg-white/5">STGAT</span>
+                <span class="px-2 py-0.5 rounded bg-white/5">CNN-RNN</span>
+                <span class="px-2 py-0.5 rounded bg-white/5">TensorFlow</span>
+                <span class="px-2 py-0.5 rounded bg-white/5">IoT Sensors</span>
               </div>
             </div>
           </div>
@@ -884,103 +886,127 @@
       </section>
 
       <!-- ==================================================== -->
-      <!-- SECTION: SEASONS (CAREER & RESEARCH JOURNEY)         -->
+      <!-- SECTION: CORE DOMAINS (GROUNDED IN EXPERIENCE)       -->
       <!-- ==================================================== -->
-      <section id="seasons" class="py-16 gutter border-t border-white/5 relative">
+      <section id="domains" data-section="domains" class="py-16 gutter border-t border-white/5 relative">
+        <div class="mb-8">
+          <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">END-TO-END WORKFLOWS</span>
+          <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
+            SPECIALIZED DOMAINS
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="glass p-6 rounded-2xl border border-white/10">
+            <div class="w-10 h-10 rounded-xl bg-crimson/10 border border-crimson/30 flex items-center justify-center text-crimson mb-4">
+              <i data-lucide="eye" class="w-5 h-5"></i>
+            </div>
+            <h4 class="text-lg font-bold text-white">Computer Vision</h4>
+            <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
+              Segmentation, underwater object detection, blind restoration, and micro-expression recognition using U-Net, YOLO, Swin, CSWin, PVT, and LS-ViT.
+            </p>
+          </div>
+
+          <div class="glass p-6 rounded-2xl border border-white/10">
+            <div class="w-10 h-10 rounded-xl bg-cyan/10 border border-cyan/30 flex items-center justify-center text-cyan mb-4">
+              <i data-lucide="cpu" class="w-5 h-5"></i>
+            </div>
+            <h4 class="text-lg font-bold text-white">Reinforcement Learning</h4>
+            <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
+              Adaptive real-time control using PPO, DDQN, and Deep Q-Learning for smart grid load balancing, islanding detection, and smart city traffic signals.
+            </p>
+          </div>
+
+          <div class="glass p-6 rounded-2xl border border-white/10">
+            <div class="w-10 h-10 rounded-xl bg-emerald/10 border border-emerald/30 flex items-center justify-center text-emerald mb-4">
+              <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+            </div>
+            <h4 class="text-lg font-bold text-white">Healthcare AI</h4>
+            <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
+              Clinical signal and imaging AI — neonatal seizure classification on multi-channel EEG data (CNN-RNN) and dermoscopic lesion analysis.
+            </p>
+          </div>
+
+          <div class="glass p-6 rounded-2xl border border-white/10">
+            <div class="w-10 h-10 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-4">
+              <i data-lucide="shield-alert" class="w-5 h-5"></i>
+            </div>
+            <h4 class="text-lg font-bold text-white">Cybersecurity &amp; IoT</h4>
+            <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
+              Smart grid attack detection with Spatio-Temporal Graph Attention (STGAT), Android malware sequence classification (CNN), and IoT time-series forecasting.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================== -->
+      <!-- SECTION: SEASONS (CAREER & EDUCATION JOURNEY)        -->
+      <!-- ==================================================== -->
+      <section id="seasons" data-section="seasons" class="py-16 gutter border-t border-white/5 relative">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
           <div>
-            <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">CAREER & RESEARCH ARC</span>
+            <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">THE TIMELINE</span>
             <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
-              SEASONS & EPISODES
+              SEASONS &amp; EPISODES
             </h2>
           </div>
 
-          <!-- Season Switcher Tabs -->
-          <div class="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
-            <button onclick="showSeason(1)" id="seasonBtn1" class="season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold glass text-mist hover:text-white transition">Season 1</button>
-            <button onclick="showSeason(2)" id="seasonBtn2" class="season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold bg-crimson text-white transition">Season 2</button>
-            <button onclick="showSeason(3)" id="seasonBtn3" class="season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold glass text-mist hover:text-white transition">Season 3</button>
-            <button onclick="showSeason(4)" id="seasonBtn4" class="season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold glass text-mist hover:text-white transition">Season 4</button>
+          <div class="flex items-center gap-2 overflow-x-auto pb-2">
+            <button onclick="showSeason(1)" id="seasonBtn1" class="season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold glass text-mist hover:text-white transition">S1: Education</button>
+            <button onclick="showSeason(2)" id="seasonBtn2" class="season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold bg-crimson text-white transition">S2: Vision &amp; Health</button>
+            <button onclick="showSeason(3)" id="seasonBtn3" class="season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold glass text-mist hover:text-white transition">S3: RL &amp; Cyber</button>
           </div>
         </div>
 
-        <!-- Season 1 Content (Foundations) -->
+        <!-- Season 1: Education -->
         <div id="seasonContent1" class="season-panel hidden space-y-4">
           <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <span class="text-gold font-mono text-xs font-bold">S01 : E01</span>
-              <h4 class="text-lg font-bold text-white mt-1">The Algorithmic Genesis</h4>
-              <p class="text-mist text-xs sm:text-sm mt-1">Mastery of Data Structures, Algorithms, Complexity Analysis, and Low-Level Performance (C, C++, Python).</p>
+              <h4 class="text-lg font-bold text-white mt-1">B.E. in Computer Science — Amrita College of Engineering and Technology</h4>
+              <p class="text-mist text-xs sm:text-sm mt-1">Built core foundations in Computer Science, Python, SQL, MATLAB, statistical analysis, and classical machine learning.</p>
             </div>
-            <span class="text-xs font-mono text-smoke whitespace-nowrap">850+ Problems Solved</span>
-          </div>
-          <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div>
-              <span class="text-gold font-mono text-xs font-bold">S01 : E02</span>
-              <h4 class="text-lg font-bold text-white mt-1">Mathematical & Statistical Foundations</h4>
-              <p class="text-mist text-xs sm:text-sm mt-1">Linear algebra, multivariable calculus, probability theory, and optimization fundamentals for Machine Learning.</p>
-            </div>
-            <span class="text-xs font-mono text-smoke whitespace-nowrap">Academic Honors</span>
+            <span class="text-xs font-mono text-smoke whitespace-nowrap">2019 – 2023</span>
           </div>
         </div>
 
-        <!-- Season 2 Content (AI & Research - Default active) -->
+        <!-- Season 2: Vision & Healthcare AI -->
         <div id="seasonContent2" class="season-panel space-y-4">
           <div class="glass p-5 rounded-xl border border-crimson/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <span class="text-crimson font-mono text-xs font-bold">S02 : E01</span>
-              <h4 class="text-lg font-bold text-white mt-1">Enter Spatio-Temporal Graph Attention</h4>
-              <p class="text-mist text-xs sm:text-sm mt-1">Formulating graph attention (GATConv) with dynamic temporal edge decay and adaptive rewiring for non-Euclidean physical entity modeling.</p>
+              <h4 class="text-lg font-bold text-white mt-1">ML Engineer @ Researcher Lyceum — Vision Transformers</h4>
+              <p class="text-mist text-xs sm:text-sm mt-1">Delivered pixel-level skin cancer segmentation (U-Net + Swin), underwater detection (YOLO + CSWin), blind restoration (PVT), and facial expression detection (LS-ViT).</p>
             </div>
-            <span class="text-xs font-mono text-emerald whitespace-nowrap">Core Research</span>
+            <span class="text-xs font-mono text-emerald whitespace-nowrap">Apr 2024 – 2025</span>
           </div>
           <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <span class="text-crimson font-mono text-xs font-bold">S02 : E02</span>
-              <h4 class="text-lg font-bold text-white mt-1">Hierarchical PPO & Uncertainty-Aware Rewards</h4>
-              <p class="text-mist text-xs sm:text-sm mt-1">Designing actor-critic reinforcement learning agents penalizing uncertainty to optimize multi-tiered decision policies.</p>
+              <h4 class="text-lg font-bold text-white mt-1">Clinical EEG Signal Modeling</h4>
+              <p class="text-mist text-xs sm:text-sm mt-1">Designed a CNN-RNN hybrid neonatal seizure detection system classifying seizure patterns across multi-channel EEG data.</p>
             </div>
-            <span class="text-xs font-mono text-smoke whitespace-nowrap">PyTorch 2.0+</span>
+            <span class="text-xs font-mono text-smoke whitespace-nowrap">Healthcare AI</span>
           </div>
         </div>
 
-        <!-- Season 3 Content (Autonomous Systems) -->
+        <!-- Season 3: RL, STGAT & Cybersecurity -->
         <div id="seasonContent3" class="season-panel hidden space-y-4">
           <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <span class="text-cyan font-mono text-xs font-bold">S03 : E01</span>
-              <h4 class="text-lg font-bold text-white mt-1">Autonomous Multi-Agent Networks</h4>
-              <p class="text-mist text-xs sm:text-sm mt-1">Architecting agentic swarms with tool calling, persistent scratchpad memory, and dynamic consensus protocols.</p>
+              <h4 class="text-lg font-bold text-white mt-1">Smart Grid STGAT &amp; Android Malware CNN</h4>
+              <p class="text-mist text-xs sm:text-sm mt-1">Built STGAT anomaly models for smart grid attack detection and CNN system-call classifiers for Android malware detection.</p>
             </div>
-            <span class="text-xs font-mono text-smoke whitespace-nowrap">LangChain & LLMs</span>
+            <span class="text-xs font-mono text-smoke whitespace-nowrap">Cybersecurity &amp; IoT</span>
           </div>
           <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <span class="text-cyan font-mono text-xs font-bold">S03 : E02</span>
-              <h4 class="text-lg font-bold text-white mt-1">Vector Search & Hybrid Retrieval (RAG)</h4>
-              <p class="text-mist text-xs sm:text-sm mt-1">Dense and sparse vector embeddings, semantic re-ranking, and low-latency knowledge base grounding.</p>
+              <h4 class="text-lg font-bold text-white mt-1">Deep RL Control &amp; Smart Agriculture Forecasting</h4>
+              <p class="text-mist text-xs sm:text-sm mt-1">Implemented DDQN &amp; PPO agents for smart grid load management and smart city traffic timing, plus RNN time-series crop yield models.</p>
             </div>
-            <span class="text-xs font-mono text-smoke whitespace-nowrap">ChromaDB & Pinecone</span>
-          </div>
-        </div>
-
-        <!-- Season 4 Content (Production & Scale) -->
-        <div id="seasonContent4" class="season-panel hidden space-y-4">
-          <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div>
-              <span class="text-emerald font-mono text-xs font-bold">S04 : E01</span>
-              <h4 class="text-lg font-bold text-white mt-1">Shipping AI Products to Production</h4>
-              <p class="text-mist text-xs sm:text-sm mt-1">Full-stack delivery: modern responsive interfaces, FastAPI backends, Docker Compose deployments, and cloud telemetry.</p>
-            </div>
-            <span class="text-xs font-mono text-smoke whitespace-nowrap">Docker & FastAPI</span>
-          </div>
-          <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div>
-              <span class="text-emerald font-mono text-xs font-bold">S04 : E02</span>
-              <h4 class="text-lg font-bold text-white mt-1">What's Next: Frontier Intelligence</h4>
-              <p class="text-mist text-xs sm:text-sm mt-1">Currently building next-gen multimodal reasoning engines and autonomous physical AI systems.</p>
-            </div>
-            <span class="text-xs font-mono text-crimson whitespace-nowrap">Now Streaming</span>
+            <span class="text-xs font-mono text-crimson whitespace-nowrap">2025 – Apr 2026</span>
           </div>
         </div>
       </section>
@@ -988,172 +1014,122 @@
       <!-- ==================================================== -->
       <!-- SECTION: SKILLS MATRIX                               -->
       <!-- ==================================================== -->
-      <section id="skills" class="py-16 gutter border-t border-white/5 relative">
+      <section id="skills" data-section="skills" class="py-16 gutter border-t border-white/5 relative">
         <div class="mb-8">
-          <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">TECHNICAL INVENTORY</span>
+          <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">CURATED STACK</span>
           <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
             SKILLS MATRIX
           </h2>
-          <p class="text-smoke text-sm mt-1">Periodic table of languages, frameworks, and system architectures.</p>
+          <p class="text-smoke text-sm mt-1">Core frameworks, architectures, and engineering tools used in production.</p>
         </div>
 
-        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 sm:gap-4">
-          <!-- Skill Tile 1 -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 sm:gap-4">
           <div class="glass p-4 rounded-xl border border-white/10 hover:border-crimson transition group">
-            <span class="text-[10px] font-mono text-crimson font-bold block mb-1">AI.01</span>
+            <span class="text-[10px] font-mono text-crimson font-bold block mb-1">DL.01</span>
             <span class="font-display text-2xl text-white group-hover:text-crimson transition">PyTorch</span>
-            <span class="text-[11px] text-smoke block mt-1">Deep Learning & GNNs</span>
+            <span class="text-[11px] text-smoke block mt-1">Custom Vision, GNN &amp; RL</span>
           </div>
-          <!-- Skill Tile 2 -->
           <div class="glass p-4 rounded-xl border border-white/10 hover:border-crimson transition group">
-            <span class="text-[10px] font-mono text-crimson font-bold block mb-1">AI.02</span>
-            <span class="font-display text-2xl text-white group-hover:text-crimson transition">PPO / RL</span>
-            <span class="text-[11px] text-smoke block mt-1">Actor-Critic Policies</span>
+            <span class="text-[10px] font-mono text-crimson font-bold block mb-1">DL.02</span>
+            <span class="font-display text-2xl text-white group-hover:text-crimson transition">TensorFlow</span>
+            <span class="text-[11px] text-smoke block mt-1">Keras &amp; Sequence Models</span>
           </div>
-          <!-- Skill Tile 3 -->
           <div class="glass p-4 rounded-xl border border-white/10 hover:border-cyan transition group">
-            <span class="text-[10px] font-mono text-cyan font-bold block mb-1">LG.01</span>
-            <span class="font-display text-2xl text-white group-hover:text-cyan transition">Python</span>
-            <span class="text-[11px] text-smoke block mt-1">Core & Scientific</span>
+            <span class="text-[10px] font-mono text-cyan font-bold block mb-1">CV.01</span>
+            <span class="font-display text-2xl text-white group-hover:text-cyan transition">Vision ViTs</span>
+            <span class="text-[11px] text-smoke block mt-1">Swin, CSWin, PVT, LS-ViT</span>
           </div>
-          <!-- Skill Tile 4 -->
           <div class="glass p-4 rounded-xl border border-white/10 hover:border-cyan transition group">
-            <span class="text-[10px] font-mono text-cyan font-bold block mb-1">LG.02</span>
-            <span class="font-display text-2xl text-white group-hover:text-cyan transition">C / C++</span>
-            <span class="text-[11px] text-smoke block mt-1">High Performance & DSA</span>
+            <span class="text-[10px] font-mono text-cyan font-bold block mb-1">CV.02</span>
+            <span class="font-display text-2xl text-white group-hover:text-cyan transition">YOLO &amp; U-Net</span>
+            <span class="text-[11px] text-smoke block mt-1">OpenCV, Detection &amp; Seg</span>
           </div>
-          <!-- Skill Tile 5 -->
           <div class="glass p-4 rounded-xl border border-white/10 hover:border-emerald transition group">
-            <span class="text-[10px] font-mono text-emerald font-bold block mb-1">AI.03</span>
-            <span class="font-display text-2xl text-white group-hover:text-emerald transition">STGAT</span>
-            <span class="text-[11px] text-smoke block mt-1">Graph Attention Nets</span>
+            <span class="text-[10px] font-mono text-emerald font-bold block mb-1">RL.01</span>
+            <span class="font-display text-2xl text-white group-hover:text-emerald transition">PPO &amp; DDQN</span>
+            <span class="text-[11px] text-smoke block mt-1">Deep Q-Learning Policies</span>
           </div>
-          <!-- Skill Tile 6 -->
           <div class="glass p-4 rounded-xl border border-white/10 hover:border-emerald transition group">
-            <span class="text-[10px] font-mono text-emerald font-bold block mb-1">AI.04</span>
-            <span class="font-display text-2xl text-white group-hover:text-emerald transition">LLMs & RAG</span>
-            <span class="text-[11px] text-smoke block mt-1">Agents & Retrieval</span>
+            <span class="text-[10px] font-mono text-emerald font-bold block mb-1">GR.01</span>
+            <span class="font-display text-2xl text-white group-hover:text-emerald transition">STGAT &amp; RNN</span>
+            <span class="text-[11px] text-smoke block mt-1">CNN-RNN, LSTM, Graph AI</span>
           </div>
-          <!-- Skill Tile 7 -->
           <div class="glass p-4 rounded-xl border border-white/10 hover:border-gold transition group">
-            <span class="text-[10px] font-mono text-gold font-bold block mb-1">BE.01</span>
-            <span class="font-display text-2xl text-white group-hover:text-gold transition">FastAPI</span>
-            <span class="text-[11px] text-smoke block mt-1">Async Microservices</span>
+            <span class="text-[10px] font-mono text-gold font-bold block mb-1">NL.01</span>
+            <span class="font-display text-2xl text-white group-hover:text-gold transition">Hugging Face</span>
+            <span class="text-[11px] text-smoke block mt-1">Transformers, NLTK, spaCy</span>
           </div>
-          <!-- Skill Tile 8 -->
           <div class="glass p-4 rounded-xl border border-white/10 hover:border-gold transition group">
-            <span class="text-[10px] font-mono text-gold font-bold block mb-1">BE.02</span>
-            <span class="font-display text-2xl text-white group-hover:text-gold transition">Docker</span>
-            <span class="text-[11px] text-smoke block mt-1">Containers & Compose</span>
+            <span class="text-[10px] font-mono text-gold font-bold block mb-1">ML.01</span>
+            <span class="font-display text-2xl text-white group-hover:text-gold transition">XGBoost</span>
+            <span class="text-[11px] text-smoke block mt-1">LightGBM &amp; Scikit-learn</span>
           </div>
-          <!-- Skill Tile 9 -->
-          <div class="glass p-4 rounded-xl border border-white/10 hover:border-purple-400 transition group">
-            <span class="text-[10px] font-mono text-purple-400 font-bold block mb-1">DB.01</span>
-            <span class="font-display text-2xl text-white group-hover:text-purple-400 transition">PostgreSQL</span>
-            <span class="text-[11px] text-smoke block mt-1">Relational & pgvector</span>
-          </div>
-          <!-- Skill Tile 10 -->
-          <div class="glass p-4 rounded-xl border border-white/10 hover:border-purple-400 transition group">
-            <span class="text-[10px] font-mono text-purple-400 font-bold block mb-1">DB.02</span>
-            <span class="font-display text-2xl text-white group-hover:text-purple-400 transition">Redis</span>
-            <span class="text-[11px] text-smoke block mt-1">In-Memory Caching</span>
-          </div>
-          <!-- Skill Tile 11 -->
           <div class="glass p-4 rounded-xl border border-white/10 hover:border-white transition group">
-            <span class="text-[10px] font-mono text-mist font-bold block mb-1">FE.01</span>
-            <span class="font-display text-2xl text-white group-hover:text-crimson transition">Tailwind</span>
-            <span class="text-[11px] text-smoke block mt-1">Modern UI & React</span>
+            <span class="text-[10px] font-mono text-mist font-bold block mb-1">LG.01</span>
+            <span class="font-display text-2xl text-white group-hover:text-crimson transition">Python &amp; SQL</span>
+            <span class="text-[11px] text-smoke block mt-1">MATLAB, Pandas, NumPy</span>
           </div>
-          <!-- Skill Tile 12 -->
           <div class="glass p-4 rounded-xl border border-white/10 hover:border-white transition group">
-            <span class="text-[10px] font-mono text-mist font-bold block mb-1">CL.01</span>
-            <span class="font-display text-2xl text-white group-hover:text-cyan transition">AWS Cloud</span>
-            <span class="text-[11px] text-smoke block mt-1">EC2, S3, Lambda & AI</span>
+            <span class="text-[10px] font-mono text-mist font-bold block mb-1">DB.01</span>
+            <span class="font-display text-2xl text-white group-hover:text-cyan transition">PostgreSQL</span>
+            <span class="text-[11px] text-smoke block mt-1">MySQL, Power BI &amp; Git</span>
           </div>
         </div>
       </section>
 
       <!-- ==================================================== -->
-      <!-- SECTION: ACHIEVEMENTS & MILESTONES                   -->
+      <!-- SECTION: ABOUT & CREDENTIALS                         -->
       <!-- ==================================================== -->
-      <section id="achievements" class="py-16 gutter border-t border-white/5 relative">
-        <div class="mb-8">
-          <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">HONORS & RECOGNITION</span>
-          <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
-            TOP MOMENTS & LAURELS
-          </h2>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div class="glass p-6 rounded-2xl border border-white/10 flex flex-col justify-between">
-            <div>
-              <div class="w-10 h-10 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-4">
-                <i data-lucide="award" class="w-5 h-5"></i>
+      <section id="about" data-section="about" class="py-16 gutter border-t border-white/5 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-5">
+            <div class="relative aspect-[4/3] lg:aspect-[4/5] rounded-2xl overflow-hidden glass border border-white/10 flex flex-col items-center justify-center p-8 text-center">
+              <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(229,9,20,0.22),transparent_70%)]"></div>
+              <div class="relative z-10 w-28 h-28 rounded-2xl bg-gradient-to-br from-crimson via-red-900 to-black flex items-center justify-center shadow-2xl border border-white/15 mb-5">
+                <span class="font-display text-6xl text-white tracking-wider">GK</span>
               </div>
-              <span class="text-gold font-mono text-xs font-bold uppercase">Research Milestone</span>
-              <h4 class="text-xl font-bold text-white mt-1">Novel STGAT + PPO Formulation</h4>
-              <p class="text-mist text-xs sm:text-sm mt-2">Engineered uncertainty-aware graph attention with hierarchical policy optimization for intelligent agricultural decision systems.</p>
+              <p class="relative z-10 font-mono text-[11px] tracking-[0.28em] text-crimson uppercase">Starring</p>
+              <h3 class="relative z-10 font-display text-4xl text-white mt-1">GOWTHAM K</h3>
+              <p class="relative z-10 text-xs text-mist mt-1">ML Engineer • Nagercoil, Tamil Nadu</p>
             </div>
-            <div class="mt-6 pt-4 border-t border-white/5 text-xs font-mono text-smoke">PyTorch Research Paper</div>
           </div>
 
-          <div class="glass p-6 rounded-2xl border border-white/10 flex flex-col justify-between">
-            <div>
-              <div class="w-10 h-10 rounded-xl bg-crimson/10 border border-crimson/30 flex items-center justify-center text-crimson mb-4">
-                <i data-lucide="code" class="w-5 h-5"></i>
+          <div class="lg:col-span-7">
+            <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">THE PILOT</span>
+            <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide mt-1 mb-4">
+              ABOUT ME
+            </h2>
+            <p class="font-serif italic text-2xl sm:text-3xl text-bone/95 leading-snug mb-6">
+              “Applying classical ML, Vision Transformers, Graph Attention, and Deep Reinforcement Learning to complex real-world research problems.”
+            </p>
+            <p class="text-mist text-sm sm:text-base leading-relaxed mb-8">
+              I'm a Machine Learning Engineer with 2 years of hands-on experience at <strong class="text-white">Researcher Lyceum</strong> designing, training, and evaluating end-to-end models across Computer Vision, NLP, Time Series, Healthcare AI, and Smart Systems.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+              <div class="glass p-4 rounded-xl border border-white/10">
+                <span class="text-[11px] font-mono text-smoke uppercase block">Experience</span>
+                <span class="text-white font-semibold block mt-1">ML Engineer • Researcher Lyceum</span>
+                <span class="text-xs text-mist">Apr 2024 – Apr 2026</span>
               </div>
-              <span class="text-crimson font-mono text-xs font-bold uppercase">Algorithmic Excellence</span>
-              <h4 class="text-xl font-bold text-white mt-1">850+ Problems Solved</h4>
-              <p class="text-mist text-xs sm:text-sm mt-2">Ranked problem solver across LeetCode, CodeChef, and HackerRank. Deep mastery of graph algorithms, dynamic programming, and greedy optimization.</p>
-            </div>
-            <div class="mt-6 pt-4 border-t border-white/5 text-xs font-mono text-smoke">DSA & Competitive Coding</div>
-          </div>
-
-          <div class="glass p-6 rounded-2xl border border-white/10 flex flex-col justify-between">
-            <div>
-              <div class="w-10 h-10 rounded-xl bg-cyan/10 border border-cyan/30 flex items-center justify-center text-cyan mb-4">
-                <i data-lucide="cloud" class="w-5 h-5"></i>
+              <div class="glass p-4 rounded-xl border border-white/10">
+                <span class="text-[11px] font-mono text-smoke uppercase block">Education</span>
+                <span class="text-white font-semibold block mt-1">B.E. Computer Science</span>
+                <span class="text-xs text-mist">Amrita College of Engineering (2019–2023)</span>
               </div>
-              <span class="text-cyan font-mono text-xs font-bold uppercase">Cloud & AI Credentials</span>
-              <h4 class="text-xl font-bold text-white mt-1">AWS Certified & Verified</h4>
-              <p class="text-mist text-xs sm:text-sm mt-2">Demonstrated expertise in cloud architecture, distributed systems, deep learning workloads, and database engineering.</p>
+              <div class="glass p-4 rounded-xl border border-white/10">
+                <span class="text-[11px] font-mono text-smoke uppercase block">Core Stack</span>
+                <span class="text-white font-semibold block mt-1">Python, PyTorch, TensorFlow</span>
+                <span class="text-xs text-mist">Transformers, RL, Graph Attention</span>
+              </div>
+              <div class="glass p-4 rounded-xl border border-white/10">
+                <span class="text-[11px] font-mono text-smoke uppercase block">Resume PDF</span>
+                <button onclick="openResumeModal()" class="text-crimson hover:text-crimson2 font-semibold mt-1 inline-flex items-center gap-1.5">
+                  <span>View &amp; Download CV</span>
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </button>
+              </div>
             </div>
-            <div class="mt-6 pt-4 border-t border-white/5 text-xs font-mono text-smoke">Industry Certifications</div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ==================================================== -->
-      <!-- SECTION: FINAL CTA / CONTACT (NETFLIX STYLE)         -->
-      <!-- ==================================================== -->
-      <section id="contact" class="py-24 gutter border-t border-white/5 relative text-center">
-        <div class="max-w-2xl mx-auto">
-          <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">READY TO BUILD?</span>
-          <h2 class="font-display text-5xl sm:text-7xl text-white tracking-wide mt-2 mb-4">
-            START STREAMING WITH GOWTHAM
-          </h2>
-          <p class="text-mist text-base sm:text-lg mb-8">
-            Ready to collaborate on cutting-edge AI/ML research, agentic architectures, or build high-impact production products?
-          </p>
-
-          <form onsubmit="handleContact(event)" class="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-lg mx-auto mb-8">
-            <input type="email" id="contactEmail" required placeholder="Enter your email address" class="w-full sm:w-auto flex-1 px-5 py-4 rounded-lg bg-ink2 border border-white/20 text-white placeholder-smoke focus:outline-none focus:border-crimson text-sm" />
-            <button type="submit" class="w-full sm:w-auto px-8 py-4 bg-crimson hover:bg-crimson2 text-white font-bold text-sm tracking-widest uppercase rounded-lg transition-all shadow-lg flex items-center justify-center gap-2">
-              <span>Connect</span>
-              <i data-lucide="chevron-right" class="w-4 h-4"></i>
-            </button>
-          </form>
-
-          <div class="flex items-center justify-center gap-6 text-mist text-sm">
-            <a href="mailto:kgowtham1502@gmail.com" class="hover:text-white transition flex items-center gap-2">
-              <i data-lucide="mail" class="w-4 h-4 text-crimson"></i>
-              <span>kgowtham1502@gmail.com</span>
-            </a>
-            <span class="text-smoke">|</span>
-            <a href="https://github.com/Gowthamk1502-cyber" target="_blank" class="hover:text-white transition flex items-center gap-2">
-              <i data-lucide="github" class="w-4 h-4"></i>
-              <span>github.com/Gowthamk1502-cyber</span>
-            </a>
           </div>
         </div>
       </section>
@@ -1161,11 +1137,51 @@
     </div><!-- End dynamicSectionsContainer -->
 
     <!-- ====================================================== -->
+    <!-- FINAL CTA / CONTACT                                    -->
+    <!-- ====================================================== -->
+    <section id="contact" class="py-24 gutter border-t border-white/5 relative text-center">
+      <div class="max-w-2xl mx-auto">
+        <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">THE NEXT EPISODE</span>
+        <h2 class="font-display text-5xl sm:text-7xl text-white tracking-wide mt-2 mb-4">
+          LET'S BUILD TOGETHER
+        </h2>
+        <p class="text-mist text-base sm:text-lg mb-8">
+          Open to ML Engineer roles, Computer Vision &amp; RL collaborations, and applied AI product engineering.
+        </p>
+
+        <form onsubmit="handleContact(event)" class="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-lg mx-auto mb-8">
+          <input type="email" id="contactEmail" required placeholder="Enter your email address" class="w-full sm:w-auto flex-1 px-5 py-4 rounded-lg bg-ink2 border border-white/20 text-white placeholder-smoke focus:outline-none focus:border-crimson text-sm" />
+          <button type="submit" class="w-full sm:w-auto px-8 py-4 bg-crimson hover:bg-crimson2 text-white font-bold text-sm tracking-widest uppercase rounded-lg transition-all shadow-lg flex items-center justify-center gap-2">
+            <span>Connect</span>
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
+        </form>
+
+        <div class="flex flex-wrap items-center justify-center gap-5 text-mist text-sm">
+          <a href="mailto:kgowtham1502@gmail.com" class="hover:text-white transition flex items-center gap-2">
+            <i data-lucide="mail" class="w-4 h-4 text-crimson"></i>
+            <span>kgowtham1502@gmail.com</span>
+          </a>
+          <span class="text-smoke hidden sm:inline">|</span>
+          <a href="https://www.linkedin.com/in/gowtham-k-49517839a" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-2">
+            <i data-lucide="linkedin" class="w-4 h-4 text-cyan"></i>
+            <span>LinkedIn</span>
+          </a>
+          <span class="text-smoke hidden sm:inline">|</span>
+          <a href="https://github.com/Gowthamk1502-cyber" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-2">
+            <i data-lucide="github" class="w-4 h-4"></i>
+            <span>GitHub</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================== -->
     <!-- FOOTER                                                 -->
     <!-- ====================================================== -->
     <footer class="py-10 gutter border-t border-white/5 text-xs text-smoke flex flex-col sm:flex-row items-center justify-between gap-4 font-mono">
       <div>
-        <span>&copy; 2026 GOWTHAM K. ALL RIGHTS RESERVED. A GOWTHAM ORIGINAL.</span>
+        <span>&copy; 2026 GOWTHAM K • NAGERCOIL, TAMIL NADU</span>
       </div>
       <div class="flex items-center gap-6">
         <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="hover:text-white transition flex items-center gap-1">
@@ -1183,51 +1199,38 @@
   <!-- ======================================================== -->
   <div id="demoSimulatorModal" class="fixed inset-0 z-[250] bg-black/90 backdrop-blur-md flex items-center justify-center p-4 hidden">
     <div class="glass max-w-2xl w-full rounded-2xl border border-white/15 p-6 sm:p-8 relative max-h-[90vh] overflow-y-auto">
-      <button onclick="closeDemoSimulator()" class="absolute top-5 right-5 text-mist hover:text-white p-2">
+      <button onclick="closeDemoSimulator()" class="absolute top-5 right-5 text-mist hover:text-white p-2" aria-label="Close demo">
         <i data-lucide="x" class="w-6 h-6"></i>
       </button>
 
       <div class="flex items-center gap-2 text-crimson font-mono text-xs font-bold uppercase tracking-wider mb-2">
         <i data-lucide="terminal" class="w-4 h-4"></i>
-        <span>Interactive Live Simulation</span>
+        <span>Interactive Architecture Sandbox</span>
       </div>
-      <h3 id="demoTitle" class="font-display text-3xl sm:text-4xl text-white mb-2">AgriVision AI STGAT Engine</h3>
+      <h3 id="demoTitle" class="font-display text-3xl sm:text-4xl text-white mb-2">DermaVision AI</h3>
       <p id="demoDesc" class="text-mist text-xs sm:text-sm mb-6">
-        Run real-time Spatio-Temporal Graph inference and PPO policy decisions on sample sensor & vision feeds.
+        Interactive pipeline walkthrough showing data preprocessing, backbone forward pass, and output structure.
       </p>
 
-      <!-- Simulation Controls -->
       <div class="space-y-4 mb-6">
         <div>
-          <label class="block text-xs font-mono text-smoke mb-1 uppercase">Select Batch Input Sample</label>
+          <label class="block text-xs font-mono text-smoke mb-1 uppercase">Select Input Scenario</label>
           <select id="demoSampleSelect" onchange="updateDemoSample()" class="w-full bg-ink2 border border-white/20 rounded-lg p-2.5 text-sm text-bone focus:border-crimson focus:outline-none">
-            <option value="apples">Sample Batch A: High-density Apple Inventory (Storage Day 14)</option>
-            <option value="citrus">Sample Batch B: Citrus Transshipment (Varying Temperature)</option>
-            <option value="bananas">Sample Batch C: Accelerated Ethylene Dynamic (Critical Ripe)</option>
           </select>
         </div>
 
-        <div>
-          <div class="flex items-center justify-between text-xs font-mono text-smoke mb-1">
-            <span>Graph Attention Risk Sensitivity (&alpha;)</span>
-            <span id="alphaVal" class="text-crimson font-bold">0.45</span>
-          </div>
-          <input type="range" min="0.1" max="0.9" step="0.05" value="0.45" oninput="document.getElementById('alphaVal').innerText = this.value" class="w-full accent-crimson cursor-pointer" />
-        </div>
-
         <button onclick="runInferenceSimulation()" id="btnRunInference" class="w-full py-3 bg-crimson hover:bg-crimson2 text-white font-bold text-xs tracking-widest uppercase rounded-lg transition flex items-center justify-center gap-2">
-          <i data-lucide="cpu" class="w-4 h-4"></i>
-          <span>Execute STGAT + PPO Inference</span>
+          <i data-lucide="play" class="w-4 h-4 fill-white"></i>
+          <span>Run Pipeline Simulation</span>
         </button>
       </div>
 
-      <!-- Live Terminal / Results Window -->
       <div class="bg-black/80 rounded-xl p-4 font-mono text-xs border border-white/10">
         <div class="flex items-center justify-between pb-2 mb-2 border-b border-white/10 text-smoke">
-          <span>Inference Output Log</span>
+          <span>Pipeline Execution Log</span>
           <span id="inferStatus" class="text-emerald">Ready</span>
         </div>
-        <pre id="inferLogs" class="text-bone whitespace-pre-wrap leading-relaxed max-h-48 overflow-y-auto">Click "Execute STGAT + PPO Inference" to compute spatial graph embeddings and policy actions.</pre>
+        <pre id="inferLogs" class="text-bone whitespace-pre-wrap leading-relaxed max-h-56 overflow-y-auto">Select a scenario and run the pipeline simulation.</pre>
       </div>
     </div>
   </div>
@@ -1237,42 +1240,29 @@
   <!-- ======================================================== -->
   <div id="projectModal" class="fixed inset-0 z-[250] bg-black/90 backdrop-blur-md flex items-center justify-center p-4 hidden">
     <div class="glass max-w-3xl w-full rounded-2xl border border-white/15 p-6 sm:p-8 relative max-h-[90vh] overflow-y-auto">
-      <button onclick="closeProjectModal()" class="absolute top-5 right-5 text-mist hover:text-white p-2">
+      <button onclick="closeProjectModal()" class="absolute top-5 right-5 text-mist hover:text-white p-2" aria-label="Close modal">
         <i data-lucide="x" class="w-6 h-6"></i>
       </button>
 
-      <span id="modalProjectCategory" class="text-crimson font-mono text-xs font-bold uppercase tracking-widest block mb-1">AI / ML ORIGINAL</span>
-      <h3 id="modalProjectTitle" class="font-display text-4xl sm:text-5xl text-white mb-4">Project Title</h3>
-      
-      <p id="modalProjectLogline" class="text-bone/90 text-sm sm:text-base leading-relaxed mb-6">
-        Detailed architecture summary.
-      </p>
+      <span id="modalProjectCategory" class="text-crimson font-mono text-xs font-bold uppercase tracking-widest block mb-1">DOMAIN</span>
+      <h3 id="modalProjectTitle" class="font-display text-4xl sm:text-5xl text-white mb-4">Title</h3>
 
-      <!-- Metrics Row -->
-      <div id="modalProjectMetrics" class="grid grid-cols-2 sm:grid-cols-4 gap-3 my-6 p-4 rounded-xl bg-black/50 border border-white/5 font-mono text-center">
-        <!-- Injected via JS -->
-      </div>
+      <p id="modalProjectLogline" class="text-bone/90 text-sm sm:text-base leading-relaxed mb-6"></p>
 
-      <!-- Key Innovations List -->
       <div class="mb-6">
-        <h4 class="text-xs font-mono text-smoke uppercase tracking-wider mb-2">Novel Contributions & Architecture</h4>
-        <ul id="modalProjectFeatures" class="space-y-2 text-sm text-mist list-disc list-inside">
-          <!-- Injected via JS -->
-        </ul>
+        <h4 class="text-xs font-mono text-smoke uppercase tracking-wider mb-3">Models &amp; Systems Implemented</h4>
+        <ul id="modalProjectFeatures" class="space-y-2.5 text-sm text-mist list-disc list-inside"></ul>
       </div>
 
-      <!-- Stack -->
       <div class="mb-8">
         <h4 class="text-xs font-mono text-smoke uppercase tracking-wider mb-2">Tech Stack</h4>
-        <div id="modalProjectStack" class="flex flex-wrap gap-2 text-xs font-mono">
-          <!-- Injected via JS -->
-        </div>
+        <div id="modalProjectStack" class="flex flex-wrap gap-2 text-xs font-mono"></div>
       </div>
 
       <div class="flex items-center gap-4 pt-4 border-t border-white/10">
-        <a id="modalProjectGithub" href="https://github.com/Gowthamk1502-cyber" target="_blank" class="px-6 py-3 bg-crimson hover:bg-crimson2 text-white font-bold text-xs tracking-wider uppercase rounded-lg transition flex items-center gap-2">
+        <a id="modalProjectGithub" href="https://github.com/Gowthamk1502-cyber" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-crimson hover:bg-crimson2 text-white font-bold text-xs tracking-wider uppercase rounded-lg transition flex items-center gap-2">
           <i data-lucide="github" class="w-4 h-4"></i>
-          <span>View GitHub Repository</span>
+          <span>GitHub Profile</span>
         </a>
         <button onclick="closeProjectModal()" class="px-6 py-3 glass hover:bg-white/15 text-mist hover:text-white text-xs tracking-wider uppercase rounded-lg transition">
           Close
@@ -1286,17 +1276,14 @@
   <!-- ======================================================== -->
   <div id="introModal" class="fixed inset-0 z-[260] bg-black/95 backdrop-blur-xl flex items-center justify-center p-4 hidden">
     <div class="max-w-3xl w-full text-center relative px-4">
-      <button onclick="closeIntroModal()" class="absolute top-[-40px] right-2 text-mist hover:text-white p-2">
+      <button onclick="closeIntroModal()" class="absolute top-[-40px] right-2 text-mist hover:text-white p-2" aria-label="Close trailer">
         <i data-lucide="x" class="w-6 h-6"></i>
       </button>
 
-      <span id="slideKicker" class="text-crimson font-mono text-xs font-bold tracking-[0.25em] uppercase block mb-3">ACT I : THE VISION</span>
-      <h3 id="slideTitle" class="font-display text-5xl sm:text-7xl text-white mb-6">AI That Solves Real Physical Dynamics</h3>
-      <p id="slideBody" class="font-serif italic text-lg sm:text-2xl text-bone/90 max-w-xl mx-auto leading-relaxed mb-8">
-        "Bridging deep geometric neural networks with autonomous reinforcement learning."
-      </p>
+      <span id="slideKicker" class="text-crimson font-mono text-xs font-bold tracking-[0.25em] uppercase block mb-3">ACT I</span>
+      <h3 id="slideTitle" class="font-display text-5xl sm:text-7xl text-white mb-6">Title</h3>
+      <p id="slideBody" class="font-serif italic text-lg sm:text-2xl text-bone/90 max-w-xl mx-auto leading-relaxed mb-8"></p>
 
-      <!-- Slide Dots / Progress -->
       <div class="flex items-center justify-center gap-2 mb-8">
         <span class="slide-dot w-8 h-1 rounded-full bg-crimson transition-all"></span>
         <span class="slide-dot w-2 h-1 rounded-full bg-white/20 transition-all"></span>
@@ -1305,7 +1292,7 @@
       </div>
 
       <div class="flex items-center justify-center gap-4">
-        <button onclick="prevSlide()" class="p-3 glass hover:bg-white/10 rounded-full text-white">
+        <button onclick="prevSlide()" class="p-3 glass hover:bg-white/10 rounded-full text-white" aria-label="Previous slide">
           <i data-lucide="chevron-left" class="w-5 h-5"></i>
         </button>
         <button onclick="nextSlide()" class="px-8 py-3 bg-crimson hover:bg-crimson2 text-white font-bold text-xs tracking-widest uppercase rounded-full transition flex items-center gap-2">
@@ -1321,187 +1308,235 @@
   <!-- ======================================================== -->
   <div id="resumeModal" class="fixed inset-0 z-[250] bg-black/90 backdrop-blur-md flex items-center justify-center p-4 hidden">
     <div class="glass max-w-4xl w-full rounded-2xl border border-white/15 p-6 sm:p-8 relative max-h-[92vh] overflow-y-auto">
-      <button onclick="closeResumeModal()" class="absolute top-5 right-5 text-mist hover:text-white p-2">
+      <button onclick="closeResumeModal()" class="absolute top-5 right-5 text-mist hover:text-white p-2" aria-label="Close resume">
         <i data-lucide="x" class="w-6 h-6"></i>
       </button>
 
       <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-6 mb-6 border-b border-white/10 gap-4">
         <div>
           <h3 class="font-display text-4xl text-white">GOWTHAM K</h3>
-          <p class="text-crimson font-mono text-xs uppercase tracking-wider mt-0.5">AI / ML Engineer & Product Architect</p>
-          <p class="text-smoke text-xs font-mono mt-1">kgowtham1502@gmail.com • github.com/Gowthamk1502-cyber</p>
+          <p class="text-crimson font-mono text-xs uppercase tracking-wider mt-0.5">ML Engineer | Python · PyTorch · TensorFlow | NLP · CV · Deep Learning</p>
+          <p class="text-smoke text-xs font-mono mt-1">Nagercoil, Tamil Nadu • kgowtham1502@gmail.com • github.com/Gowthamk1502-cyber</p>
         </div>
-        <div class="flex items-center gap-3">
-          <button onclick="window.print()" class="px-5 py-2.5 bg-crimson hover:bg-crimson2 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center gap-2">
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="./public/assets/Gowtham_K_Resume.pdf" download="Gowtham_K_Resume.pdf" class="px-5 py-2.5 bg-crimson hover:bg-crimson2 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center gap-2">
+            <i data-lucide="download" class="w-4 h-4"></i>
+            <span>Download PDF</span>
+          </a>
+          <button onclick="window.print()" class="px-4 py-2.5 glass hover:bg-white/10 text-bone font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center gap-2">
             <i data-lucide="printer" class="w-4 h-4"></i>
-            <span>Print / Save PDF</span>
+            <span>Print</span>
           </button>
         </div>
       </div>
 
-      <!-- Resume Sections -->
       <div class="space-y-6 text-sm text-mist">
         <div>
-          <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Executive Summary</h4>
+          <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Summary</h4>
           <p class="leading-relaxed">
-            AI & Machine Learning Engineer specializing in Spatio-Temporal Graph Attention Networks (STGAT), Hierarchical Proximal Policy Optimization (PPO), and LLM-powered autonomous multi-agent systems. Proven experience in turning algorithmic models into high-throughput scalable microservices and products.
+            Machine Learning Engineer with 2 years of hands-on experience designing, developing, and evaluating ML models across NLP, Computer Vision, Time Series, Tabular Data, and Recommendation Systems. Skilled in end-to-end ML workflows — data preprocessing, feature engineering, model selection, training, hyperparameter tuning, and evaluation.
           </p>
         </div>
 
         <div>
-          <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Core AI / ML Research & Engineering</h4>
-          <div class="space-y-3">
-            <div>
-              <div class="flex justify-between text-white font-semibold">
-                <span>Intelligent Spatio-Temporal Quality Management Framework</span>
-                <span class="text-xs font-mono text-smoke">2026</span>
-              </div>
-              <p class="text-xs text-mist mt-1">
-                Authored novel PyTorch architecture integrating ResNet18 spatial feature extraction, dynamic cosine-similarity graph rewiring, temporal edge decay, and uncertainty-aware PPO reinforcement learning.
-              </p>
+          <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Work Experience — Researcher Lyceum (Apr 2024 – Apr 2026)</h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs leading-relaxed">
+            <div class="bg-black/30 p-4 rounded-xl border border-white/5">
+              <strong class="text-white block mb-1.5">Computer Vision</strong>
+              <ul class="space-y-1.5 list-disc list-inside">
+                <li>Skin cancer segmentation using U-Net and Swin Transformer.</li>
+                <li>Underwater object detection pipeline using YOLO and CSWin Transformer.</li>
+                <li>Blind image restoration model using Pyramid Vision Transformer (PVT).</li>
+                <li>Micro &amp; macro facial expression detection using LS-ViT in MATLAB.</li>
+              </ul>
             </div>
-            <div>
-              <div class="flex justify-between text-white font-semibold">
-                <span>Autonomous Multi-Agent AI Workflow Engine</span>
-                <span class="text-xs font-mono text-smoke">2026</span>
-              </div>
-              <p class="text-xs text-mist mt-1">
-                Built distributed agentic pipelines using LangChain, ChromaDB vector RAG, and FastAPI with sub-120ms orchestration latency.
-              </p>
+            <div class="bg-black/30 p-4 rounded-xl border border-white/5">
+              <strong class="text-white block mb-1.5">Smart Systems &amp; Reinforcement Learning</strong>
+              <ul class="space-y-1.5 list-disc list-inside">
+                <li>Smart grid load management &amp; islanding detection with DDQN &amp; PPO.</li>
+                <li>Smart city traffic management system using PPO reinforcement learning.</li>
+                <li>Smart agriculture yield prediction model using RNN &amp; IoT time series.</li>
+              </ul>
+            </div>
+            <div class="bg-black/30 p-4 rounded-xl border border-white/5">
+              <strong class="text-white block mb-1.5">Cybersecurity &amp; IoT</strong>
+              <ul class="space-y-1.5 list-disc list-inside">
+                <li>Smart grid attack detection models using STGAT (Spatial-Temporal Graph Attention Network).</li>
+                <li>Android malware detection classifier using CNN on system call sequences.</li>
+              </ul>
+            </div>
+            <div class="bg-black/30 p-4 rounded-xl border border-white/5">
+              <strong class="text-white block mb-1.5">Healthcare AI</strong>
+              <ul class="space-y-1.5 list-disc list-inside">
+                <li>Neonatal seizure detection system using CNN-RNN hybrid architecture on multi-channel EEG signals.</li>
+              </ul>
             </div>
           </div>
         </div>
 
-        <div>
-          <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Technical Skills</h4>
-          <p class="text-xs leading-relaxed">
-            <strong class="text-white">AI & ML:</strong> PyTorch, STGAT, PPO, Deep RL, Computer Vision, Transformers, Hugging Face, LangChain, NumPy, Pandas, Scikit-learn.<br />
-            <strong class="text-white">Backend & Systems:</strong> Python, C++, FastAPI, Docker, Docker Compose, Redis, PostgreSQL, Git, Linux, REST APIs.<br />
-            <strong class="text-white">Cloud & DevOps:</strong> AWS (EC2, S3, IAM), ONNX Runtime, TensorRT, Microservice Architecture.
-          </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Technical Skills</h4>
+            <p class="text-xs leading-relaxed">
+              <strong class="text-white">Languages:</strong> Python, SQL, MATLAB<br />
+              <strong class="text-white">Frameworks:</strong> PyTorch, TensorFlow, Keras, Scikit-learn, XGBoost, LightGBM<br />
+              <strong class="text-white">Vision &amp; NLP:</strong> OpenCV, YOLO, U-Net, Swin, CSWin, PVT, LS-ViT, Hugging Face, NLTK, spaCy<br />
+              <strong class="text-white">RL &amp; Graph:</strong> PPO, DDQN, Deep Q-Learning, STGAT, CNN-RNN, LSTM<br />
+              <strong class="text-white">Data &amp; BI:</strong> Pandas, NumPy, Matplotlib, Seaborn, MySQL, PostgreSQL, Power BI
+            </p>
+          </div>
+          <div>
+            <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Education</h4>
+            <p class="text-xs leading-relaxed">
+              <strong class="text-white block">Bachelor of Engineering in Computer Science</strong>
+              Amrita College of Engineering and Technology<br />
+              2019 – 2023
+            </p>
+          </div>
         </div>
       </div>
     </div>
   </div>
 
   <!-- ======================================================== -->
-  <!-- JAVASCRIPT: LOGIC, PROFILES, AUDIO FX, & DEMOS          -->
+  <!-- JAVASCRIPT: LOGIC, PROFILES, AUDIO FX, & DEMOS           -->
   <!-- ======================================================== -->
   <script>
-    // Initialize Lucide Icons
     lucide.createIcons();
 
-    // State Variables
     let audioEnabled = true;
     let audioCtx = null;
     let currentProfile = 'gowtham';
     let currentSlide = 0;
+    let activeDemoKey = 'dermavision';
 
-    // Project Data Store
+    // Profile-driven dynamic section order
+    const profileOrders = {
+      gowtham: ['products', 'watching', 'originals', 'domains', 'seasons', 'skills', 'about'],
+      recruiter: ['about', 'domains', 'skills', 'originals', 'products', 'seasons', 'watching'],
+      researcher: ['originals', 'skills', 'products', 'watching', 'domains', 'seasons', 'about'],
+      product: ['products', 'watching', 'originals', 'domains', 'seasons', 'skills', 'about'],
+    };
+
+    // Flagship Models Data (Grounded strictly in resume)
     const projectsData = {
-      stgat: {
-        category: 'AI / ML RESEARCH ORIGINAL',
-        title: 'Uncertainty-Aware STGAT with Hierarchical PPO',
-        logline: 'An end-to-end framework integrating Spatio-Temporal Graph Attention Networks with Hierarchical Proximal Policy Optimization (PPO) for real-time agricultural quality management under sensor and prediction uncertainty.',
-        metrics: [
-          { val: '98.4%', label: 'Prediction Accuracy' },
-          { val: '-35%', label: 'Waste Reduction' },
-          { val: '<45ms', label: 'Inference Latency' },
-          { val: 'PPO', label: 'Actor-Critic Policy' }
-        ],
+      vision: {
+        category: 'COMPUTER VISION & TRANSFORMERS',
+        title: 'Medical, Subsurface & Restoration Vision',
+        logline: 'End-to-end Computer Vision systems spanning clinical dermoscopy, low-visibility underwater scenes, blind image restoration, and facial micro-expression recognition.',
         features: [
-          'Pretrained ResNet18 feature extraction combined with physical environmental sensor fusion.',
-          'Adaptive Graph Rewiring: fruit nodes dynamically connected based on cosine-similarity thresholds.',
-          'Uncertainty-Aware STGAT: Spatio-Temporal Graph Attention (GATConv) + LSTM predicting quality and probabilistic uncertainty.',
-          'Hierarchical PPO with novel Risk-Aware Reward: R = Profit - \u03b1\u2022Uncertainty - \u03b2\u2022Waste.'
+          'Skin cancer segmentation model using U-Net and Swin Transformer for pixel-level lesion detection on dermoscopic images.',
+          'Underwater object detection pipeline leveraging YOLO and CSWin Transformer for real-time low-visibility detection.',
+          'Blind image restoration model using Pyramid Vision Transformer (PVT) to recover degraded images with structural fidelity.',
+          'Micro and macro facial expression detection system using LS-ViT (Lightweight Shifted Vision Transformer) in MATLAB.'
         ],
-        stack: ['PyTorch 2.0+', 'GATConv', 'LSTM', 'ResNet18', 'PPO RL', 'FastAPI'],
+        stack: ['PyTorch', 'U-Net', 'Swin Transformer', 'YOLO', 'CSWin', 'PVT', 'LS-ViT', 'OpenCV', 'MATLAB'],
         github: 'https://github.com/Gowthamk1502-cyber'
       },
-      agent: {
-        category: 'AUTONOMOUS SYSTEMS ORIGINAL',
-        title: 'Autonomous Multi-Agent Intelligence Mesh',
-        logline: 'A robust multi-agent orchestration architecture where specialized AI subagents (Researcher, Code Synthesizer, Verifier) collaborate asynchronously with scratchpad memory and self-healing error recovery.',
-        metrics: [
-          { val: '12+', label: 'Specialized Agents' },
-          { val: '0%', label: 'Infinite Loop Stalls' },
-          { val: '<120ms', label: 'Message Dispatch' },
-          { val: '100%', label: 'Tool Coverage' }
-        ],
+      rl: {
+        category: 'REINFORCEMENT LEARNING & SMART SYSTEMS',
+        title: 'Smart Grid & City Traffic RL Control',
+        logline: 'Adaptive real-time decision agents trained with PPO and Double DQN for resilient smart energy distribution and dynamic urban traffic flow.',
         features: [
-          'Dynamic task decomposition into dependency-resolved parallel execution stages.',
-          'Persistent Vector Memory using dense-sparse hybrid vector index for long-context recall.',
-          'Self-critique loop ensuring code and factual correctness before presenting output.',
-          'Interactive WebSockets-based live execution streaming for human oversight.'
+          'Smart grid load management and islanding detection solutions using DDQN and Proximal Policy Optimization (PPO).',
+          'Smart city traffic management system using PPO reinforcement learning to optimize signal timing and reduce congestion dynamically.',
+          'Smart agriculture yield prediction model using RNN and time series analysis over IoT sensor and environmental data.'
         ],
-        stack: ['Python', 'LangChain', 'ChromaDB', 'FastAPI', 'WebSockets', 'Docker'],
+        stack: ['PyTorch', 'PPO', 'DDQN', 'Deep Q-Learning', 'RNN', 'Time Series', 'Python'],
         github: 'https://github.com/Gowthamk1502-cyber'
       },
-      production: {
-        category: 'SYSTEMS & MLOPS ORIGINAL',
-        title: 'Distributed Neural Inference & Caching Gateway',
-        logline: 'Enterprise-grade inference reverse proxy and embedding caching cluster built for high-concurrency deep learning model serving with sub-millisecond cache lookups.',
-        metrics: [
-          { val: '3x', label: 'Throughput Under Load' },
-          { val: '99.9%', label: 'Service Uptime' },
-          { val: '70%', label: 'Deployment Reduction' },
-          { val: 'Sub-40ms', label: 'P95 Latency' }
-        ],
+      cyber: {
+        category: 'CYBERSECURITY, GRAPH AI & IOT',
+        title: 'STGAT Grid Defense & Malware Classification',
+        logline: 'Graph-structured anomaly detection and deep sequence feature extraction safeguarding critical smart-grid infrastructure and mobile ecosystems.',
         features: [
-          'Dynamic request batching for GPU inference maximizing matrix multiplication efficiency.',
-          'Semantic Redis cache preventing redundant LLM calls on similar user queries.',
-          'One-command Docker Compose deployment ready for cloud scalability.',
-          'Full Prometheus metrics telemetry and Grafana operational dashboard.'
+          'Smart grid attack detection models using STGAT (Spatial-Temporal Graph Attention Network) to identify anomalous sensor patterns.',
+          'Android malware detection classifier using CNN and deep feature extraction over system call sequences.',
+          'Neonatal seizure detection system using a CNN-RNN hybrid architecture on multi-channel EEG signal data.'
         ],
-        stack: ['Docker Compose', 'Redis', 'PostgreSQL', 'Python', 'FastAPI', 'AWS'],
+        stack: ['STGAT', 'CNN', 'CNN-RNN', 'PyTorch', 'TensorFlow', 'Keras', 'Python'],
         github: 'https://github.com/Gowthamk1502-cyber'
       },
-      dsa: {
-        category: 'ALGORITHMS ORIGINAL',
-        title: 'Algorithmic Mastery & Problem Solving',
-        logline: 'Over 850 solved problems in competitive programming and computer science theory, covering advanced Graph Theory, Dynamic Programming, Segment Trees, and Disjoint Set Unions.',
-        metrics: [
-          { val: '850+', label: 'Problems Solved' },
-          { val: '350+', label: 'LeetCode' },
-          { val: '300+', label: 'GeeksforGeeks' },
-          { val: '5-Star', label: 'HackerRank Badges' }
-        ],
+      healthsec: {
+        category: 'HEALTHCARE & CLINICAL SIGNAL AI',
+        title: 'Neonatal EEG Seizure & Sequence Intelligence',
+        logline: 'Multi-channel physiological time-series classification paired with deep feature extraction architectures for high-stakes monitoring.',
         features: [
-          'Top tier performance in time and memory complexity optimization.',
-          'Extensive algorithmic coverage in C, C++, and Python.',
-          'Winner / Semi-Finalist in national engineering coding hackathons.'
+          'Neonatal seizure detection system using CNN-RNN hybrid architecture classifying seizure patterns from multi-channel EEG data.',
+          'Android malware detection classifier identifying malicious app behavior from system call sequences.',
+          'Smart agriculture yield forecasting using RNN over IoT environmental time-series streams.'
         ],
-        stack: ['C++', 'Python', 'Algorithms', 'Data Structures', 'Dynamic Programming'],
+        stack: ['TensorFlow', 'Keras', 'PyTorch', 'CNN-RNN', 'LSTM', 'Time Series'],
         github: 'https://github.com/Gowthamk1502-cyber'
+      }
+    };
+
+    // Product Demo Simulator Configs
+    const demoConfigs = {
+      dermavision: {
+        title: 'DermaVision AI — Lesion Segmentation Sandbox',
+        desc: 'Simulates the U-Net + Swin Transformer dermoscopic segmentation pipeline.',
+        samples: [
+          { value: 'derm_01', label: 'Dermoscopic Image Batch A — Irregular Border Lesion' },
+          { value: 'derm_02', label: 'Dermoscopic Image Batch B — Low-Contrast Pigmented Region' }
+        ],
+        logs: (sample) => `[PREPROCESS] Resizing dermoscopic input (${sample}) to 224x224 & hair-artifact filtering...\n[ENCODER] Extracting hierarchical multi-scale patches via Swin Transformer...\n[DECODER] Fusing spatial skip-connections through U-Net upsampling blocks...\n[OUTPUT] Pixel-level lesion mask generated.\n         Boundary contour overlay ready for clinical review.`
+      },
+      gridguard: {
+        title: 'GridGuard & PowerRL — Control Sandbox',
+        desc: 'Simulates STGAT anomaly detection combined with DDQN / PPO adaptive load control.',
+        samples: [
+          { value: 'grid_load', label: 'Smart Grid Feeder — Peak Load + Islanding Check' },
+          { value: 'traffic_ppo', label: 'Smart City Intersection — PPO Signal Timing Step' }
+        ],
+        logs: (sample) => `[GRAPH] Building spatial-temporal sensor topology for ${sample}...\n[STGAT] Evaluating spatial-temporal attention weights across feeder nodes...\n[STATUS] Anomaly check passed — grid telemetry nominal.\n[POLICY] Evaluating PPO / DDQN actor-critic action space...\n[ACTION] Optimal adaptive control step dispatched (Load Balanced / Signal Phase Adjusted).`
+      },
+      aquasight: {
+        title: 'AquaSight & RestoreNet — Vision Sandbox',
+        desc: 'Simulates YOLO + CSWin underwater detection and PVT blind image restoration.',
+        samples: [
+          { value: 'underwater', label: 'Turbid Subsurface Frame — YOLO + CSWin Detection' },
+          { value: 'blind_pvt', label: 'Degraded Motion-Blurred Frame — PVT Blind Restoration' }
+        ],
+        logs: (sample) => `[INPUT] Loading degraded visual stream (${sample})...\n[BACKBONE] Running Pyramid / Cross-Shaped Window Transformer attention blocks...\n[PIPELINE] Enhancing structural fidelity and suppressing turbidity noise...\n[OUTPUT] Restored frame + bounding boxes rendered cleanly.`
+      },
+      neurowatch: {
+        title: 'NeuroWatch & SecAI — Sequence Sandbox',
+        desc: 'Simulates CNN-RNN multi-channel EEG analysis and CNN system-call malware inspection.',
+        samples: [
+          { value: 'eeg_stream', label: 'Multi-Channel Neonatal EEG Window (CNN-RNN)' },
+          { value: 'syscall_trace', label: 'Android System Call Trace Sequence (CNN)' }
+        ],
+        logs: (sample) => `[INGEST] Windowing sequence tensor for ${sample}...\n[CONV] Extracting local temporal/spectral features via 1D/2D CNN layers...\n[RECURRENT] Modeling temporal progression through RNN hidden states...\n[CLASSIFIER] Sequence classification complete — diagnostic alert & confidence score logged.`
       }
     };
 
     // Trailer Slides Data
     const slides = [
       {
-        kicker: 'ACT I : THE VISION',
-        title: 'AI That Solves Real Physical Dynamics',
-        body: '"Bridging deep geometric neural networks with autonomous reinforcement learning."'
+        kicker: 'ACT I : FOUNDATION',
+        title: 'Gowtham K — ML Engineer',
+        body: '"2 years of hands-on experience building end-to-end machine learning systems from preprocessing to evaluation."'
       },
       {
-        kicker: 'ACT II : CORE RESEARCH',
-        title: 'Spatio-Temporal Graph Attention',
-        body: '"Modeling dynamic entity relationships through adaptive rewiring and uncertainty quantification."'
+        kicker: 'ACT II : VISION TRANSFORMERS',
+        title: 'Seeing Beyond Noise',
+        body: '"U-Net + Swin for skin cancer segmentation, YOLO + CSWin underwater, PVT blind restoration, and LS-ViT micro-expressions."'
       },
       {
-        kicker: 'ACT III : PRODUCTS & SCALE',
-        title: 'From Mathematics to Production',
-        body: '"Shipping autonomous agents, high-throughput inference engines, and intuitive SaaS products."'
+        kicker: 'ACT III : RL, GRAPH & HEALTHCARE',
+        title: 'Intelligent Decision Systems',
+        body: '"STGAT for smart grid defense, PPO & DDQN for energy & traffic control, and CNN-RNN for neonatal EEG monitoring."'
       },
       {
-        kicker: 'ACT IV : WHAT\'S NEXT',
-        title: 'Frontier Intelligence Ready to Stream',
-        body: '"Let\'s build the next generation of intelligent software together."'
+        kicker: 'ACT IV : PRODUCTS',
+        title: 'From Research to Products',
+        body: '"Explore the interactive AI suite or download my full resume to collaborate."'
       }
     ];
 
     // ========================================================
-    // WEB AUDIO SYNTHESIZER FOR NETFLIX "TA-DUM" SOUND
+    // WEB AUDIO SYNTHESIZER ("TA-DUM" INSPIRED CHORD)
     // ========================================================
     function playTaDumSound() {
       if (!audioEnabled) return;
@@ -1512,30 +1547,25 @@
         if (audioCtx.state === 'suspended') audioCtx.resume();
 
         const now = audioCtx.currentTime;
-
-        // 1. Low fundamental thud / celli chord (D2 -> D1)
         const osc1 = audioCtx.createOscillator();
         const osc2 = audioCtx.createOscillator();
         const gain1 = audioCtx.createGain();
 
         osc1.type = 'sawtooth';
         osc2.type = 'sine';
-
-        osc1.frequency.setValueAtTime(73.42, now); // D2
-        osc1.frequency.exponentialRampToValueAtTime(36.71, now + 1.6); // D1
-
-        osc2.frequency.setValueAtTime(146.83, now); // D3
+        osc1.frequency.setValueAtTime(73.42, now);
+        osc1.frequency.exponentialRampToValueAtTime(36.71, now + 1.6);
+        osc2.frequency.setValueAtTime(146.83, now);
         osc2.frequency.exponentialRampToValueAtTime(73.42, now + 1.8);
 
         gain1.gain.setValueAtTime(0.001, now);
-        gain1.gain.linearRampToValueAtTime(0.7, now + 0.15);
-        gain1.gain.exponentialRampToValueAtTime(0.0001, now + 2.2);
+        gain1.gain.linearRampToValueAtTime(0.65, now + 0.15);
+        gain1.gain.exponentialRampToValueAtTime(0.0001, now + 2.1);
 
-        // Lowpass filter for cinematic warmth
         const filter = audioCtx.createBiquadFilter();
         filter.type = 'lowpass';
         filter.frequency.setValueAtTime(250, now);
-        filter.frequency.linearRampToValueAtTime(600, now + 0.3);
+        filter.frequency.linearRampToValueAtTime(580, now + 0.3);
         filter.frequency.exponentialRampToValueAtTime(100, now + 2.0);
 
         osc1.connect(filter);
@@ -1545,26 +1575,10 @@
 
         osc1.start(now);
         osc2.start(now);
-        osc1.stop(now + 2.3);
-        osc2.stop(now + 2.3);
-
-        // 2. High harmonic percussive metallic transient
-        const oscHigh = audioCtx.createOscillator();
-        const gainHigh = audioCtx.createGain();
-        oscHigh.type = 'triangle';
-        oscHigh.frequency.setValueAtTime(587.33, now); // D5
-        oscHigh.frequency.exponentialRampToValueAtTime(293.66, now + 0.8);
-
-        gainHigh.gain.setValueAtTime(0.001, now);
-        gainHigh.gain.linearRampToValueAtTime(0.25, now + 0.05);
-        gainHigh.gain.exponentialRampToValueAtTime(0.0001, now + 1.2);
-
-        oscHigh.connect(gainHigh);
-        gainHigh.connect(audioCtx.destination);
-        oscHigh.start(now);
-        oscHigh.stop(now + 1.3);
+        osc1.stop(now + 2.2);
+        osc2.stop(now + 2.2);
       } catch (e) {
-        console.warn('Audio playback error:', e);
+        console.warn('Audio playback skipped:', e);
       }
     }
 
@@ -1589,44 +1603,35 @@
     // OPENING SEQUENCE ORCHESTRATION
     // ========================================================
     window.addEventListener('DOMContentLoaded', () => {
-      // Timeline beats for opening sequence
       setTimeout(() => {
         document.getElementById('introStudio').classList.remove('opacity-0', 'scale-95');
-      }, 400);
-
+      }, 300);
       setTimeout(() => {
         document.getElementById('introTitle').classList.remove('opacity-0', 'scale-90');
-      }, 1600);
-
+      }, 1300);
       setTimeout(() => {
         document.getElementById('introTagline').classList.remove('opacity-0', 'translate-y-4');
-      }, 2600);
-
+      }, 2200);
       setTimeout(() => {
         document.getElementById('introActions').classList.remove('opacity-0', 'translate-y-4');
         document.getElementById('letterboxTop').classList.add('-translate-y-full');
         document.getElementById('letterboxBottom').classList.add('translate-y-full');
-      }, 3400);
+      }, 2900);
 
-      // Check if user previously picked a profile
       const stored = localStorage.getItem('gowtham_series_profile');
-      if (stored) {
+      if (stored && profileOrders[stored]) {
         currentProfile = stored;
       }
     });
 
     function enterSeries(skipSound) {
-      if (!skipSound) {
-        playTaDumSound();
-      }
+      if (!skipSound) playTaDumSound();
       const opening = document.getElementById('openingSequence');
       opening.classList.add('opacity-0', 'pointer-events-none');
-      
       setTimeout(() => {
         opening.classList.add('hidden');
-        // Show Profile Selector
         document.getElementById('profileSelector').classList.remove('hidden');
-      }, 700);
+      }, 650);
     }
 
     function reopenIntro() {
@@ -1637,21 +1642,29 @@
     }
 
     // ========================================================
-    // PROFILE SELECTION & DYNAMIC LAYOUT
+    // PROFILE SELECTION & DYNAMIC SECTION REORDERING
     // ========================================================
     function openProfileSelector() {
       document.getElementById('profileSelector').classList.remove('hidden');
     }
 
+    function applySectionOrder(profileId) {
+      const container = document.getElementById('dynamicSectionsContainer');
+      const order = profileOrders[profileId] || profileOrders.gowtham;
+      order.forEach((secKey) => {
+        const el = container.querySelector(`[data-section="${secKey}"]`);
+        if (el) container.appendChild(el);
+      });
+    }
+
     function selectProfile(profileId) {
       currentProfile = profileId;
       localStorage.setItem('gowtham_series_profile', profileId);
+      applySectionOrder(profileId);
 
-      // Hide selector, reveal main
       document.getElementById('profileSelector').classList.add('hidden');
       document.getElementById('mainContent').classList.remove('opacity-0');
 
-      // Update Nav Avatar & Label
       const navAvatar = document.getElementById('navAvatarBox');
       const navName = document.getElementById('navProfileName');
       const cwLabel = document.getElementById('cwProfileLabel');
@@ -1661,25 +1674,25 @@
         navAvatar.className = 'w-7 h-7 rounded bg-crimson flex items-center justify-center font-display text-sm font-bold text-white';
         navName.innerText = 'Gowtham';
         cwLabel.innerText = 'GOWTHAM';
-        showToast('Now streaming as Gowtham — Director\'s Narrative Cut');
+        showToast('Watching as Gowtham — Full Series');
       } else if (profileId === 'recruiter') {
         navAvatar.innerText = 'R';
         navAvatar.className = 'w-7 h-7 rounded bg-cyan-700 flex items-center justify-center font-display text-sm font-bold text-white';
         navName.innerText = 'Recruiter';
         cwLabel.innerText = 'RECRUITER';
-        showToast('Now streaming as Recruiter — Resume & Core Skills First');
+        showToast('Watching as Recruiter — Experience & Skills First');
       } else if (profileId === 'researcher') {
         navAvatar.innerText = '\u03bb';
         navAvatar.className = 'w-7 h-7 rounded bg-emerald-700 flex items-center justify-center font-display text-sm font-bold text-white';
-        navName.innerText = 'Researcher';
-        cwLabel.innerText = 'AI RESEARCHER';
-        showToast('Now streaming as AI Researcher — Graph Nets & RL First');
+        navName.innerText = 'AI Lead';
+        cwLabel.innerText = 'AI / ML LEAD';
+        showToast('Watching as AI / ML Lead — Models & Stack First');
       } else if (profileId === 'product') {
         navAvatar.innerText = 'P';
         navAvatar.className = 'w-7 h-7 rounded bg-amber-700 flex items-center justify-center font-display text-sm font-bold text-white';
-        navName.innerText = 'Product Leader';
-        cwLabel.innerText = 'PRODUCT LEADER';
-        showToast('Now streaming as Product Leader — Live Products & Demos First');
+        navName.innerText = 'Product';
+        cwLabel.innerText = 'PRODUCT BUILDER';
+        showToast('Watching as Product Builder — Applied AI Suite First');
       }
 
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1699,7 +1712,7 @@
       toastTimeout = setTimeout(() => {
         toast.classList.remove('opacity-100', 'translate-y-0');
         toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
-      }, 3500);
+      }, 3200);
     }
 
     // ========================================================
@@ -1730,7 +1743,7 @@
     // SEASONS SWITCHER
     // ========================================================
     function showSeason(num) {
-      for (let i = 1; i <= 4; i++) {
+      for (let i = 1; i <= 3; i++) {
         const btn = document.getElementById(`seasonBtn${i}`);
         const content = document.getElementById(`seasonContent${i}`);
         if (i === num) {
@@ -1755,22 +1768,8 @@
       document.getElementById('modalProjectLogline').innerText = data.logline;
       document.getElementById('modalProjectGithub').href = data.github;
 
-      // Metrics
-      const metricsBox = document.getElementById('modalProjectMetrics');
-      metricsBox.innerHTML = data.metrics.map(m => `
-        <div>
-          <span class="block text-crimson font-bold text-base sm:text-lg">${m.val}</span>
-          <span class="text-[10px] text-smoke uppercase">${m.label}</span>
-        </div>
-      `).join('');
-
-      // Features
-      const featuresBox = document.getElementById('modalProjectFeatures');
-      featuresBox.innerHTML = data.features.map(f => `<li>${f}</li>`).join('');
-
-      // Stack
-      const stackBox = document.getElementById('modalProjectStack');
-      stackBox.innerHTML = data.stack.map(s => `
+      document.getElementById('modalProjectFeatures').innerHTML = data.features.map(f => `<li>${f}</li>`).join('');
+      document.getElementById('modalProjectStack').innerHTML = data.stack.map(s => `
         <span class="px-2.5 py-1 rounded bg-white/10 text-bone">${s}</span>
       `).join('');
 
@@ -1785,26 +1784,20 @@
     // INTERACTIVE PRODUCT DEMO SIMULATOR
     // ========================================================
     function openDemoSimulator(productKey) {
-      const modal = document.getElementById('demoSimulatorModal');
-      const title = document.getElementById('demoTitle');
-      const desc = document.getElementById('demoDesc');
-      const logs = document.getElementById('inferLogs');
+      activeDemoKey = productKey;
+      const cfg = demoConfigs[productKey] || demoConfigs.dermavision;
 
-      if (productKey === 'agrivision') {
-        title.innerText = 'AgriVision AI: STGAT + PPO Simulator';
-        desc.innerText = 'Real-time Spatio-Temporal Graph Attention Network predicting entity decay and policy actions under uncertainty.';
-        logs.innerText = 'Simulator ready. Select batch input and click "Execute STGAT + PPO Inference".';
-      } else if (productKey === 'omniagent') {
-        title.innerText = 'OmniAgent Studio Simulator';
-        desc.innerText = 'Simulate asynchronous agent tool execution and consensus synthesis.';
-        logs.innerText = 'Agent swarm standing by. Ready to execute.';
-      } else if (productKey === 'deepguard') {
-        title.innerText = 'DeepGuard ML Guardrail Probe';
-        desc.innerText = 'Test real-time toxicity, PII redaction, and hallucination boundary detection.';
-        logs.innerText = 'Guardrail API active on localhost:8000/v1/guard.';
-      }
+      document.getElementById('demoTitle').innerText = cfg.title;
+      document.getElementById('demoDesc').innerText = cfg.desc;
 
-      modal.classList.remove('hidden');
+      const select = document.getElementById('demoSampleSelect');
+      select.innerHTML = cfg.samples.map(s => `<option value="${s.value}">${s.label}</option>`).join('');
+
+      document.getElementById('inferStatus').innerText = 'Ready';
+      document.getElementById('inferStatus').className = 'text-emerald';
+      document.getElementById('inferLogs').innerText = 'Select an input scenario and click "Run Pipeline Simulation".';
+
+      document.getElementById('demoSimulatorModal').classList.remove('hidden');
     }
 
     function closeDemoSimulator() {
@@ -1812,31 +1805,27 @@
     }
 
     function updateDemoSample() {
-      document.getElementById('inferLogs').innerText = `Batch updated to: ${document.getElementById('demoSampleSelect').value}. Ready to infer.`;
+      const sample = document.getElementById('demoSampleSelect').value;
+      document.getElementById('inferLogs').innerText = `Scenario updated (${sample}). Ready to run simulation.`;
     }
 
     function runInferenceSimulation() {
       const status = document.getElementById('inferStatus');
       const logs = document.getElementById('inferLogs');
       const btn = document.getElementById('btnRunInference');
-      const alpha = document.getElementById('alphaVal').innerText;
+      const sample = document.getElementById('demoSampleSelect').value;
+      const cfg = demoConfigs[activeDemoKey] || demoConfigs.dermavision;
 
-      status.innerText = 'Running GNN Forward Pass...';
+      status.innerText = 'Executing Pipeline...';
       status.className = 'text-gold animate-pulse';
       btn.disabled = true;
 
-      logs.innerText = `[INFO] Initializing Spatio-Temporal Graph with 64 nodes...\n[INFO] Computing feature cosine similarity matrix...\n[INFO] Temporal edge decay factor applied: \u03bb = 0.92\n[INFO] Running GATConv layer (in_channels=512, heads=4)...`;
-
       setTimeout(() => {
-        logs.innerText += `\n[INFO] LSTM temporal aggregator hidden state updated.\n[INFO] Evaluating Uncertainty Quantification head (\u03c3 = 0.042)...`;
-      }, 400);
-
-      setTimeout(() => {
-        logs.innerText += `\n[INFO] PPO Policy Actor-Critic evaluated with \u03b1 = ${alpha}.\n\n================ RESULT ================\nQuality Rating: 94.8% (Grade A - Prime)\nPredicted Days to Spoilage: 18.4 days\nUncertainty Score: 0.038 (Low Risk)\nPPO Optimal Action: [STORE_AT_4C_PRESERVE]\nReward Expected: +14.62 (Waste minimized)`;
-        status.innerText = 'Inference Complete (38ms)';
+        logs.innerText = cfg.logs(sample);
+        status.innerText = 'Simulation Complete';
         status.className = 'text-emerald';
         btn.disabled = false;
-      }, 900);
+      }, 450);
     }
 
     // ========================================================
@@ -1860,11 +1849,9 @@
 
       const dots = document.querySelectorAll('.slide-dot');
       dots.forEach((dot, idx) => {
-        if (idx === currentSlide) {
-          dot.className = 'slide-dot w-8 h-1 rounded-full bg-crimson transition-all';
-        } else {
-          dot.className = 'slide-dot w-2 h-1 rounded-full bg-white/20 transition-all';
-        }
+        dot.className = idx === currentSlide
+          ? 'slide-dot w-8 h-1 rounded-full bg-crimson transition-all'
+          : 'slide-dot w-2 h-1 rounded-full bg-white/20 transition-all';
       });
     }
 
@@ -1896,8 +1883,8 @@
       e.preventDefault();
       const email = document.getElementById('contactEmail').value;
       if (!email) return;
-      window.location.href = `mailto:kgowtham1502@gmail.com?subject=Inquiry from Portfolio Series&body=Hi Gowtham,%0D%0A%0D%0AMy email is ${encodeURIComponent(email)}. I would love to connect with you regarding...`;
-      showToast('Opening your email client to reach Gowtham!');
+      window.location.href = `mailto:kgowtham1502@gmail.com?subject=Portfolio Inquiry&body=Hi Gowtham,%0D%0A%0D%0AMy email is ${encodeURIComponent(email)}. I'd love to connect regarding...`;
+      showToast('Opening your email client to reach Gowtham K');
       document.getElementById('contactEmail').value = '';
     }
 
@@ -1930,7 +1917,6 @@
       ring.style.top = `${e.clientY}px`;
     });
 
-    // Enlarge cursor on interactive links
     document.querySelectorAll('a, button, input, select, .poster-card').forEach(el => {
       el.addEventListener('mouseenter', () => {
         ring.style.width = '48px';
