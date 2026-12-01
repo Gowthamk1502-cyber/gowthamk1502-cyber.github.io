@@ -6,6 +6,11 @@
   <title>Gowtham K — AI/ML Engineer &amp; Product Architect</title>
   <meta name="description" content="Gowtham K — Machine Learning Engineer building Vision Transformer pipelines, Spatio-Temporal Graph Attention systems, and Deep Reinforcement Learning products." />
   <meta name="theme-color" content="#07070a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Gowtham AI" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./public/assets/icon-192.png" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Gowtham K — AI/ML Engineer & Product Architect" />
@@ -132,6 +137,23 @@
       transform: translateY(-6px);
       box-shadow: 0 22px 45px -16px rgba(229, 9, 20, 0.32);
       border-color: rgba(229, 9, 20, 0.55);
+    }
+
+    /* Horizontal swipe rails on mobile */
+    .rail {
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior-x: contain;
+    }
+    .rail::-webkit-scrollbar {
+      display: none;
+    }
+
+    @media (hover: none), (pointer: coarse) {
+      .custom-cursor-dot,
+      .custom-cursor-ring {
+        display: none !important;
+      }
     }
 
     @media print {
@@ -407,30 +429,30 @@
         <!-- LIVE INTERACTIVE PRODUCT WORKBENCH -->
         <div class="glass rounded-2xl border border-white/10 overflow-hidden mb-10">
           <!-- Workbench Tabs -->
-          <div class="flex flex-wrap items-center justify-between gap-3 px-5 py-4 border-b border-white/10 bg-black/40">
-            <div class="flex flex-wrap items-center gap-2">
-              <button onclick="switchWorkbench('derma')" id="wbTab-derma" class="wb-tab px-4 py-2 rounded-lg text-xs font-mono font-bold bg-crimson text-white transition flex items-center gap-2">
+          <div class="flex items-center justify-between gap-3 px-4 sm:px-5 py-3.5 sm:py-4 border-b border-white/10 bg-black/40">
+            <div class="flex items-center gap-2 overflow-x-auto rail w-full sm:w-auto pb-0.5 sm:pb-0">
+              <button onclick="switchWorkbench('derma')" id="wbTab-derma" class="wb-tab shrink-0 px-3.5 sm:px-4 py-2 rounded-lg text-xs font-mono font-bold bg-crimson text-white transition flex items-center gap-2">
                 <i data-lucide="scan-eye" class="w-4 h-4"></i>
                 <span>01. DermaSeg Vision</span>
               </button>
-              <button onclick="switchWorkbench('grid')" id="wbTab-grid" class="wb-tab px-4 py-2 rounded-lg text-xs font-mono font-bold glass text-mist hover:text-white transition flex items-center gap-2">
+              <button onclick="switchWorkbench('grid')" id="wbTab-grid" class="wb-tab shrink-0 px-3.5 sm:px-4 py-2 rounded-lg text-xs font-mono font-bold glass text-mist hover:text-white transition flex items-center gap-2">
                 <i data-lucide="network" class="w-4 h-4"></i>
                 <span>02. GridPulse STGAT + PPO</span>
               </button>
-              <button onclick="switchWorkbench('eeg')" id="wbTab-eeg" class="wb-tab px-4 py-2 rounded-lg text-xs font-mono font-bold glass text-mist hover:text-white transition flex items-center gap-2">
+              <button onclick="switchWorkbench('eeg')" id="wbTab-eeg" class="wb-tab shrink-0 px-3.5 sm:px-4 py-2 rounded-lg text-xs font-mono font-bold glass text-mist hover:text-white transition flex items-center gap-2">
                 <i data-lucide="activity" class="w-4 h-4"></i>
                 <span>03. NeuroStream EEG</span>
               </button>
             </div>
-            <span class="text-[11px] font-mono text-smoke hidden sm:inline">CLIENT-SIDE VISUAL SIMULATION • MODEL CONCEPT</span>
+            <span class="text-[11px] font-mono text-smoke hidden lg:inline shrink-0">CLIENT-SIDE VISUAL SIMULATION • MODEL CONCEPT</span>
           </div>
 
           <!-- Workbench Body -->
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 p-6 items-center">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 p-4 sm:p-6 items-center">
             <!-- Canvas Display -->
-            <div class="lg:col-span-7 bg-black/80 rounded-xl border border-white/10 p-3 relative">
-              <canvas id="productCanvas" width="680" height="340" class="w-full h-[260px] sm:h-[320px] rounded-lg block"></canvas>
-              <div id="canvasOverlayBadge" class="absolute top-5 left-5 px-2.5 py-1 rounded bg-black/80 border border-white/15 text-[11px] font-mono text-bone">
+            <div class="lg:col-span-7 bg-black/80 rounded-xl border border-white/10 p-2 sm:p-3 relative">
+              <canvas id="productCanvas" width="680" height="340" class="w-full aspect-[2/1] rounded-lg block touch-pan-y"></canvas>
+              <div id="canvasOverlayBadge" class="absolute top-3.5 left-3.5 sm:top-5 sm:left-5 px-2 sm:px-2.5 py-1 rounded bg-black/80 border border-white/15 text-[10px] sm:text-[11px] font-mono text-bone max-w-[88%] truncate">
                 U-Net + Swin Transformer • Segmentation Overlay
               </div>
             </div>
@@ -465,9 +487,13 @@
           </div>
         </div>
 
-        <!-- Secondary Product Cards (Compact Product Catalog) -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <div class="glass p-5 rounded-xl border border-white/10 hover:border-gold/40 transition flex flex-col justify-between">
+        <!-- Secondary Product Cards (Swipe Rail on Mobile, Grid on Desktop) -->
+        <div class="flex items-center justify-between md:hidden mb-3 text-[11px] font-mono text-smoke">
+          <span>MORE AI PRODUCTS</span>
+          <span>SWIPE &rarr;</span>
+        </div>
+        <div class="flex md:grid md:grid-cols-3 gap-4 sm:gap-5 overflow-x-auto md:overflow-visible snap-x snap-mandatory rail -mx-4 px-4 md:mx-0 md:px-0 pb-2 md:pb-0">
+          <div class="min-w-[82vw] sm:min-w-[58vw] md:min-w-0 snap-center glass p-5 rounded-xl border border-white/10 hover:border-gold/40 transition flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between mb-2">
                 <span class="text-[11px] font-mono text-gold font-bold uppercase">Vision &amp; Restoration</span>
@@ -484,7 +510,7 @@
             </button>
           </div>
 
-          <div class="glass p-5 rounded-xl border border-white/10 hover:border-cyan/40 transition flex flex-col justify-between">
+          <div class="min-w-[82vw] sm:min-w-[58vw] md:min-w-0 snap-center glass p-5 rounded-xl border border-white/10 hover:border-cyan/40 transition flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between mb-2">
                 <span class="text-[11px] font-mono text-cyan font-bold uppercase">Autonomous Control</span>
@@ -501,7 +527,7 @@
             </button>
           </div>
 
-          <div class="glass p-5 rounded-xl border border-white/10 hover:border-emerald/40 transition flex flex-col justify-between">
+          <div class="min-w-[82vw] sm:min-w-[58vw] md:min-w-0 snap-center glass p-5 rounded-xl border border-white/10 hover:border-emerald/40 transition flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between mb-2">
                 <span class="text-[11px] font-mono text-emerald font-bold uppercase">Security &amp; IoT</span>
@@ -535,12 +561,13 @@
             </p>
           </div>
           <span class="text-xs font-mono text-smoke hidden sm:inline">CLICK FOR ARCHITECTURE BREAKDOWN</span>
+          <span class="text-[11px] font-mono text-smoke lg:hidden">SWIPE CARDS &bull; TAP TO INSPECT</span>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="flex lg:grid lg:grid-cols-3 gap-5 sm:gap-6 overflow-x-auto lg:overflow-visible snap-x snap-mandatory rail -mx-4 px-4 lg:mx-0 lg:px-0 pb-2 lg:pb-0">
 
           <!-- Case Study 1 -->
-          <div onclick="openCaseModal('vision')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col justify-between">
+          <div onclick="openCaseModal('vision')" class="min-w-[86vw] sm:min-w-[62vw] lg:min-w-0 snap-center poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col justify-between">
             <div>
               <div class="h-40 bg-gradient-to-br from-red-950 via-zinc-900 to-black p-6 flex flex-col justify-between">
                 <div class="flex items-center justify-between">
@@ -573,7 +600,7 @@
           </div>
 
           <!-- Case Study 2 -->
-          <div onclick="openCaseModal('rl')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col justify-between">
+          <div onclick="openCaseModal('rl')" class="min-w-[86vw] sm:min-w-[62vw] lg:min-w-0 snap-center poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col justify-between">
             <div>
               <div class="h-40 bg-gradient-to-br from-blue-950 via-zinc-900 to-black p-6 flex flex-col justify-between">
                 <div class="flex items-center justify-between">
@@ -606,7 +633,7 @@
           </div>
 
           <!-- Case Study 3 -->
-          <div onclick="openCaseModal('sequences')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col justify-between">
+          <div onclick="openCaseModal('sequences')" class="min-w-[86vw] sm:min-w-[62vw] lg:min-w-0 snap-center poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col justify-between">
             <div>
               <div class="h-40 bg-gradient-to-br from-emerald-950 via-zinc-900 to-black p-6 flex flex-col justify-between">
                 <div class="flex items-center justify-between">
@@ -798,7 +825,7 @@
       </div>
     </section>
 
-    <footer class="py-10 gutter border-t border-white/5 text-xs text-smoke flex flex-col sm:flex-row items-center justify-between gap-4 font-mono">
+    <footer class="pt-10 pb-24 md:pb-10 gutter border-t border-white/5 text-xs text-smoke flex flex-col sm:flex-row items-center justify-between gap-4 font-mono">
       <div><span>&copy; 2026 GOWTHAM K • AI / ML ENGINEER</span></div>
       <div class="flex items-center gap-6">
         <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="hover:text-white transition flex items-center gap-1">
@@ -810,6 +837,30 @@
     </footer>
 
   </main>
+
+  <!-- Mobile Bottom Navigation Bar (Netflix-style Mobile App UX) -->
+  <nav aria-label="Mobile Quick Navigation" class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-ink/95 backdrop-blur-lg border-t border-white/10 px-2 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] flex items-center justify-around text-[10px] font-mono">
+    <a href="#products" class="flex flex-col items-center gap-1 px-3 py-1 text-mist hover:text-crimson transition">
+      <i data-lucide="cpu" class="w-4 h-4 text-crimson"></i>
+      <span>Products</span>
+    </a>
+    <a href="#systems" class="flex flex-col items-center gap-1 px-3 py-1 text-mist hover:text-white transition">
+      <i data-lucide="git-branch" class="w-4 h-4"></i>
+      <span>Systems</span>
+    </a>
+    <a href="#workflow" class="flex flex-col items-center gap-1 px-3 py-1 text-mist hover:text-white transition">
+      <i data-lucide="layers" class="w-4 h-4"></i>
+      <span>Pipeline</span>
+    </a>
+    <button type="button" onclick="openResumeModal()" class="flex flex-col items-center gap-1 px-3 py-1 text-mist hover:text-white transition">
+      <i data-lucide="file-text" class="w-4 h-4"></i>
+      <span>CV</span>
+    </button>
+    <a href="#contact" class="flex flex-col items-center gap-1 px-3 py-1 text-mist hover:text-white transition">
+      <i data-lucide="mail" class="w-4 h-4"></i>
+      <span>Connect</span>
+    </a>
+  </nav>
 
   <!-- ======================================================== -->
   <!-- 5. ARCHITECTURE CASE STUDY MODAL                         -->
@@ -1398,6 +1449,10 @@
       }, 2500);
 
       switchWorkbench('derma');
+
+      if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      }
     });
 
     function enterSeries(skipSound) {
