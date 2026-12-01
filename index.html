@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Gowtham K — The Series | ML Engineer & AI Product Builder</title>
-  <meta name="description" content="Gowtham K — Machine Learning Engineer specializing in Computer Vision, Vision Transformers, Deep Reinforcement Learning (PPO/DDQN), Healthcare AI, and Graph Attention (STGAT)." />
+  <title>Gowtham K — AI/ML Engineer &amp; Product Architect</title>
+  <meta name="description" content="Gowtham K — Machine Learning Engineer building Vision Transformer pipelines, Spatio-Temporal Graph Attention systems, and Deep Reinforcement Learning products." />
   <meta name="theme-color" content="#07070a" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Gowtham K — The Series" />
-  <meta property="og:description" content="ML Engineer • Computer Vision • Deep Learning & Reinforcement Learning. Every model is an Original." />
+  <meta property="og:title" content="Gowtham K — AI/ML Engineer & Product Architect" />
+  <meta property="og:description" content="Vision Transformers • Graph Attention (STGAT) • Deep Reinforcement Learning (PPO/DDQN) • Applied AI Products." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2307070a'/><text x='50%' y='54%' dominant-baseline='central' text-anchor='middle' font-family='Impact,sans-serif' font-size='56' fill='%23e50914'>G</text></svg>" />
 
@@ -73,13 +73,13 @@
       padding-right: var(--gutter);
     }
 
-    /* Film grain overlay */
+    /* Subtle film grain */
     .grain {
       position: fixed;
       inset: -50%;
       pointer-events: none;
       z-index: 99;
-      opacity: 0.045;
+      opacity: 0.04;
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
       animation: grainAnim 1.2s steps(6) infinite;
     }
@@ -116,23 +116,22 @@
       transform: translate(-50%, -50%);
     }
 
-    /* Glass effect */
+    /* Glass surface */
     .glass {
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02));
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.065), rgba(255, 255, 255, 0.02));
+      border: 1px solid rgba(255, 255, 255, 0.085);
       backdrop-filter: blur(14px) saturate(140%);
       -webkit-backdrop-filter: blur(14px) saturate(140%);
     }
 
-    /* Card glow & zoom */
+    /* Card elevation */
     .poster-card {
       transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.3, 1), box-shadow 0.35s ease, border-color 0.35s ease;
     }
     .poster-card:hover {
-      transform: translateY(-6px) scale(1.02);
-      box-shadow: 0 20px 40px -15px rgba(229, 9, 20, 0.35);
-      border-color: rgba(229, 9, 20, 0.6);
-      z-index: 20;
+      transform: translateY(-6px);
+      box-shadow: 0 22px 45px -16px rgba(229, 9, 20, 0.32);
+      border-color: rgba(229, 9, 20, 0.55);
     }
 
     @media print {
@@ -144,85 +143,68 @@
 </head>
 <body class="bg-ink text-bone antialiased selection:bg-crimson selection:text-white">
 
-  <!-- Grain Filter -->
   <div class="grain" aria-hidden="true"></div>
-
-  <!-- Custom Cursor Elements (desktop only) -->
   <div id="cursorDot" class="custom-cursor-dot hidden md:block"></div>
   <div id="cursorRing" class="custom-cursor-ring hidden md:block"></div>
 
-  <!-- Toast Notification -->
+  <!-- Toast -->
   <div id="toast" class="glass fixed bottom-6 left-1/2 z-[300] -translate-x-1/2 rounded-full px-6 py-3 text-sm text-bone shadow-2xl opacity-0 pointer-events-none transition-all duration-300 transform translate-y-4">
     <div class="flex items-center gap-2">
       <span class="inline-block w-2 h-2 rounded-full bg-crimson animate-ping"></span>
-      <span id="toastMsg">Welcome to Gowtham — The Series</span>
+      <span id="toastMsg">Welcome</span>
     </div>
   </div>
 
   <!-- ======================================================== -->
-  <!-- 1. CINEMATIC OPENING SEQUENCE OVERLAY                      -->
+  <!-- 1. CINEMATIC OPENING SEQUENCE                            -->
   <!-- ======================================================== -->
   <div id="openingSequence" class="fixed inset-0 z-[200] bg-black flex flex-col items-center justify-center overflow-hidden transition-opacity duration-1000">
-    <!-- Letterbox Bars -->
     <div id="letterboxTop" class="absolute inset-x-0 top-0 h-[8vh] bg-black z-30 transition-transform duration-1000"></div>
     <div id="letterboxBottom" class="absolute inset-x-0 bottom-0 h-[8vh] bg-black z-30 transition-transform duration-1000"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(229,9,20,0.26),transparent_70%)] animate-pulse pointer-events-none"></div>
 
-    <!-- Projector Ambient Red Glow -->
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(229,9,20,0.28),transparent_70%)] animate-pulse pointer-events-none"></div>
-
-    <!-- Content Stages -->
     <div class="relative z-10 text-center px-4 max-w-4xl mx-auto flex flex-col items-center">
-      <!-- Studio Card -->
-      <div id="introStudio" class="transition-all duration-700 opacity-0 transform scale-95 mb-6">
-        <p class="font-sans text-xs sm:text-sm font-semibold tracking-[0.4em] text-mist uppercase">A GOWTHAM K ORIGINAL</p>
+      <div id="introStudio" class="transition-all duration-700 opacity-0 transform scale-95 mb-5">
+        <p class="font-mono text-xs sm:text-sm font-semibold tracking-[0.38em] text-mist uppercase">A GOWTHAM K ORIGINAL</p>
       </div>
 
-      <!-- Main Title Reveal -->
       <div id="introTitle" class="transition-all duration-1000 opacity-0 transform scale-90 mb-4">
         <h1 class="font-display text-7xl sm:text-9xl md:text-[11rem] leading-none tracking-tight text-white drop-shadow-[0_10px_35px_rgba(229,9,20,0.6)]">
           GOWTHAM K
         </h1>
         <div class="flex items-center justify-center gap-3 sm:gap-6 mt-1 sm:mt-2">
           <div class="h-[2px] w-12 sm:w-24 bg-gradient-to-r from-transparent to-crimson"></div>
-          <span class="font-display text-2xl sm:text-4xl md:text-5xl tracking-[0.25em] text-crimson font-bold">THE SERIES</span>
+          <span class="font-display text-2xl sm:text-4xl md:text-5xl tracking-[0.25em] text-crimson font-bold">AI / ML SYSTEMS</span>
           <div class="h-[2px] w-12 sm:w-24 bg-gradient-to-l from-transparent to-crimson"></div>
         </div>
       </div>
 
-      <!-- Tagline & Description -->
       <div id="introTagline" class="transition-all duration-700 opacity-0 transform translate-y-4 mb-8">
         <p class="font-serif italic text-lg sm:text-2xl text-bone/90 max-w-2xl">
-          Machine Learning Engineer • Computer Vision &amp; Transformers • Deep Reinforcement Learning
+          Architecting Vision Transformers, Graph Attention &amp; Reinforcement Learning Products
         </p>
         <div class="flex flex-wrap items-center justify-center gap-3 mt-4 text-xs tracking-wider text-mist font-mono uppercase">
-          <span>● PyTorch</span>
-          <span>● TensorFlow</span>
-          <span>● Swin / PVT / YOLO</span>
-          <span>● PPO &amp; STGAT</span>
+          <span>● Vision AI</span>
+          <span>● Graph Attention</span>
+          <span>● Deep RL</span>
+          <span>● Clinical &amp; Cyber Systems</span>
         </div>
       </div>
 
-      <!-- Action Buttons -->
       <div id="introActions" class="transition-all duration-700 opacity-0 transform translate-y-4 flex flex-wrap items-center justify-center gap-4">
         <button id="btnEnterSeries" onclick="enterSeries(false)" class="group relative px-8 py-4 bg-crimson hover:bg-crimson2 text-white font-sans font-bold text-sm tracking-widest uppercase rounded-lg transition-all duration-300 shadow-[0_0_30px_rgba(229,9,20,0.6)] hover:shadow-[0_0_45px_rgba(229,9,20,0.85)] hover:scale-105 flex items-center gap-3">
           <i data-lucide="play" class="w-5 h-5 fill-white"></i>
-          <span>Watch The Series</span>
+          <span>Enter Portfolio</span>
         </button>
         <button onclick="enterSeries(true)" class="px-6 py-4 glass hover:bg-white/10 text-mist hover:text-white font-sans font-medium text-xs tracking-widest uppercase rounded-lg transition-all">
           Skip Intro (ESC)
         </button>
       </div>
     </div>
-
-    <!-- Audio indicator -->
-    <div class="absolute bottom-6 right-6 z-20 flex items-center gap-2 text-xs text-smoke font-mono">
-      <i data-lucide="volume-2" class="w-4 h-4 text-crimson"></i>
-      <span>Web Audio FX</span>
-    </div>
   </div>
 
   <!-- ======================================================== -->
-  <!-- 2. "WHO'S WATCHING?" PROFILE SELECTOR MODAL             -->
+  <!-- 2. "WHO'S WATCHING?" PROFILE SELECTOR                    -->
   <!-- ======================================================== -->
   <div id="profileSelector" class="fixed inset-0 z-[180] bg-ink flex flex-col items-center justify-center px-4 py-12 transition-all duration-700 hidden">
     <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_20%,rgba(229,9,20,0.18),transparent_75%)] pointer-events-none"></div>
@@ -232,51 +214,41 @@
         Who's watching?
       </h2>
       <p class="text-smoke text-sm mb-12 max-w-md mx-auto">
-        Pick a profile to dynamically tailor the section order to what matters most to you.
+        Choose your lens. Each profile arranges the portfolio around what you evaluate first.
       </p>
 
       <div class="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 justify-center max-w-3xl mx-auto">
-        <!-- Profile 1: Gowtham -->
         <button onclick="selectProfile('gowtham')" class="group flex flex-col items-center text-center focus:outline-none">
-          <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-bone group-focus:ring-bone transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-red-950 via-crimson to-black flex items-center justify-center">
+          <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-bone transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-red-950 via-crimson to-black flex items-center justify-center">
             <span class="font-display text-4xl sm:text-5xl text-white font-bold">GK</span>
             <span class="absolute top-2 right-2 bg-crimson px-1.5 py-0.5 rounded text-[9px] font-bold text-white tracking-widest uppercase">MAIN</span>
           </div>
           <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-bone">Gowtham</span>
-          <span class="text-xs text-smoke mt-0.5">Full Series (Products First)</span>
+          <span class="text-xs text-smoke mt-0.5">Products &amp; Systems Overview</span>
         </button>
 
-        <!-- Profile 2: Recruiter -->
-        <button onclick="selectProfile('recruiter')" class="group flex flex-col items-center text-center focus:outline-none">
-          <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-cyan group-focus:ring-cyan transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-blue-950 via-cyan-800 to-black flex items-center justify-center">
-            <span class="font-display text-4xl sm:text-5xl text-cyan font-bold">R</span>
-          </div>
-          <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-cyan">Recruiter</span>
-          <span class="text-xs text-smoke mt-0.5">Experience, Skills &amp; CV First</span>
-        </button>
-
-        <!-- Profile 3: AI/ML Tech -->
-        <button onclick="selectProfile('researcher')" class="group flex flex-col items-center text-center focus:outline-none">
-          <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-emerald group-focus:ring-emerald transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-emerald-950 via-teal-800 to-black flex items-center justify-center">
+        <button onclick="selectProfile('engineer')" class="group flex flex-col items-center text-center focus:outline-none">
+          <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-emerald transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-emerald-950 via-teal-800 to-black flex items-center justify-center">
             <span class="font-display text-4xl sm:text-5xl text-emerald font-bold">&lambda;</span>
           </div>
-          <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-emerald">AI / ML Lead</span>
-          <span class="text-xs text-smoke mt-0.5">Models, Vision, RL &amp; STGAT</span>
+          <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-emerald">ML Architect</span>
+          <span class="text-xs text-smoke mt-0.5">Tradeoffs, Pipelines &amp; Stack</span>
         </button>
 
-        <!-- Profile 4: Product Leader -->
         <button onclick="selectProfile('product')" class="group flex flex-col items-center text-center focus:outline-none">
-          <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-gold group-focus:ring-gold transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-amber-950 via-amber-700 to-black flex items-center justify-center">
+          <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-gold transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-amber-950 via-amber-700 to-black flex items-center justify-center">
             <span class="font-display text-4xl sm:text-5xl text-gold font-bold">P</span>
           </div>
-          <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-gold">Product Builder</span>
-          <span class="text-xs text-smoke mt-0.5">Applied AI Suite &amp; Demos</span>
+          <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-gold">Product Lead</span>
+          <span class="text-xs text-smoke mt-0.5">Live Interactive AI Suite</span>
         </button>
-      </div>
 
-      <div class="mt-12">
-        <button onclick="selectProfile('gowtham')" class="px-8 py-2.5 border border-white/20 hover:border-bone text-mist hover:text-bone text-xs tracking-widest uppercase transition-all rounded">
-          Continue as Main Profile
+        <button onclick="selectProfile('recruiter')" class="group flex flex-col items-center text-center focus:outline-none">
+          <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-2 ring-transparent group-hover:ring-cyan transition-all duration-300 group-hover:scale-105 shadow-xl bg-gradient-to-br from-blue-950 via-cyan-800 to-black flex items-center justify-center">
+            <span class="font-display text-4xl sm:text-5xl text-cyan font-bold">R</span>
+          </div>
+          <span class="mt-3 font-medium text-sm sm:text-base text-mist group-hover:text-cyan">Hiring Manager</span>
+          <span class="text-xs text-smoke mt-0.5">Background, Impact &amp; CV</span>
         </button>
       </div>
     </div>
@@ -286,50 +258,39 @@
   <!-- 3. TOP NAVIGATION BAR                                    -->
   <!-- ======================================================== -->
   <header id="mainNav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 gutter py-4 flex items-center justify-between">
-    <!-- Brand -->
     <div class="flex items-center gap-8">
       <a href="#hero" class="flex items-center gap-2 group">
         <span class="font-display text-3xl sm:text-4xl tracking-wider text-crimson group-hover:text-crimson2 transition">GOWTHAM</span>
-        <span class="hidden sm:inline-block font-sans text-[10px] tracking-[0.25em] text-white/50 uppercase border-l border-white/20 pl-2">SERIES</span>
+        <span class="hidden sm:inline-block font-mono text-[10px] tracking-[0.22em] text-white/50 uppercase border-l border-white/20 pl-2">AI / ML</span>
       </a>
 
-      <!-- Desktop Nav Links -->
       <nav class="hidden lg:flex items-center gap-6 text-sm text-mist font-medium">
-        <a href="#hero" class="hover:text-white transition">Home</a>
         <a href="#products" class="hover:text-white transition flex items-center gap-1.5 text-bone font-semibold">
           <span>Products</span>
-          <span class="bg-crimson text-[9px] text-white font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider">SUITE</span>
+          <span class="bg-crimson text-[9px] text-white font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider">LIVE</span>
         </a>
-        <a href="#originals" class="hover:text-white transition">Models</a>
-        <a href="#seasons" class="hover:text-white transition">Journey</a>
-        <a href="#skills" class="hover:text-white transition">Skills</a>
-        <a href="#about" class="hover:text-white transition">About</a>
+        <a href="#systems" class="hover:text-white transition">Systems &amp; Tradeoffs</a>
+        <a href="#workflow" class="hover:text-white transition">ML Pipeline</a>
+        <a href="#about" class="hover:text-white transition">Background</a>
         <button type="button" onclick="openResumeModal()" class="hover:text-white transition">Resume</button>
       </nav>
     </div>
 
-    <!-- Right Controls -->
-    <div class="flex items-center gap-3 sm:gap-4">
-      <!-- Sound Toggle -->
+    <div class="flex items-center gap-3">
       <button id="btnAudioToggle" onclick="toggleAudio()" class="w-9 h-9 rounded-full glass hover:bg-white/10 flex items-center justify-center text-mist hover:text-white transition" title="Toggle Audio FX">
         <i id="audioIcon" data-lucide="volume-2" class="w-4 h-4 text-crimson"></i>
       </button>
 
-      <!-- Profile Switcher -->
-      <button onclick="openProfileSelector()" class="flex items-center gap-2 group p-1 pr-2 rounded-lg glass hover:bg-white/10 transition" title="Switch Viewer Profile">
-        <div id="navAvatarBox" class="w-7 h-7 rounded bg-crimson flex items-center justify-center font-display text-sm font-bold text-white">
-          GK
-        </div>
+      <button onclick="openProfileSelector()" class="flex items-center gap-2 group p-1 pr-2 rounded-lg glass hover:bg-white/10 transition" title="Switch Profile Lens">
+        <div id="navAvatarBox" class="w-7 h-7 rounded bg-crimson flex items-center justify-center font-display text-sm font-bold text-white">GK</div>
         <span id="navProfileName" class="text-xs font-medium text-bone hidden sm:inline">Gowtham</span>
         <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-smoke group-hover:text-white transition"></i>
       </button>
 
-      <!-- Contact CTA -->
       <a href="#contact" class="hidden sm:flex items-center gap-1.5 px-4 py-2 bg-crimson hover:bg-crimson2 text-white font-medium text-xs tracking-wider uppercase rounded transition shadow-md">
         <span>Connect</span>
       </a>
 
-      <!-- Mobile Menu Button -->
       <button onclick="toggleMobileMenu()" class="lg:hidden w-9 h-9 rounded-lg glass flex items-center justify-center text-white" aria-label="Open menu">
         <i data-lucide="menu" class="w-5 h-5"></i>
       </button>
@@ -341,812 +302,473 @@
     <button onclick="toggleMobileMenu()" class="absolute top-6 right-6 text-mist hover:text-white p-2" aria-label="Close menu">
       <i data-lucide="x" class="w-8 h-8"></i>
     </button>
-    <a href="#hero" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Home</a>
-    <a href="#products" onclick="toggleMobileMenu()" class="hover:text-crimson transition flex items-center gap-2">
-      <span>Products</span>
-      <span class="bg-crimson text-[10px] text-white px-2 py-0.5 rounded-full">SUITE</span>
-    </a>
-    <a href="#originals" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Models &amp; Research</a>
-    <a href="#seasons" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Journey (Seasons)</a>
-    <a href="#skills" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Skills Matrix</a>
-    <a href="#about" onclick="toggleMobileMenu()" class="hover:text-crimson transition">About</a>
+    <a href="#products" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Products (Interactive)</a>
+    <a href="#systems" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Systems &amp; Tradeoffs</a>
+    <a href="#workflow" onclick="toggleMobileMenu()" class="hover:text-crimson transition">ML Pipeline</a>
+    <a href="#about" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Background</a>
     <button type="button" onclick="toggleMobileMenu(); openResumeModal()" class="hover:text-crimson transition">Resume</button>
     <a href="#contact" onclick="toggleMobileMenu()" class="hover:text-crimson transition">Contact</a>
   </div>
 
   <!-- ======================================================== -->
-  <!-- 4. MAIN STREAMING CONTENT CONTAINER                      -->
+  <!-- 4. MAIN CONTENT                                          -->
   <!-- ======================================================== -->
   <main id="mainContent" class="opacity-0 transition-opacity duration-700">
 
-    <!-- ====================================================== -->
-    <!-- HERO / BILLBOARD SECTION                               -->
-    <!-- ====================================================== -->
-    <section id="hero" class="relative min-h-[92vh] flex items-center pt-24 pb-16 gutter overflow-hidden">
-      <!-- Background Ambient Glow & Lighting -->
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative min-h-[88vh] flex items-center pt-24 pb-16 gutter overflow-hidden">
       <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/90 to-transparent z-10"></div>
       <div class="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-black/60 z-10"></div>
 
-      <!-- Abstract Neural Graph Visual Backdrop -->
+      <!-- Neural Graph Backdrop -->
       <div class="absolute right-0 top-0 w-full md:w-3/5 h-full opacity-45 z-0 overflow-hidden pointer-events-none">
         <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(229,9,20,0.35),transparent_70%)]"></div>
         <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(76,201,255,0.16),transparent_60%)]"></div>
         <svg class="w-full h-full object-cover opacity-30" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="450" cy="200" r="5" fill="#e50914" />
+          <circle cx="450" cy="190" r="5" fill="#e50914" />
           <circle cx="600" cy="140" r="5" fill="#ffffff" />
           <circle cx="710" cy="280" r="6" fill="#e50914" />
           <circle cx="550" cy="340" r="5" fill="#4cc9ff" />
           <circle cx="660" cy="450" r="5" fill="#ffb547" />
           <circle cx="390" cy="410" r="5" fill="#46e3a8" />
-          <circle cx="500" cy="490" r="4" fill="#ffffff" />
-          <line x1="450" y1="200" x2="600" y2="140" stroke="#e50914" stroke-width="1.2" stroke-opacity="0.45" />
+          <line x1="450" y1="190" x2="600" y2="140" stroke="#e50914" stroke-width="1.2" stroke-opacity="0.45" />
           <line x1="600" y1="140" x2="710" y2="280" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.35" />
           <line x1="710" y1="280" x2="550" y2="340" stroke="#4cc9ff" stroke-width="1.2" stroke-opacity="0.45" />
           <line x1="550" y1="340" x2="660" y2="450" stroke="#ffb547" stroke-width="1.2" stroke-opacity="0.45" />
           <line x1="550" y1="340" x2="390" y2="410" stroke="#46e3a8" stroke-width="1.2" stroke-opacity="0.45" />
-          <line x1="450" y1="200" x2="550" y2="340" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.3" />
-          <line x1="390" y1="410" x2="500" y2="490" stroke="#46e3a8" stroke-width="1" stroke-opacity="0.35" />
-          <line x1="500" y1="490" x2="660" y2="450" stroke="#ffb547" stroke-width="1" stroke-opacity="0.35" />
+          <line x1="450" y1="190" x2="550" y2="340" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.3" />
         </svg>
       </div>
 
-      <!-- Billboard Content -->
       <div class="relative z-20 max-w-3xl">
         <div class="flex flex-wrap items-center gap-3 mb-4">
-          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-crimson/20 border border-crimson/40 text-crimson text-[11px] font-bold tracking-widest uppercase">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-crimson/20 border border-crimson/40 text-crimson text-[11px] font-mono font-bold tracking-widest uppercase">
             <span class="w-1.5 h-1.5 rounded-full bg-crimson animate-ping"></span>
-            ML ENGINEER • 2 YEARS EXPERIENCE
+            AI / ML ENGINEER
           </span>
-          <span class="text-xs text-smoke font-mono tracking-wider">RESEARCHER LYCEUM (2024–2026)</span>
+          <span class="text-xs text-smoke font-mono tracking-wider">VISION • GRAPH AI • DEEP RL</span>
         </div>
 
-        <h1 class="font-display text-6xl sm:text-8xl md:text-9xl leading-[0.9] tracking-tight text-white mb-4">
-          GOWTHAM K: <br /><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-bone to-mist">APPLIED AI</span>
+        <h1 class="font-display text-6xl sm:text-8xl md:text-9xl leading-[0.9] tracking-tight text-white mb-5">
+          GOWTHAM K <br /><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-bone to-mist">ML SYSTEMS &amp; PRODUCTS</span>
         </h1>
 
-        <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-mist mb-6">
-          <span class="text-emerald font-bold border border-emerald/40 px-1.5 py-0.5 rounded">PYTORCH &amp; TF</span>
-          <span class="border border-white/20 px-1.5 py-0.5 rounded text-white">2024–2026</span>
-          <span class="bg-white/10 px-1.5 py-0.5 rounded text-white">COMPUTER VISION</span>
-          <span class="bg-white/10 px-1.5 py-0.5 rounded text-white">DEEP RL</span>
-          <span class="text-gold font-semibold">4 DOMAINS</span>
-          <span class="text-smoke">|</span>
-          <span class="text-bone">NLP • Vision Transformers • STGAT • PPO</span>
-        </div>
-
         <p class="font-sans text-base sm:text-lg text-bone/90 leading-relaxed mb-8 max-w-2xl">
-          Machine Learning Engineer with 2 years of hands-on experience building end-to-end models across <strong class="text-white">Computer Vision</strong>, <strong class="text-white">Healthcare AI</strong>, <strong class="text-white">Cybersecurity</strong>, and <strong class="text-white">Reinforcement Learning</strong> — from Vision Transformers (Swin, CSWin, PVT) to STGAT and PPO control.
+          I design and train deep learning systems that operate on <strong class="text-white">complex visual, temporal, and graph-structured data</strong>—bridging Vision Transformers, Spatio-Temporal Graph Attention, and Reinforcement Learning from research prototypes to deployable AI products.
         </p>
 
-        <!-- CTAs -->
         <div class="flex flex-wrap items-center gap-3 sm:gap-4">
-          <button onclick="openIntroModal()" class="px-6 sm:px-7 py-3.5 bg-bone hover:bg-white text-ink font-bold text-sm tracking-wider uppercase rounded-lg transition-all flex items-center gap-2.5 shadow-xl hover:scale-105">
-            <i data-lucide="play" class="w-5 h-5 fill-ink"></i>
-            <span>Play Trailer</span>
-          </button>
-
-          <a href="#products" class="px-6 sm:px-7 py-3.5 bg-crimson hover:bg-crimson2 text-white font-bold text-sm tracking-wider uppercase rounded-lg transition-all flex items-center gap-2.5 shadow-[0_0_25px_rgba(229,9,20,0.5)] hover:scale-105">
-            <i data-lucide="layers" class="w-5 h-5"></i>
-            <span>Explore Products</span>
+          <a href="#products" class="px-7 py-3.5 bg-crimson hover:bg-crimson2 text-white font-bold text-sm tracking-wider uppercase rounded-lg transition-all flex items-center gap-2.5 shadow-[0_0_25px_rgba(229,9,20,0.5)] hover:scale-105">
+            <i data-lucide="cpu" class="w-5 h-5"></i>
+            <span>Interactive AI Products</span>
           </a>
 
-          <button onclick="openResumeModal()" class="px-5 sm:px-6 py-3.5 glass hover:bg-white/15 text-bone font-medium text-sm tracking-wider rounded-lg transition-all flex items-center gap-2">
+          <a href="#systems" class="px-6 py-3.5 bg-bone hover:bg-white text-ink font-bold text-sm tracking-wider uppercase rounded-lg transition-all flex items-center gap-2 shadow-xl hover:scale-105">
+            <i data-lucide="git-branch" class="w-4 h-4"></i>
+            <span>Architecture Case Studies</span>
+          </a>
+
+          <button onclick="openResumeModal()" class="px-5 py-3.5 glass hover:bg-white/15 text-bone font-medium text-sm tracking-wider rounded-lg transition-all flex items-center gap-2">
             <i data-lucide="file-text" class="w-4 h-4 text-mist"></i>
-            <span>Resume</span>
+            <span>CV</span>
           </button>
 
           <a href="https://github.com/Gowthamk1502-cyber" target="_blank" rel="noopener noreferrer" class="w-12 h-12 glass hover:bg-white/15 rounded-lg flex items-center justify-center text-bone hover:text-white transition" title="GitHub">
             <i data-lucide="github" class="w-5 h-5"></i>
-          </a>
-
-          <a href="https://www.linkedin.com/in/gowtham-k-49517839a" target="_blank" rel="noopener noreferrer" class="w-12 h-12 glass hover:bg-white/15 rounded-lg flex items-center justify-center text-bone hover:text-white transition" title="LinkedIn">
-            <i data-lucide="linkedin" class="w-5 h-5"></i>
           </a>
         </div>
       </div>
     </section>
 
     <!-- ====================================================== -->
-    <!-- DYNAMIC SECTION CONTAINER (REORDERED BY PROFILE)       -->
+    <!-- DYNAMIC SECTION CONTAINER                              -->
     <!-- ====================================================== -->
     <div id="dynamicSectionsContainer">
 
       <!-- ==================================================== -->
-      <!-- SECTION: PRODUCTS SHOWCASE                           -->
+      <!-- SECTION 1: INTERACTIVE AI PRODUCTS PAGE / STUDIO     -->
       <!-- ==================================================== -->
       <section id="products" data-section="products" class="py-16 gutter border-t border-white/5 relative">
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
           <div>
             <div class="flex items-center gap-2 mb-2">
               <span class="w-2 h-2 rounded-full bg-crimson animate-ping"></span>
-              <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">APPLIED AI PRODUCT SUITE</span>
+              <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">INTERACTIVE PRODUCT SUITE</span>
             </div>
             <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
-              AI PRODUCTS &amp; SYSTEMS
+              APPLIED AI PRODUCTS
             </h2>
             <p class="text-smoke text-sm mt-1 max-w-2xl">
-              Productized interfaces built around my production ML architectures across medical imaging, underwater &amp; blind vision, smart-grid RL, and clinical EEG monitoring.
+              Switch between live interactive product concepts below to inspect model inputs, attention maps, graph states, and decision policies in real time.
             </p>
           </div>
-
-          <!-- Product Filter Tabs -->
-          <div class="flex items-center gap-2 overflow-x-auto pb-2">
-            <button onclick="filterProducts('all')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium bg-crimson text-white transition" data-filter="all">All</button>
-            <button onclick="filterProducts('vision')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium glass text-mist hover:text-white transition" data-filter="vision">Vision AI</button>
-            <button onclick="filterProducts('rl')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium glass text-mist hover:text-white transition" data-filter="rl">RL &amp; Smart Grid</button>
-            <button onclick="filterProducts('healthsec')" class="prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium glass text-mist hover:text-white transition" data-filter="healthsec">Healthcare &amp; Security</button>
-          </div>
         </div>
 
-        <!-- Products Grid (2x2 Balanced Layout) -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="productsGrid">
-
-          <!-- Product 1: DermaVision AI -->
-          <div class="product-item glass rounded-2xl overflow-hidden border border-white/10 hover:border-crimson/50 transition-all duration-300 flex flex-col group" data-category="vision">
-            <div class="p-6 flex-1 flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between mb-3">
-                  <span class="px-2.5 py-1 rounded bg-crimson/10 border border-crimson/30 text-crimson text-[11px] font-mono font-bold uppercase tracking-wider flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-crimson"></span>
-                    Medical Vision AI
-                  </span>
-                  <span class="text-xs font-mono text-smoke">Dermoscopy</span>
-                </div>
-                <h3 class="font-display text-3xl text-white group-hover:text-crimson transition">
-                  DermaVision AI
-                </h3>
-                <p class="text-mist text-sm mt-2 leading-relaxed">
-                  Pixel-level skin cancer lesion segmentation product combining U-Net spatial skip-connections with a Swin Transformer backbone for boundary-accurate dermoscopic screening.
-                </p>
-                <div class="grid grid-cols-3 gap-2 my-5 p-3 rounded-xl bg-black/40 border border-white/5 font-mono text-center">
-                  <div>
-                    <span class="block text-bone font-bold text-xs sm:text-sm">U-Net + Swin</span>
-                    <span class="text-[10px] text-smoke uppercase">Architecture</span>
-                  </div>
-                  <div>
-                    <span class="block text-emerald font-bold text-xs sm:text-sm">Pixel-Level</span>
-                    <span class="text-[10px] text-smoke uppercase">Segmentation</span>
-                  </div>
-                  <div>
-                    <span class="block text-cyan font-bold text-xs sm:text-sm">Dermoscopic</span>
-                    <span class="text-[10px] text-smoke uppercase">Modality</span>
-                  </div>
-                </div>
-                <div class="flex flex-wrap gap-1.5 mb-6 text-[11px] font-mono text-mist">
-                  <span class="px-2 py-0.5 rounded bg-white/5">PyTorch</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">Swin Transformer</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">U-Net</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">OpenCV</span>
-                </div>
-              </div>
-
-              <div class="flex items-center gap-3 pt-4 border-t border-white/5">
-                <button onclick="openDemoSimulator('dermavision')" class="flex-1 py-2.5 bg-crimson hover:bg-crimson2 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center justify-center gap-1.5 shadow-md">
-                  <i data-lucide="play-circle" class="w-4 h-4"></i>
-                  <span>Interactive Demo</span>
-                </button>
-                <button onclick="openProjectModal('vision')" class="p-2.5 glass hover:bg-white/10 rounded-lg text-mist hover:text-white transition" title="Model Architecture">
-                  <i data-lucide="info" class="w-4 h-4"></i>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Product 2: GridGuard & PowerRL -->
-          <div class="product-item glass rounded-2xl overflow-hidden border border-white/10 hover:border-cyan/50 transition-all duration-300 flex flex-col group" data-category="rl">
-            <div class="p-6 flex-1 flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between mb-3">
-                  <span class="px-2.5 py-1 rounded bg-cyan/10 border border-cyan/30 text-cyan text-[11px] font-mono font-bold uppercase tracking-wider flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-cyan"></span>
-                    Graph AI &amp; Deep RL
-                  </span>
-                  <span class="text-xs font-mono text-smoke">Smart Grid &amp; Traffic</span>
-                </div>
-                <h3 class="font-display text-3xl text-white group-hover:text-cyan transition">
-                  GridGuard &amp; PowerRL
-                </h3>
-                <p class="text-mist text-sm mt-2 leading-relaxed">
-                  Autonomous energy &amp; smart-infrastructure control suite pairing STGAT cyber-attack detection with DDQN and PPO reinforcement learning agents for load balancing and islanding.
-                </p>
-                <div class="grid grid-cols-3 gap-2 my-5 p-3 rounded-xl bg-black/40 border border-white/5 font-mono text-center">
-                  <div>
-                    <span class="block text-cyan font-bold text-xs sm:text-sm">STGAT</span>
-                    <span class="text-[10px] text-smoke uppercase">Attack Detection</span>
-                  </div>
-                  <div>
-                    <span class="block text-emerald font-bold text-xs sm:text-sm">PPO / DDQN</span>
-                    <span class="text-[10px] text-smoke uppercase">Control Policy</span>
-                  </div>
-                  <div>
-                    <span class="block text-gold font-bold text-xs sm:text-sm">Real-Time</span>
-                    <span class="text-[10px] text-smoke uppercase">Grid &amp; Traffic</span>
-                  </div>
-                </div>
-                <div class="flex flex-wrap gap-1.5 mb-6 text-[11px] font-mono text-mist">
-                  <span class="px-2 py-0.5 rounded bg-white/5">PyTorch</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">STGAT</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">PPO</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">DDQN</span>
-                </div>
-              </div>
-
-              <div class="flex items-center gap-3 pt-4 border-t border-white/5">
-                <button onclick="openDemoSimulator('gridguard')" class="flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center justify-center gap-1.5">
-                  <i data-lucide="cpu" class="w-4 h-4 text-cyan"></i>
-                  <span>Simulate Policy</span>
-                </button>
-                <button onclick="openProjectModal('rl')" class="p-2.5 glass hover:bg-white/10 rounded-lg text-mist hover:text-white transition" title="Model Architecture">
-                  <i data-lucide="info" class="w-4 h-4"></i>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Product 3: AquaSight & RestoreNet -->
-          <div class="product-item glass rounded-2xl overflow-hidden border border-white/10 hover:border-gold/50 transition-all duration-300 flex flex-col group" data-category="vision">
-            <div class="p-6 flex-1 flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between mb-3">
-                  <span class="px-2.5 py-1 rounded bg-gold/10 border border-gold/30 text-gold text-[11px] font-mono font-bold uppercase tracking-wider flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
-                    Subsurface &amp; Restoration
-                  </span>
-                  <span class="text-xs font-mono text-smoke">Vision Transformers</span>
-                </div>
-                <h3 class="font-display text-3xl text-white group-hover:text-gold transition">
-                  AquaSight &amp; RestoreNet
-                </h3>
-                <p class="text-mist text-sm mt-2 leading-relaxed">
-                  Dual visual intelligence toolkit uniting real-time underwater detection (YOLO + CSWin Transformer) with blind image restoration (Pyramid Vision Transformer) for degraded imagery.
-                </p>
-                <div class="grid grid-cols-3 gap-2 my-5 p-3 rounded-xl bg-black/40 border border-white/5 font-mono text-center">
-                  <div>
-                    <span class="block text-gold font-bold text-xs sm:text-sm">YOLO+CSWin</span>
-                    <span class="text-[10px] text-smoke uppercase">Underwater</span>
-                  </div>
-                  <div>
-                    <span class="block text-bone font-bold text-xs sm:text-sm">PVT</span>
-                    <span class="text-[10px] text-smoke uppercase">Restoration</span>
-                  </div>
-                  <div>
-                    <span class="block text-emerald font-bold text-xs sm:text-sm">LS-ViT</span>
-                    <span class="text-[10px] text-smoke uppercase">Facial Micro</span>
-                  </div>
-                </div>
-                <div class="flex flex-wrap gap-1.5 mb-6 text-[11px] font-mono text-mist">
-                  <span class="px-2 py-0.5 rounded bg-white/5">YOLO</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">CSWin</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">PVT</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">MATLAB / LS-ViT</span>
-                </div>
-              </div>
-
-              <div class="flex items-center gap-3 pt-4 border-t border-white/5">
-                <button onclick="openDemoSimulator('aquasight')" class="flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center justify-center gap-1.5">
-                  <i data-lucide="scan-eye" class="w-4 h-4 text-gold"></i>
-                  <span>Test Vision Pipeline</span>
-                </button>
-                <button onclick="openProjectModal('vision')" class="p-2.5 glass hover:bg-white/10 rounded-lg text-mist hover:text-white transition" title="Model Architecture">
-                  <i data-lucide="info" class="w-4 h-4"></i>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Product 4: NeuroWatch & SecAI -->
-          <div class="product-item glass rounded-2xl overflow-hidden border border-white/10 hover:border-emerald/50 transition-all duration-300 flex flex-col group" data-category="healthsec">
-            <div class="p-6 flex-1 flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between mb-3">
-                  <span class="px-2.5 py-1 rounded bg-emerald/10 border border-emerald/30 text-emerald text-[11px] font-mono font-bold uppercase tracking-wider flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-emerald"></span>
-                    Clinical &amp; Cyber AI
-                  </span>
-                  <span class="text-xs font-mono text-smoke">Signals &amp; Telemetry</span>
-                </div>
-                <h3 class="font-display text-3xl text-white group-hover:text-emerald transition">
-                  NeuroWatch &amp; SecAI
-                </h3>
-                <p class="text-mist text-sm mt-2 leading-relaxed">
-                  Time-series &amp; sequence intelligence product featuring neonatal seizure detection from multi-channel EEG (CNN-RNN) alongside Android malware classification from system calls.
-                </p>
-                <div class="grid grid-cols-3 gap-2 my-5 p-3 rounded-xl bg-black/40 border border-white/5 font-mono text-center">
-                  <div>
-                    <span class="block text-emerald font-bold text-xs sm:text-sm">CNN-RNN</span>
-                    <span class="text-[10px] text-smoke uppercase">Neonatal EEG</span>
-                  </div>
-                  <div>
-                    <span class="block text-cyan font-bold text-xs sm:text-sm">CNN</span>
-                    <span class="text-[10px] text-smoke uppercase">Malware Calls</span>
-                  </div>
-                  <div>
-                    <span class="block text-gold font-bold text-xs sm:text-sm">RNN</span>
-                    <span class="text-[10px] text-smoke uppercase">IoT Forecast</span>
-                  </div>
-                </div>
-                <div class="flex flex-wrap gap-1.5 mb-6 text-[11px] font-mono text-mist">
-                  <span class="px-2 py-0.5 rounded bg-white/5">TensorFlow</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">Keras</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">CNN-RNN</span>
-                  <span class="px-2 py-0.5 rounded bg-white/5">Time Series</span>
-                </div>
-              </div>
-
-              <div class="flex items-center gap-3 pt-4 border-t border-white/5">
-                <button onclick="openDemoSimulator('neurowatch')" class="flex-1 py-2.5 bg-white/10 hover:bg-white/20 text-white font-semibold text-xs tracking-wider uppercase rounded-lg transition flex items-center justify-center gap-1.5">
-                  <i data-lucide="activity" class="w-4 h-4 text-emerald"></i>
-                  <span>Run Signal Analysis</span>
-                </button>
-                <button onclick="openProjectModal('healthsec')" class="p-2.5 glass hover:bg-white/10 rounded-lg text-mist hover:text-white transition" title="Model Architecture">
-                  <i data-lucide="info" class="w-4 h-4"></i>
-                </button>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      <!-- ==================================================== -->
-      <!-- SECTION: CONTINUE WATCHING (SIGNATURE ROW)           -->
-      <!-- ==================================================== -->
-      <section id="watching" data-section="watching" class="py-12 gutter border-t border-white/5 relative">
-        <div class="flex items-center justify-between mb-6">
-          <h2 class="font-display text-3xl sm:text-4xl text-white tracking-wide">
-            CONTINUE WATCHING FOR <span id="cwProfileLabel" class="text-crimson uppercase">GOWTHAM</span>
-          </h2>
-          <span class="text-xs font-mono text-smoke hidden sm:inline">ACTIVE RESEARCH ARCS</span>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <div class="glass rounded-xl overflow-hidden group hover:border-crimson/50 transition">
-            <div class="h-32 bg-gradient-to-br from-red-950 via-zinc-900 to-black p-4 flex flex-col justify-between relative">
-              <span class="text-xs font-mono text-crimson font-bold">ARC 01 : VISION</span>
-              <div>
-                <h4 class="font-bold text-white text-sm group-hover:text-crimson transition">Vision Transformers at Scale</h4>
-                <p class="text-[11px] text-smoke mt-0.5">U-Net, Swin, CSWin, PVT &amp; LS-ViT</p>
-              </div>
-              <div class="absolute inset-x-0 bottom-0 h-1 bg-white/10">
-                <div class="h-full bg-crimson w-[90%]"></div>
-              </div>
-            </div>
-            <div class="p-3 flex items-center justify-between text-xs text-mist">
-              <span>4 Production Pipelines</span>
-              <button onclick="openProjectModal('vision')" class="text-white hover:text-crimson font-medium flex items-center gap-1">
-                <span>Inspect</span>
-                <i data-lucide="play" class="w-3 h-3 fill-current"></i>
+        <!-- LIVE INTERACTIVE PRODUCT WORKBENCH -->
+        <div class="glass rounded-2xl border border-white/10 overflow-hidden mb-10">
+          <!-- Workbench Tabs -->
+          <div class="flex flex-wrap items-center justify-between gap-3 px-5 py-4 border-b border-white/10 bg-black/40">
+            <div class="flex flex-wrap items-center gap-2">
+              <button onclick="switchWorkbench('derma')" id="wbTab-derma" class="wb-tab px-4 py-2 rounded-lg text-xs font-mono font-bold bg-crimson text-white transition flex items-center gap-2">
+                <i data-lucide="scan-eye" class="w-4 h-4"></i>
+                <span>01. DermaSeg Vision</span>
+              </button>
+              <button onclick="switchWorkbench('grid')" id="wbTab-grid" class="wb-tab px-4 py-2 rounded-lg text-xs font-mono font-bold glass text-mist hover:text-white transition flex items-center gap-2">
+                <i data-lucide="network" class="w-4 h-4"></i>
+                <span>02. GridPulse STGAT + PPO</span>
+              </button>
+              <button onclick="switchWorkbench('eeg')" id="wbTab-eeg" class="wb-tab px-4 py-2 rounded-lg text-xs font-mono font-bold glass text-mist hover:text-white transition flex items-center gap-2">
+                <i data-lucide="activity" class="w-4 h-4"></i>
+                <span>03. NeuroStream EEG</span>
               </button>
             </div>
+            <span class="text-[11px] font-mono text-smoke hidden sm:inline">CLIENT-SIDE VISUAL SIMULATION • MODEL CONCEPT</span>
           </div>
 
-          <div class="glass rounded-xl overflow-hidden group hover:border-cyan/50 transition">
-            <div class="h-32 bg-gradient-to-br from-blue-950 via-zinc-900 to-black p-4 flex flex-col justify-between relative">
-              <span class="text-xs font-mono text-cyan font-bold">ARC 02 : DEEP RL</span>
-              <div>
-                <h4 class="font-bold text-white text-sm group-hover:text-cyan transition">Adaptive Smart Grid &amp; Traffic</h4>
-                <p class="text-[11px] text-smoke mt-0.5">PPO &amp; DDQN Real-Time Policies</p>
-              </div>
-              <div class="absolute inset-x-0 bottom-0 h-1 bg-white/10">
-                <div class="h-full bg-cyan w-[80%]"></div>
+          <!-- Workbench Body -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 p-6 items-center">
+            <!-- Canvas Display -->
+            <div class="lg:col-span-7 bg-black/80 rounded-xl border border-white/10 p-3 relative">
+              <canvas id="productCanvas" width="680" height="340" class="w-full h-[260px] sm:h-[320px] rounded-lg block"></canvas>
+              <div id="canvasOverlayBadge" class="absolute top-5 left-5 px-2.5 py-1 rounded bg-black/80 border border-white/15 text-[11px] font-mono text-bone">
+                U-Net + Swin Transformer • Segmentation Overlay
               </div>
             </div>
-            <div class="p-3 flex items-center justify-between text-xs text-mist">
-              <span>Control Systems</span>
-              <button onclick="openProjectModal('rl')" class="text-white hover:text-cyan font-medium flex items-center gap-1">
-                <span>Inspect</span>
-                <i data-lucide="play" class="w-3 h-3 fill-current"></i>
-              </button>
-            </div>
-          </div>
 
-          <div class="glass rounded-xl overflow-hidden group hover:border-gold/50 transition">
-            <div class="h-32 bg-gradient-to-br from-amber-950 via-zinc-900 to-black p-4 flex flex-col justify-between relative">
-              <span class="text-xs font-mono text-gold font-bold">ARC 03 : GRAPH &amp; CYBER</span>
+            <!-- Interactive Controls & Architecture Context -->
+            <div class="lg:col-span-5 flex flex-col justify-between space-y-5">
               <div>
-                <h4 class="font-bold text-white text-sm group-hover:text-gold transition">STGAT &amp; Android Malware AI</h4>
-                <p class="text-[11px] text-smoke mt-0.5">Sensor Graphs &amp; System Call CNNs</p>
+                <span id="wbTag" class="text-crimson font-mono text-xs font-bold uppercase tracking-wider block mb-1">CLINICAL VISION PRODUCT</span>
+                <h3 id="wbTitle" class="font-display text-3xl text-white">DermaSeg Studio</h3>
+                <p id="wbDesc" class="text-mist text-sm mt-2 leading-relaxed">
+                  Combines Swin Transformer global context with U-Net high-resolution skip connections so small, irregular dermoscopic lesion borders aren't smoothed away during upsampling.
+                </p>
               </div>
-              <div class="absolute inset-x-0 bottom-0 h-1 bg-white/10">
-                <div class="h-full bg-gold w-[75%]"></div>
-              </div>
-            </div>
-            <div class="p-3 flex items-center justify-between text-xs text-mist">
-              <span>IoT &amp; Security</span>
-              <button onclick="openProjectModal('cyber')" class="text-white hover:text-gold font-medium flex items-center gap-1">
-                <span>Inspect</span>
-                <i data-lucide="play" class="w-3 h-3 fill-current"></i>
-              </button>
-            </div>
-          </div>
 
-          <div class="glass rounded-xl overflow-hidden group hover:border-emerald/50 transition">
-            <div class="h-32 bg-gradient-to-br from-emerald-950 via-zinc-900 to-black p-4 flex flex-col justify-between relative">
-              <span class="text-xs font-mono text-emerald font-bold">ARC 04 : HEALTHCARE</span>
-              <div>
-                <h4 class="font-bold text-white text-sm group-hover:text-emerald transition">Neonatal Seizure &amp; Agri RNN</h4>
-                <p class="text-[11px] text-smoke mt-0.5">EEG Signals &amp; IoT Time Series</p>
+              <!-- Dynamic Control Panel -->
+              <div id="wbControls" class="bg-black/40 rounded-xl p-4 border border-white/10 space-y-4">
+                <!-- Populated dynamically by JS -->
               </div>
-              <div class="absolute inset-x-0 bottom-0 h-1 bg-white/10">
-                <div class="h-full bg-emerald w-[85%]"></div>
+
+              <!-- Product Positioning Bar -->
+              <div class="grid grid-cols-2 gap-3 text-xs font-mono">
+                <div class="glass p-3 rounded-lg">
+                  <span class="text-smoke block text-[10px] uppercase">Core Engine</span>
+                  <span id="wbEngine" class="text-white font-semibold mt-0.5 block">U-Net + Swin</span>
+                </div>
+                <div class="glass p-3 rounded-lg">
+                  <span class="text-smoke block text-[10px] uppercase">Key Advantage</span>
+                  <span id="wbAdvantage" class="text-emerald font-semibold mt-0.5 block">Sharp Boundary Recall</span>
+                </div>
               </div>
-            </div>
-            <div class="p-3 flex items-center justify-between text-xs text-mist">
-              <span>Sequence Models</span>
-              <button onclick="openProjectModal('healthsec')" class="text-white hover:text-emerald font-medium flex items-center gap-1">
-                <span>Inspect</span>
-                <i data-lucide="play" class="w-3 h-3 fill-current"></i>
-              </button>
             </div>
           </div>
         </div>
-      </section>
 
-      <!-- ==================================================== -->
-      <!-- SECTION: ORIGINALS (CURATED ML CASE STUDIES)         -->
-      <!-- ==================================================== -->
-      <section id="originals" data-section="originals" class="py-16 gutter border-t border-white/5 relative">
-        <div class="flex items-center justify-between mb-8">
-          <div>
-            <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">RESEARCHER LYCEUM • 2024–2026</span>
-            <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
-              FLAGSHIP AI ORIGINALS
-            </h2>
-          </div>
-          <span class="text-smoke text-xs font-mono hidden sm:inline">CLICK A CARD TO INSPECT ARCHITECTURE</span>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-          <!-- Original 1: Computer Vision & Vision Transformers -->
-          <div onclick="openProjectModal('vision')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col">
-            <div class="h-44 bg-gradient-to-br from-red-950 via-zinc-900 to-black p-6 flex flex-col justify-between relative overflow-hidden">
-              <div class="absolute right-0 top-0 w-32 h-32 bg-crimson/15 rounded-full blur-2xl"></div>
-              <div class="flex items-center justify-between z-10">
-                <span class="px-2 py-0.5 rounded bg-crimson text-white text-[10px] font-bold tracking-widest uppercase">COMPUTER VISION</span>
-                <span class="text-xs font-mono text-mist">4 MODELS</span>
+        <!-- Secondary Product Cards (Compact Product Catalog) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="glass p-5 rounded-xl border border-white/10 hover:border-gold/40 transition flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-[11px] font-mono text-gold font-bold uppercase">Vision &amp; Restoration</span>
+                <span class="text-[11px] font-mono text-smoke">YOLO + CSWin / PVT</span>
               </div>
-              <div class="z-10">
-                <span class="text-xs font-mono text-crimson2 font-bold tracking-wider">U-NET • SWIN • CSWIN • PVT</span>
-                <h3 class="font-display text-3xl text-white mt-1 leading-tight">
-                  Medical, Subsurface &amp; Restoration Vision
-                </h3>
-              </div>
-            </div>
-            <div class="p-6 flex-1 flex flex-col justify-between">
-              <p class="text-mist text-sm leading-relaxed mb-4">
-                Built skin cancer segmentation (U-Net + Swin), low-visibility underwater detection (YOLO + CSWin), blind image restoration (PVT), and micro/macro facial expression recognition (LS-ViT).
+              <h4 class="font-display text-2xl text-white">AquaSight &amp; RestoreNet</h4>
+              <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
+                Real-time object detection under low-visibility underwater scattering paired with Pyramid Vision Transformer (PVT) blind image restoration.
               </p>
-              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-mist">
-                <span class="px-2 py-0.5 rounded bg-white/5">PyTorch</span>
-                <span class="px-2 py-0.5 rounded bg-white/5">YOLO</span>
-                <span class="px-2 py-0.5 rounded bg-white/5">Swin / PVT</span>
-                <span class="px-2 py-0.5 rounded bg-white/5">MATLAB</span>
-              </div>
             </div>
+            <button onclick="openCaseModal('vision')" class="mt-4 text-xs font-mono text-gold hover:underline inline-flex items-center gap-1">
+              <span>Inspect Vision Architecture</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
           </div>
 
-          <!-- Original 2: Smart Systems & Deep RL -->
-          <div onclick="openProjectModal('rl')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col">
-            <div class="h-44 bg-gradient-to-br from-blue-950 via-zinc-900 to-black p-6 flex flex-col justify-between relative overflow-hidden">
-              <div class="absolute right-0 top-0 w-32 h-32 bg-cyan/15 rounded-full blur-2xl"></div>
-              <div class="flex items-center justify-between z-10">
-                <span class="px-2 py-0.5 rounded bg-cyan/20 text-cyan text-[10px] font-bold tracking-widest uppercase">REINFORCEMENT LEARNING</span>
-                <span class="text-xs font-mono text-mist">SMART SYSTEMS</span>
+          <div class="glass p-5 rounded-xl border border-white/10 hover:border-cyan/40 transition flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-[11px] font-mono text-cyan font-bold uppercase">Autonomous Control</span>
+                <span class="text-[11px] font-mono text-smoke">PPO &amp; DDQN</span>
               </div>
-              <div class="z-10">
-                <span class="text-xs font-mono text-cyan font-bold tracking-wider">PPO • DDQN • ADAPTIVE CONTROL</span>
-                <h3 class="font-display text-3xl text-white mt-1 leading-tight">
-                  Smart Grid &amp; City Traffic RL Control
-                </h3>
-              </div>
-            </div>
-            <div class="p-6 flex-1 flex flex-col justify-between">
-              <p class="text-mist text-sm leading-relaxed mb-4">
-                Developed adaptive smart grid load management &amp; islanding detection with DDQN and PPO, plus dynamic smart-city traffic signal timing optimization using PPO.
+              <h4 class="font-display text-2xl text-white">UrbanFlow &amp; GridRL</h4>
+              <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
+                Multi-objective reinforcement learning policies optimizing smart-grid load/islanding stability and dynamic urban traffic signal timing.
               </p>
-              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-mist">
-                <span class="px-2 py-0.5 rounded bg-white/5">PPO</span>
-                <span class="px-2 py-0.5 rounded bg-white/5">DDQN</span>
-                <span class="px-2 py-0.5 rounded bg-white/5">Deep Q-Learning</span>
-                <span class="px-2 py-0.5 rounded bg-white/5">PyTorch</span>
-              </div>
             </div>
+            <button onclick="openCaseModal('rl')" class="mt-4 text-xs font-mono text-cyan hover:underline inline-flex items-center gap-1">
+              <span>Inspect RL Formulation</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
           </div>
 
-          <!-- Original 3: Healthcare AI, Cybersecurity & IoT -->
-          <div onclick="openProjectModal('cyber')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col">
-            <div class="h-44 bg-gradient-to-br from-emerald-950 via-zinc-900 to-black p-6 flex flex-col justify-between relative overflow-hidden">
-              <div class="absolute right-0 top-0 w-32 h-32 bg-emerald/15 rounded-full blur-2xl"></div>
-              <div class="flex items-center justify-between z-10">
-                <span class="px-2 py-0.5 rounded bg-emerald/20 text-emerald text-[10px] font-bold tracking-widest uppercase">GRAPH &amp; HEALTHCARE AI</span>
-                <span class="text-xs font-mono text-mist">EEG &amp; IOT</span>
+          <div class="glass p-5 rounded-xl border border-white/10 hover:border-emerald/40 transition flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-[11px] font-mono text-emerald font-bold uppercase">Security &amp; IoT</span>
+                <span class="text-[11px] font-mono text-smoke">CNN &amp; RNN</span>
               </div>
-              <div class="z-10">
-                <span class="text-xs font-mono text-emerald font-bold tracking-wider">STGAT • CNN-RNN • TIME SERIES</span>
-                <h3 class="font-display text-3xl text-white mt-1 leading-tight">
-                  Seizure EEG, Grid STGAT &amp; Malware CNN
-                </h3>
-              </div>
-            </div>
-            <div class="p-6 flex-1 flex flex-col justify-between">
-              <p class="text-mist text-sm leading-relaxed mb-4">
-                Engineered multi-channel EEG neonatal seizure classification (CNN-RNN), smart grid cyber-attack detection (STGAT), Android system-call malware classification (CNN), and IoT crop yield forecasting (RNN).
+              <h4 class="font-display text-2xl text-white">SecCall &amp; AgriForecast</h4>
+              <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
+                Sequence-based Android malware classification from system-call traces alongside IoT environmental time-series forecasting for crop yield.
               </p>
-              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-mist">
-                <span class="px-2 py-0.5 rounded bg-white/5">STGAT</span>
-                <span class="px-2 py-0.5 rounded bg-white/5">CNN-RNN</span>
-                <span class="px-2 py-0.5 rounded bg-white/5">TensorFlow</span>
-                <span class="px-2 py-0.5 rounded bg-white/5">IoT Sensors</span>
-              </div>
             </div>
-          </div>
-
-        </div>
-      </section>
-
-      <!-- ==================================================== -->
-      <!-- SECTION: CORE DOMAINS (GROUNDED IN EXPERIENCE)       -->
-      <!-- ==================================================== -->
-      <section id="domains" data-section="domains" class="py-16 gutter border-t border-white/5 relative">
-        <div class="mb-8">
-          <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">END-TO-END WORKFLOWS</span>
-          <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
-            SPECIALIZED DOMAINS
-          </h2>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <div class="glass p-6 rounded-2xl border border-white/10">
-            <div class="w-10 h-10 rounded-xl bg-crimson/10 border border-crimson/30 flex items-center justify-center text-crimson mb-4">
-              <i data-lucide="eye" class="w-5 h-5"></i>
-            </div>
-            <h4 class="text-lg font-bold text-white">Computer Vision</h4>
-            <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
-              Segmentation, underwater object detection, blind restoration, and micro-expression recognition using U-Net, YOLO, Swin, CSWin, PVT, and LS-ViT.
-            </p>
-          </div>
-
-          <div class="glass p-6 rounded-2xl border border-white/10">
-            <div class="w-10 h-10 rounded-xl bg-cyan/10 border border-cyan/30 flex items-center justify-center text-cyan mb-4">
-              <i data-lucide="cpu" class="w-5 h-5"></i>
-            </div>
-            <h4 class="text-lg font-bold text-white">Reinforcement Learning</h4>
-            <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
-              Adaptive real-time control using PPO, DDQN, and Deep Q-Learning for smart grid load balancing, islanding detection, and smart city traffic signals.
-            </p>
-          </div>
-
-          <div class="glass p-6 rounded-2xl border border-white/10">
-            <div class="w-10 h-10 rounded-xl bg-emerald/10 border border-emerald/30 flex items-center justify-center text-emerald mb-4">
-              <i data-lucide="heart-pulse" class="w-5 h-5"></i>
-            </div>
-            <h4 class="text-lg font-bold text-white">Healthcare AI</h4>
-            <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
-              Clinical signal and imaging AI — neonatal seizure classification on multi-channel EEG data (CNN-RNN) and dermoscopic lesion analysis.
-            </p>
-          </div>
-
-          <div class="glass p-6 rounded-2xl border border-white/10">
-            <div class="w-10 h-10 rounded-xl bg-gold/10 border border-gold/30 flex items-center justify-center text-gold mb-4">
-              <i data-lucide="shield-alert" class="w-5 h-5"></i>
-            </div>
-            <h4 class="text-lg font-bold text-white">Cybersecurity &amp; IoT</h4>
-            <p class="text-mist text-xs sm:text-sm mt-2 leading-relaxed">
-              Smart grid attack detection with Spatio-Temporal Graph Attention (STGAT), Android malware sequence classification (CNN), and IoT time-series forecasting.
-            </p>
+            <button onclick="openCaseModal('sequences')" class="mt-4 text-xs font-mono text-emerald hover:underline inline-flex items-center gap-1">
+              <span>Inspect Sequence Pipeline</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
           </div>
         </div>
       </section>
 
       <!-- ==================================================== -->
-      <!-- SECTION: SEASONS (CAREER & EDUCATION JOURNEY)        -->
+      <!-- SECTION 2: SYSTEMS ARCHITECTURE & TRADEOFFS          -->
       <!-- ==================================================== -->
-      <section id="seasons" data-section="seasons" class="py-16 gutter border-t border-white/5 relative">
+      <section id="systems" data-section="systems" class="py-16 gutter border-t border-white/5 relative">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
           <div>
-            <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">THE TIMELINE</span>
+            <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">ENGINEERING DEPTH OVER BULLET POINTS</span>
             <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
-              SEASONS &amp; EPISODES
+              SYSTEMS &amp; DESIGN TRADEOFFS
             </h2>
+            <p class="text-smoke text-sm mt-1 max-w-2xl">
+              How I select architectures, balance latency vs. accuracy, and solve failure modes in vision, graph, and RL systems.
+            </p>
           </div>
-
-          <div class="flex items-center gap-2 overflow-x-auto pb-2">
-            <button onclick="showSeason(1)" id="seasonBtn1" class="season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold glass text-mist hover:text-white transition">S1: Education</button>
-            <button onclick="showSeason(2)" id="seasonBtn2" class="season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold bg-crimson text-white transition">S2: Vision &amp; Health</button>
-            <button onclick="showSeason(3)" id="seasonBtn3" class="season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold glass text-mist hover:text-white transition">S3: RL &amp; Cyber</button>
-          </div>
+          <span class="text-xs font-mono text-smoke hidden sm:inline">CLICK FOR ARCHITECTURE BREAKDOWN</span>
         </div>
 
-        <!-- Season 1: Education -->
-        <div id="seasonContent1" class="season-panel hidden space-y-4">
-          <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div>
-              <span class="text-gold font-mono text-xs font-bold">S01 : E01</span>
-              <h4 class="text-lg font-bold text-white mt-1">B.E. in Computer Science — Amrita College of Engineering and Technology</h4>
-              <p class="text-mist text-xs sm:text-sm mt-1">Built core foundations in Computer Science, Python, SQL, MATLAB, statistical analysis, and classical machine learning.</p>
-            </div>
-            <span class="text-xs font-mono text-smoke whitespace-nowrap">2019 – 2023</span>
-          </div>
-        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
 
-        <!-- Season 2: Vision & Healthcare AI -->
-        <div id="seasonContent2" class="season-panel space-y-4">
-          <div class="glass p-5 rounded-xl border border-crimson/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <!-- Case Study 1 -->
+          <div onclick="openCaseModal('vision')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col justify-between">
             <div>
-              <span class="text-crimson font-mono text-xs font-bold">S02 : E01</span>
-              <h4 class="text-lg font-bold text-white mt-1">ML Engineer @ Researcher Lyceum — Vision Transformers</h4>
-              <p class="text-mist text-xs sm:text-sm mt-1">Delivered pixel-level skin cancer segmentation (U-Net + Swin), underwater detection (YOLO + CSWin), blind restoration (PVT), and facial expression detection (LS-ViT).</p>
+              <div class="h-40 bg-gradient-to-br from-red-950 via-zinc-900 to-black p-6 flex flex-col justify-between">
+                <div class="flex items-center justify-between">
+                  <span class="px-2 py-0.5 rounded bg-crimson text-white text-[10px] font-bold tracking-widest uppercase">CASE STUDY 01</span>
+                  <span class="text-xs font-mono text-mist">VISION TRANSFORMERS</span>
+                </div>
+                <h3 class="font-display text-3xl text-white leading-tight">
+                  Hybrid CNN–Transformer Visual Pipelines
+                </h3>
+              </div>
+              <div class="p-6 space-y-3 text-sm">
+                <div>
+                  <span class="text-[11px] font-mono text-crimson uppercase font-bold block">The Engineering Challenge</span>
+                  <p class="text-mist mt-1 leading-relaxed">
+                    Pure Vision Transformers lack local spatial inductive bias for fine lesion edges, while pure CNNs struggle with global underwater haze and degraded blind-restoration artifacts.
+                  </p>
+                </div>
+                <div>
+                  <span class="text-[11px] font-mono text-emerald uppercase font-bold block">Architectural Choice</span>
+                  <p class="text-bone/90 mt-1 leading-relaxed">
+                    Paired <strong class="text-white">Swin/CSWin</strong> shifted-window attention with <strong class="text-white">U-Net</strong> skip-connections and <strong class="text-white">YOLO</strong> detection heads, plus <strong class="text-white">PVT</strong> &amp; <strong class="text-white">LS-ViT</strong> for multi-scale efficiency.
+                  </p>
+                </div>
+              </div>
             </div>
-            <span class="text-xs font-mono text-emerald whitespace-nowrap">Apr 2024 – 2025</span>
-          </div>
-          <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div>
-              <span class="text-crimson font-mono text-xs font-bold">S02 : E02</span>
-              <h4 class="text-lg font-bold text-white mt-1">Clinical EEG Signal Modeling</h4>
-              <p class="text-mist text-xs sm:text-sm mt-1">Designed a CNN-RNN hybrid neonatal seizure detection system classifying seizure patterns across multi-channel EEG data.</p>
+            <div class="px-6 pb-6 pt-3 border-t border-white/5 flex items-center justify-between text-xs font-mono text-mist">
+              <span>PyTorch • OpenCV • MATLAB</span>
+              <span class="text-crimson font-bold flex items-center gap-1">Read Blueprint <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i></span>
             </div>
-            <span class="text-xs font-mono text-smoke whitespace-nowrap">Healthcare AI</span>
           </div>
-        </div>
 
-        <!-- Season 3: RL, STGAT & Cybersecurity -->
-        <div id="seasonContent3" class="season-panel hidden space-y-4">
-          <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <!-- Case Study 2 -->
+          <div onclick="openCaseModal('rl')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col justify-between">
             <div>
-              <span class="text-cyan font-mono text-xs font-bold">S03 : E01</span>
-              <h4 class="text-lg font-bold text-white mt-1">Smart Grid STGAT &amp; Android Malware CNN</h4>
-              <p class="text-mist text-xs sm:text-sm mt-1">Built STGAT anomaly models for smart grid attack detection and CNN system-call classifiers for Android malware detection.</p>
+              <div class="h-40 bg-gradient-to-br from-blue-950 via-zinc-900 to-black p-6 flex flex-col justify-between">
+                <div class="flex items-center justify-between">
+                  <span class="px-2 py-0.5 rounded bg-cyan/20 text-cyan text-[10px] font-bold tracking-widest uppercase">CASE STUDY 02</span>
+                  <span class="text-xs font-mono text-mist">GRAPHS &amp; DEEP RL</span>
+                </div>
+                <h3 class="font-display text-3xl text-white leading-tight">
+                  STGAT Anomaly Defense &amp; PPO Control
+                </h3>
+              </div>
+              <div class="p-6 space-y-3 text-sm">
+                <div>
+                  <span class="text-[11px] font-mono text-cyan uppercase font-bold block">The Engineering Challenge</span>
+                  <p class="text-mist mt-1 leading-relaxed">
+                    Smart grids and traffic networks are non-Euclidean, time-varying topologies where tabular thresholds miss coordinated attacks and greedy controllers oscillate under peak load.
+                  </p>
+                </div>
+                <div>
+                  <span class="text-[11px] font-mono text-emerald uppercase font-bold block">Architectural Choice</span>
+                  <p class="text-bone/90 mt-1 leading-relaxed">
+                    Modeled spatial-temporal sensor correlation via <strong class="text-white">STGAT</strong> and stabilized control policies using clipped <strong class="text-white">PPO</strong> and <strong class="text-white">DDQN</strong> with target networks.
+                  </p>
+                </div>
+              </div>
             </div>
-            <span class="text-xs font-mono text-smoke whitespace-nowrap">Cybersecurity &amp; IoT</span>
+            <div class="px-6 pb-6 pt-3 border-t border-white/5 flex items-center justify-between text-xs font-mono text-mist">
+              <span>STGAT • PPO • DDQN</span>
+              <span class="text-cyan font-bold flex items-center gap-1">Read Blueprint <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i></span>
+            </div>
           </div>
-          <div class="glass p-5 rounded-xl border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+
+          <!-- Case Study 3 -->
+          <div onclick="openCaseModal('sequences')" class="poster-card glass rounded-2xl overflow-hidden border border-white/10 cursor-pointer flex flex-col justify-between">
             <div>
-              <span class="text-cyan font-mono text-xs font-bold">S03 : E02</span>
-              <h4 class="text-lg font-bold text-white mt-1">Deep RL Control &amp; Smart Agriculture Forecasting</h4>
-              <p class="text-mist text-xs sm:text-sm mt-1">Implemented DDQN &amp; PPO agents for smart grid load management and smart city traffic timing, plus RNN time-series crop yield models.</p>
+              <div class="h-40 bg-gradient-to-br from-emerald-950 via-zinc-900 to-black p-6 flex flex-col justify-between">
+                <div class="flex items-center justify-between">
+                  <span class="px-2 py-0.5 rounded bg-emerald/20 text-emerald text-[10px] font-bold tracking-widest uppercase">CASE STUDY 03</span>
+                  <span class="text-xs font-mono text-mist">SEQUENCES &amp; CLINICAL AI</span>
+                </div>
+                <h3 class="font-display text-3xl text-white leading-tight">
+                  Noisy Multi-Channel Signals &amp; Malware Traces
+                </h3>
+              </div>
+              <div class="p-6 space-y-3 text-sm">
+                <div>
+                  <span class="text-[11px] font-mono text-emerald uppercase font-bold block">The Engineering Challenge</span>
+                  <p class="text-mist mt-1 leading-relaxed">
+                    Neonatal EEG recordings and Android system-call logs exhibit severe class imbalance, sensor noise, and long-range temporal dependencies.
+                  </p>
+                </div>
+                <div>
+                  <span class="text-[11px] font-mono text-gold uppercase font-bold block">Architectural Choice</span>
+                  <p class="text-bone/90 mt-1 leading-relaxed">
+                    Used <strong class="text-white">CNN layers</strong> as local motif/feature extractors feeding <strong class="text-white">RNN/LSTM</strong> temporal encoders to capture seizure bursts and malicious call patterns reliably.
+                  </p>
+                </div>
+              </div>
             </div>
-            <span class="text-xs font-mono text-crimson whitespace-nowrap">2025 – Apr 2026</span>
+            <div class="px-6 pb-6 pt-3 border-t border-white/5 flex items-center justify-between text-xs font-mono text-mist">
+              <span>CNN-RNN • TensorFlow • Keras</span>
+              <span class="text-emerald font-bold flex items-center gap-1">Read Blueprint <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i></span>
+            </div>
           </div>
+
         </div>
       </section>
 
       <!-- ==================================================== -->
-      <!-- SECTION: SKILLS MATRIX                               -->
+      <!-- SECTION 3: END-TO-END ML ENGINEERING WORKFLOW        -->
       <!-- ==================================================== -->
-      <section id="skills" data-section="skills" class="py-16 gutter border-t border-white/5 relative">
+      <section id="workflow" data-section="workflow" class="py-16 gutter border-t border-white/5 relative">
         <div class="mb-8">
-          <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">CURATED STACK</span>
+          <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">PRODUCTION METHODOLOGY</span>
           <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide">
-            SKILLS MATRIX
+            END-TO-END ML WORKFLOW &amp; STACK
           </h2>
-          <p class="text-smoke text-sm mt-1">Core frameworks, architectures, and engineering tools used in production.</p>
+          <p class="text-smoke text-sm mt-1">Tools organized by where they sit in the model lifecycle—not as a flat list.</p>
         </div>
 
-        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 sm:gap-4">
-          <div class="glass p-4 rounded-xl border border-white/10 hover:border-crimson transition group">
-            <span class="text-[10px] font-mono text-crimson font-bold block mb-1">DL.01</span>
-            <span class="font-display text-2xl text-white group-hover:text-crimson transition">PyTorch</span>
-            <span class="text-[11px] text-smoke block mt-1">Custom Vision, GNN &amp; RL</span>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="glass p-6 rounded-2xl border border-white/10">
+            <span class="font-mono text-xs text-crimson font-bold">01 / DATA &amp; SIGNALS</span>
+            <h4 class="text-lg font-bold text-white mt-1 mb-3">Ingestion &amp; Feature Prep</h4>
+            <p class="text-xs text-mist leading-relaxed mb-4">
+              Multi-channel signal windowing, dermoscopic augmentation, tabular feature engineering, and SQL/IoT time-series alignment.
+            </p>
+            <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-bone">
+              <span class="px-2 py-0.5 rounded bg-white/10">Python</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">SQL</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">Pandas</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">NumPy</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">OpenCV</span>
+            </div>
           </div>
-          <div class="glass p-4 rounded-xl border border-white/10 hover:border-crimson transition group">
-            <span class="text-[10px] font-mono text-crimson font-bold block mb-1">DL.02</span>
-            <span class="font-display text-2xl text-white group-hover:text-crimson transition">TensorFlow</span>
-            <span class="text-[11px] text-smoke block mt-1">Keras &amp; Sequence Models</span>
+
+          <div class="glass p-6 rounded-2xl border border-white/10">
+            <span class="font-mono text-xs text-cyan font-bold">02 / MODELING</span>
+            <h4 class="text-lg font-bold text-white mt-1 mb-3">Architectures &amp; Policies</h4>
+            <p class="text-xs text-mist leading-relaxed mb-4">
+              Selecting the right inductive bias: Vision Transformers, GNNs, CNN-RNN hybrids, gradient boosted trees, or RL agents.
+            </p>
+            <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-bone">
+              <span class="px-2 py-0.5 rounded bg-white/10">PyTorch</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">TensorFlow</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">Hugging Face</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">XGBoost</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">PPO / DDQN</span>
+            </div>
           </div>
-          <div class="glass p-4 rounded-xl border border-white/10 hover:border-cyan transition group">
-            <span class="text-[10px] font-mono text-cyan font-bold block mb-1">CV.01</span>
-            <span class="font-display text-2xl text-white group-hover:text-cyan transition">Vision ViTs</span>
-            <span class="text-[11px] text-smoke block mt-1">Swin, CSWin, PVT, LS-ViT</span>
+
+          <div class="glass p-6 rounded-2xl border border-white/10">
+            <span class="font-mono text-xs text-emerald font-bold">03 / OPTIMIZATION</span>
+            <h4 class="text-lg font-bold text-white mt-1 mb-3">Training &amp; Evaluation</h4>
+            <p class="text-xs text-mist leading-relaxed mb-4">
+              Hyperparameter tuning, class-imbalance handling, reward shaping, ablation checks, and structural fidelity validation.
+            </p>
+            <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-bone">
+              <span class="px-2 py-0.5 rounded bg-white/10">Scikit-learn</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">LightGBM</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">Keras</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">MATLAB</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">Seaborn</span>
+            </div>
           </div>
-          <div class="glass p-4 rounded-xl border border-white/10 hover:border-cyan transition group">
-            <span class="text-[10px] font-mono text-cyan font-bold block mb-1">CV.02</span>
-            <span class="font-display text-2xl text-white group-hover:text-cyan transition">YOLO &amp; U-Net</span>
-            <span class="text-[11px] text-smoke block mt-1">OpenCV, Detection &amp; Seg</span>
-          </div>
-          <div class="glass p-4 rounded-xl border border-white/10 hover:border-emerald transition group">
-            <span class="text-[10px] font-mono text-emerald font-bold block mb-1">RL.01</span>
-            <span class="font-display text-2xl text-white group-hover:text-emerald transition">PPO &amp; DDQN</span>
-            <span class="text-[11px] text-smoke block mt-1">Deep Q-Learning Policies</span>
-          </div>
-          <div class="glass p-4 rounded-xl border border-white/10 hover:border-emerald transition group">
-            <span class="text-[10px] font-mono text-emerald font-bold block mb-1">GR.01</span>
-            <span class="font-display text-2xl text-white group-hover:text-emerald transition">STGAT &amp; RNN</span>
-            <span class="text-[11px] text-smoke block mt-1">CNN-RNN, LSTM, Graph AI</span>
-          </div>
-          <div class="glass p-4 rounded-xl border border-white/10 hover:border-gold transition group">
-            <span class="text-[10px] font-mono text-gold font-bold block mb-1">NL.01</span>
-            <span class="font-display text-2xl text-white group-hover:text-gold transition">Hugging Face</span>
-            <span class="text-[11px] text-smoke block mt-1">Transformers, NLTK, spaCy</span>
-          </div>
-          <div class="glass p-4 rounded-xl border border-white/10 hover:border-gold transition group">
-            <span class="text-[10px] font-mono text-gold font-bold block mb-1">ML.01</span>
-            <span class="font-display text-2xl text-white group-hover:text-gold transition">XGBoost</span>
-            <span class="text-[11px] text-smoke block mt-1">LightGBM &amp; Scikit-learn</span>
-          </div>
-          <div class="glass p-4 rounded-xl border border-white/10 hover:border-white transition group">
-            <span class="text-[10px] font-mono text-mist font-bold block mb-1">LG.01</span>
-            <span class="font-display text-2xl text-white group-hover:text-crimson transition">Python &amp; SQL</span>
-            <span class="text-[11px] text-smoke block mt-1">MATLAB, Pandas, NumPy</span>
-          </div>
-          <div class="glass p-4 rounded-xl border border-white/10 hover:border-white transition group">
-            <span class="text-[10px] font-mono text-mist font-bold block mb-1">DB.01</span>
-            <span class="font-display text-2xl text-white group-hover:text-cyan transition">PostgreSQL</span>
-            <span class="text-[11px] text-smoke block mt-1">MySQL, Power BI &amp; Git</span>
+
+          <div class="glass p-6 rounded-2xl border border-white/10">
+            <span class="font-mono text-xs text-gold font-bold">04 / DATA &amp; DELIVERY</span>
+            <h4 class="text-lg font-bold text-white mt-1 mb-3">Storage, BI &amp; Versioning</h4>
+            <p class="text-xs text-mist leading-relaxed mb-4">
+              Reproducible experiments, relational persistence for predictions and telemetry, and stakeholder-ready analytics.
+            </p>
+            <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-bone">
+              <span class="px-2 py-0.5 rounded bg-white/10">PostgreSQL</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">MySQL</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">Power BI</span>
+              <span class="px-2 py-0.5 rounded bg-white/10">Git / GitHub</span>
+            </div>
           </div>
         </div>
       </section>
 
       <!-- ==================================================== -->
-      <!-- SECTION: ABOUT & CREDENTIALS                         -->
+      <!-- SECTION 4: CONCISE BACKGROUND & CREDIBILITY          -->
       <!-- ==================================================== -->
       <section id="about" data-section="about" class="py-16 gutter border-t border-white/5 relative">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div class="lg:col-span-5">
-            <div class="relative aspect-[4/3] lg:aspect-[4/5] rounded-2xl overflow-hidden glass border border-white/10 flex flex-col items-center justify-center p-8 text-center">
+            <div class="relative aspect-[4/3] rounded-2xl overflow-hidden glass border border-white/10 flex flex-col items-center justify-center p-8 text-center">
               <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_30%,rgba(229,9,20,0.22),transparent_70%)]"></div>
-              <div class="relative z-10 w-28 h-28 rounded-2xl bg-gradient-to-br from-crimson via-red-900 to-black flex items-center justify-center shadow-2xl border border-white/15 mb-5">
-                <span class="font-display text-6xl text-white tracking-wider">GK</span>
+              <div class="relative z-10 w-24 h-24 rounded-2xl bg-gradient-to-br from-crimson via-red-900 to-black flex items-center justify-center shadow-2xl border border-white/15 mb-4">
+                <span class="font-display text-5xl text-white tracking-wider">GK</span>
               </div>
-              <p class="relative z-10 font-mono text-[11px] tracking-[0.28em] text-crimson uppercase">Starring</p>
-              <h3 class="relative z-10 font-display text-4xl text-white mt-1">GOWTHAM K</h3>
-              <p class="relative z-10 text-xs text-mist mt-1">ML Engineer • Nagercoil, Tamil Nadu</p>
+              <h3 class="relative z-10 font-display text-3xl text-white">GOWTHAM K</h3>
+              <p class="relative z-10 text-xs font-mono text-crimson mt-1">ML ENGINEER • 2 YEARS EXPERIENCE</p>
+              <p class="relative z-10 text-xs text-mist mt-1">Nagercoil, Tamil Nadu, India</p>
             </div>
           </div>
 
           <div class="lg:col-span-7">
-            <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">THE PILOT</span>
+            <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">BACKGROUND</span>
             <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide mt-1 mb-4">
-              ABOUT ME
+              ENGINEERING PHILOSOPHY
             </h2>
-            <p class="font-serif italic text-2xl sm:text-3xl text-bone/95 leading-snug mb-6">
-              “Applying classical ML, Vision Transformers, Graph Attention, and Deep Reinforcement Learning to complex real-world research problems.”
+            <p class="font-serif italic text-2xl sm:text-3xl text-bone/95 leading-snug mb-5">
+              “A model isn't finished when loss converges in a notebook—it's finished when the architecture matches the physics and constraints of the real problem.”
             </p>
-            <p class="text-mist text-sm sm:text-base leading-relaxed mb-8">
-              I'm a Machine Learning Engineer with 2 years of hands-on experience at <strong class="text-white">Researcher Lyceum</strong> designing, training, and evaluating end-to-end models across Computer Vision, NLP, Time Series, Healthcare AI, and Smart Systems.
+            <p class="text-mist text-sm sm:text-base leading-relaxed mb-6">
+              Over 2 years as a Machine Learning Engineer at <strong class="text-white">Researcher Lyceum</strong> (Apr 2024 – Apr 2026), I've worked across Vision Transformers, Clinical EEG, Cybersecurity Graph Networks, and Reinforcement Learning. B.E. in Computer Science from Amrita College of Engineering and Technology.
             </p>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-              <div class="glass p-4 rounded-xl border border-white/10">
-                <span class="text-[11px] font-mono text-smoke uppercase block">Experience</span>
-                <span class="text-white font-semibold block mt-1">ML Engineer • Researcher Lyceum</span>
-                <span class="text-xs text-mist">Apr 2024 – Apr 2026</span>
-              </div>
-              <div class="glass p-4 rounded-xl border border-white/10">
-                <span class="text-[11px] font-mono text-smoke uppercase block">Education</span>
-                <span class="text-white font-semibold block mt-1">B.E. Computer Science</span>
-                <span class="text-xs text-mist">Amrita College of Engineering (2019–2023)</span>
-              </div>
-              <div class="glass p-4 rounded-xl border border-white/10">
-                <span class="text-[11px] font-mono text-smoke uppercase block">Core Stack</span>
-                <span class="text-white font-semibold block mt-1">Python, PyTorch, TensorFlow</span>
-                <span class="text-xs text-mist">Transformers, RL, Graph Attention</span>
-              </div>
-              <div class="glass p-4 rounded-xl border border-white/10">
-                <span class="text-[11px] font-mono text-smoke uppercase block">Resume PDF</span>
-                <button onclick="openResumeModal()" class="text-crimson hover:text-crimson2 font-semibold mt-1 inline-flex items-center gap-1.5">
-                  <span>View &amp; Download CV</span>
-                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                </button>
-              </div>
+            <div class="flex flex-wrap items-center gap-4">
+              <button onclick="openResumeModal()" class="px-6 py-3 bg-crimson hover:bg-crimson2 text-white font-bold text-xs tracking-widest uppercase rounded-lg transition flex items-center gap-2">
+                <i data-lucide="file-text" class="w-4 h-4"></i>
+                <span>View Full Resume</span>
+              </button>
+              <a href="./public/assets/Gowtham_K_Resume.pdf" download="Gowtham_K_Resume.pdf" class="px-6 py-3 glass hover:bg-white/10 text-bone font-semibold text-xs tracking-widest uppercase rounded-lg transition flex items-center gap-2">
+                <i data-lucide="download" class="w-4 h-4"></i>
+                <span>Download PDF</span>
+              </a>
             </div>
           </div>
         </div>
       </section>
 
-    </div><!-- End dynamicSectionsContainer -->
+    </div>
 
-    <!-- ====================================================== -->
-    <!-- FINAL CTA / CONTACT                                    -->
-    <!-- ====================================================== -->
+    <!-- CONTACT -->
     <section id="contact" class="py-24 gutter border-t border-white/5 relative text-center">
       <div class="max-w-2xl mx-auto">
         <span class="text-crimson font-mono text-xs font-bold uppercase tracking-widest">THE NEXT EPISODE</span>
         <h2 class="font-display text-5xl sm:text-7xl text-white tracking-wide mt-2 mb-4">
-          LET'S BUILD TOGETHER
+          LET'S BUILD INTELLIGENT SYSTEMS
         </h2>
         <p class="text-mist text-base sm:text-lg mb-8">
-          Open to ML Engineer roles, Computer Vision &amp; RL collaborations, and applied AI product engineering.
+          Available for ML Engineer roles, Computer Vision / RL consulting, and applied AI product collaborations.
         </p>
 
         <form onsubmit="handleContact(event)" class="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-lg mx-auto mb-8">
@@ -1176,13 +798,8 @@
       </div>
     </section>
 
-    <!-- ====================================================== -->
-    <!-- FOOTER                                                 -->
-    <!-- ====================================================== -->
     <footer class="py-10 gutter border-t border-white/5 text-xs text-smoke flex flex-col sm:flex-row items-center justify-between gap-4 font-mono">
-      <div>
-        <span>&copy; 2026 GOWTHAM K • NAGERCOIL, TAMIL NADU</span>
-      </div>
+      <div><span>&copy; 2026 GOWTHAM K • AI / ML ENGINEER</span></div>
       <div class="flex items-center gap-6">
         <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="hover:text-white transition flex items-center gap-1">
           <span>Back to Top</span>
@@ -1195,76 +812,41 @@
   </main>
 
   <!-- ======================================================== -->
-  <!-- 5. INTERACTIVE PRODUCT DEMO SIMULATOR MODAL              -->
+  <!-- 5. ARCHITECTURE CASE STUDY MODAL                         -->
   <!-- ======================================================== -->
-  <div id="demoSimulatorModal" class="fixed inset-0 z-[250] bg-black/90 backdrop-blur-md flex items-center justify-center p-4 hidden">
-    <div class="glass max-w-2xl w-full rounded-2xl border border-white/15 p-6 sm:p-8 relative max-h-[90vh] overflow-y-auto">
-      <button onclick="closeDemoSimulator()" class="absolute top-5 right-5 text-mist hover:text-white p-2" aria-label="Close demo">
-        <i data-lucide="x" class="w-6 h-6"></i>
-      </button>
-
-      <div class="flex items-center gap-2 text-crimson font-mono text-xs font-bold uppercase tracking-wider mb-2">
-        <i data-lucide="terminal" class="w-4 h-4"></i>
-        <span>Interactive Architecture Sandbox</span>
-      </div>
-      <h3 id="demoTitle" class="font-display text-3xl sm:text-4xl text-white mb-2">DermaVision AI</h3>
-      <p id="demoDesc" class="text-mist text-xs sm:text-sm mb-6">
-        Interactive pipeline walkthrough showing data preprocessing, backbone forward pass, and output structure.
-      </p>
-
-      <div class="space-y-4 mb-6">
-        <div>
-          <label class="block text-xs font-mono text-smoke mb-1 uppercase">Select Input Scenario</label>
-          <select id="demoSampleSelect" onchange="updateDemoSample()" class="w-full bg-ink2 border border-white/20 rounded-lg p-2.5 text-sm text-bone focus:border-crimson focus:outline-none">
-          </select>
-        </div>
-
-        <button onclick="runInferenceSimulation()" id="btnRunInference" class="w-full py-3 bg-crimson hover:bg-crimson2 text-white font-bold text-xs tracking-widest uppercase rounded-lg transition flex items-center justify-center gap-2">
-          <i data-lucide="play" class="w-4 h-4 fill-white"></i>
-          <span>Run Pipeline Simulation</span>
-        </button>
-      </div>
-
-      <div class="bg-black/80 rounded-xl p-4 font-mono text-xs border border-white/10">
-        <div class="flex items-center justify-between pb-2 mb-2 border-b border-white/10 text-smoke">
-          <span>Pipeline Execution Log</span>
-          <span id="inferStatus" class="text-emerald">Ready</span>
-        </div>
-        <pre id="inferLogs" class="text-bone whitespace-pre-wrap leading-relaxed max-h-56 overflow-y-auto">Select a scenario and run the pipeline simulation.</pre>
-      </div>
-    </div>
-  </div>
-
-  <!-- ======================================================== -->
-  <!-- 6. PROJECT DETAIL MODAL                                  -->
-  <!-- ======================================================== -->
-  <div id="projectModal" class="fixed inset-0 z-[250] bg-black/90 backdrop-blur-md flex items-center justify-center p-4 hidden">
+  <div id="caseModal" class="fixed inset-0 z-[250] bg-black/90 backdrop-blur-md flex items-center justify-center p-4 hidden">
     <div class="glass max-w-3xl w-full rounded-2xl border border-white/15 p-6 sm:p-8 relative max-h-[90vh] overflow-y-auto">
-      <button onclick="closeProjectModal()" class="absolute top-5 right-5 text-mist hover:text-white p-2" aria-label="Close modal">
+      <button onclick="closeCaseModal()" class="absolute top-5 right-5 text-mist hover:text-white p-2" aria-label="Close modal">
         <i data-lucide="x" class="w-6 h-6"></i>
       </button>
 
-      <span id="modalProjectCategory" class="text-crimson font-mono text-xs font-bold uppercase tracking-widest block mb-1">DOMAIN</span>
-      <h3 id="modalProjectTitle" class="font-display text-4xl sm:text-5xl text-white mb-4">Title</h3>
+      <span id="caseCategory" class="text-crimson font-mono text-xs font-bold uppercase tracking-widest block mb-1">ARCHITECTURE</span>
+      <h3 id="caseTitle" class="font-display text-4xl sm:text-5xl text-white mb-3">Title</h3>
+      <p id="caseSummary" class="text-bone/90 text-sm sm:text-base leading-relaxed mb-6"></p>
 
-      <p id="modalProjectLogline" class="text-bone/90 text-sm sm:text-base leading-relaxed mb-6"></p>
-
+      <!-- Visual Pipeline Flow -->
       <div class="mb-6">
-        <h4 class="text-xs font-mono text-smoke uppercase tracking-wider mb-3">Models &amp; Systems Implemented</h4>
-        <ul id="modalProjectFeatures" class="space-y-2.5 text-sm text-mist list-disc list-inside"></ul>
+        <h4 class="text-xs font-mono text-smoke uppercase tracking-wider mb-3">System Pipeline</h4>
+        <div id="casePipeline" class="grid grid-cols-1 sm:grid-cols-4 gap-2 text-xs font-mono"></div>
+      </div>
+
+      <!-- Engineering Tradeoffs -->
+      <div class="mb-6">
+        <h4 class="text-xs font-mono text-smoke uppercase tracking-wider mb-3">Key Engineering Decisions &amp; Tradeoffs</h4>
+        <ul id="caseDecisions" class="space-y-2.5 text-sm text-mist list-disc list-inside"></ul>
       </div>
 
       <div class="mb-8">
-        <h4 class="text-xs font-mono text-smoke uppercase tracking-wider mb-2">Tech Stack</h4>
-        <div id="modalProjectStack" class="flex flex-wrap gap-2 text-xs font-mono"></div>
+        <h4 class="text-xs font-mono text-smoke uppercase tracking-wider mb-2">Core Stack</h4>
+        <div id="caseStack" class="flex flex-wrap gap-2 text-xs font-mono"></div>
       </div>
 
       <div class="flex items-center gap-4 pt-4 border-t border-white/10">
-        <a id="modalProjectGithub" href="https://github.com/Gowthamk1502-cyber" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-crimson hover:bg-crimson2 text-white font-bold text-xs tracking-wider uppercase rounded-lg transition flex items-center gap-2">
+        <a href="https://github.com/Gowthamk1502-cyber" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-crimson hover:bg-crimson2 text-white font-bold text-xs tracking-wider uppercase rounded-lg transition flex items-center gap-2">
           <i data-lucide="github" class="w-4 h-4"></i>
           <span>GitHub Profile</span>
         </a>
-        <button onclick="closeProjectModal()" class="px-6 py-3 glass hover:bg-white/15 text-mist hover:text-white text-xs tracking-wider uppercase rounded-lg transition">
+        <button onclick="closeCaseModal()" class="px-6 py-3 glass hover:bg-white/15 text-mist hover:text-white text-xs tracking-wider uppercase rounded-lg transition">
           Close
         </button>
       </div>
@@ -1272,39 +854,7 @@
   </div>
 
   <!-- ======================================================== -->
-  <!-- 7. PLAY INTRO / TRAILER SLIDESHOW MODAL                  -->
-  <!-- ======================================================== -->
-  <div id="introModal" class="fixed inset-0 z-[260] bg-black/95 backdrop-blur-xl flex items-center justify-center p-4 hidden">
-    <div class="max-w-3xl w-full text-center relative px-4">
-      <button onclick="closeIntroModal()" class="absolute top-[-40px] right-2 text-mist hover:text-white p-2" aria-label="Close trailer">
-        <i data-lucide="x" class="w-6 h-6"></i>
-      </button>
-
-      <span id="slideKicker" class="text-crimson font-mono text-xs font-bold tracking-[0.25em] uppercase block mb-3">ACT I</span>
-      <h3 id="slideTitle" class="font-display text-5xl sm:text-7xl text-white mb-6">Title</h3>
-      <p id="slideBody" class="font-serif italic text-lg sm:text-2xl text-bone/90 max-w-xl mx-auto leading-relaxed mb-8"></p>
-
-      <div class="flex items-center justify-center gap-2 mb-8">
-        <span class="slide-dot w-8 h-1 rounded-full bg-crimson transition-all"></span>
-        <span class="slide-dot w-2 h-1 rounded-full bg-white/20 transition-all"></span>
-        <span class="slide-dot w-2 h-1 rounded-full bg-white/20 transition-all"></span>
-        <span class="slide-dot w-2 h-1 rounded-full bg-white/20 transition-all"></span>
-      </div>
-
-      <div class="flex items-center justify-center gap-4">
-        <button onclick="prevSlide()" class="p-3 glass hover:bg-white/10 rounded-full text-white" aria-label="Previous slide">
-          <i data-lucide="chevron-left" class="w-5 h-5"></i>
-        </button>
-        <button onclick="nextSlide()" class="px-8 py-3 bg-crimson hover:bg-crimson2 text-white font-bold text-xs tracking-widest uppercase rounded-full transition flex items-center gap-2">
-          <span>Next Beat</span>
-          <i data-lucide="chevron-right" class="w-4 h-4"></i>
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- ======================================================== -->
-  <!-- 8. RESUME VIEWER MODAL                                   -->
+  <!-- 6. RESUME VIEWER MODAL (FOR RECRUITERS)                  -->
   <!-- ======================================================== -->
   <div id="resumeModal" class="fixed inset-0 z-[250] bg-black/90 backdrop-blur-md flex items-center justify-center p-4 hidden">
     <div class="glass max-w-4xl w-full rounded-2xl border border-white/15 p-6 sm:p-8 relative max-h-[92vh] overflow-y-auto">
@@ -1315,7 +865,7 @@
       <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-6 mb-6 border-b border-white/10 gap-4">
         <div>
           <h3 class="font-display text-4xl text-white">GOWTHAM K</h3>
-          <p class="text-crimson font-mono text-xs uppercase tracking-wider mt-0.5">ML Engineer | Python · PyTorch · TensorFlow | NLP · CV · Deep Learning</p>
+          <p class="text-crimson font-mono text-xs uppercase tracking-wider mt-0.5">Machine Learning Engineer • Python · PyTorch · TensorFlow</p>
           <p class="text-smoke text-xs font-mono mt-1">Nagercoil, Tamil Nadu • kgowtham1502@gmail.com • github.com/Gowthamk1502-cyber</p>
         </div>
         <div class="flex flex-wrap items-center gap-3">
@@ -1334,41 +884,41 @@
         <div>
           <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Summary</h4>
           <p class="leading-relaxed">
-            Machine Learning Engineer with 2 years of hands-on experience designing, developing, and evaluating ML models across NLP, Computer Vision, Time Series, Tabular Data, and Recommendation Systems. Skilled in end-to-end ML workflows — data preprocessing, feature engineering, model selection, training, hyperparameter tuning, and evaluation.
+            Machine Learning Engineer with 2 years of hands-on experience designing, developing, and evaluating ML models across NLP, Computer Vision, Time Series, Tabular Data, and Recommendation Systems using PyTorch, TensorFlow, Keras, and Scikit-learn.
           </p>
         </div>
 
         <div>
-          <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Work Experience — Researcher Lyceum (Apr 2024 – Apr 2026)</h4>
+          <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Experience — Machine Learning Engineer, Researcher Lyceum (Apr 2024 – Apr 2026)</h4>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs leading-relaxed">
             <div class="bg-black/30 p-4 rounded-xl border border-white/5">
               <strong class="text-white block mb-1.5">Computer Vision</strong>
               <ul class="space-y-1.5 list-disc list-inside">
-                <li>Skin cancer segmentation using U-Net and Swin Transformer.</li>
-                <li>Underwater object detection pipeline using YOLO and CSWin Transformer.</li>
-                <li>Blind image restoration model using Pyramid Vision Transformer (PVT).</li>
-                <li>Micro &amp; macro facial expression detection using LS-ViT in MATLAB.</li>
+                <li>Skin cancer segmentation (U-Net + Swin Transformer).</li>
+                <li>Underwater object detection (YOLO + CSWin Transformer).</li>
+                <li>Blind image restoration (Pyramid Vision Transformer).</li>
+                <li>Micro &amp; macro facial expression detection (LS-ViT, MATLAB).</li>
               </ul>
             </div>
             <div class="bg-black/30 p-4 rounded-xl border border-white/5">
               <strong class="text-white block mb-1.5">Smart Systems &amp; Reinforcement Learning</strong>
               <ul class="space-y-1.5 list-disc list-inside">
-                <li>Smart grid load management &amp; islanding detection with DDQN &amp; PPO.</li>
-                <li>Smart city traffic management system using PPO reinforcement learning.</li>
-                <li>Smart agriculture yield prediction model using RNN &amp; IoT time series.</li>
+                <li>Smart grid load management &amp; islanding detection (DDQN, PPO).</li>
+                <li>Smart city traffic signal optimization (PPO).</li>
+                <li>Smart agriculture yield forecasting (RNN + IoT time series).</li>
               </ul>
             </div>
             <div class="bg-black/30 p-4 rounded-xl border border-white/5">
               <strong class="text-white block mb-1.5">Cybersecurity &amp; IoT</strong>
               <ul class="space-y-1.5 list-disc list-inside">
-                <li>Smart grid attack detection models using STGAT (Spatial-Temporal Graph Attention Network).</li>
-                <li>Android malware detection classifier using CNN on system call sequences.</li>
+                <li>Smart grid attack detection (STGAT).</li>
+                <li>Android malware detection from system call sequences (CNN).</li>
               </ul>
             </div>
             <div class="bg-black/30 p-4 rounded-xl border border-white/5">
               <strong class="text-white block mb-1.5">Healthcare AI</strong>
               <ul class="space-y-1.5 list-disc list-inside">
-                <li>Neonatal seizure detection system using CNN-RNN hybrid architecture on multi-channel EEG signals.</li>
+                <li>Neonatal seizure detection from multi-channel EEG (CNN-RNN).</li>
               </ul>
             </div>
           </div>
@@ -1376,21 +926,16 @@
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div>
-            <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Technical Skills</h4>
+            <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Core Technical Stack</h4>
             <p class="text-xs leading-relaxed">
-              <strong class="text-white">Languages:</strong> Python, SQL, MATLAB<br />
-              <strong class="text-white">Frameworks:</strong> PyTorch, TensorFlow, Keras, Scikit-learn, XGBoost, LightGBM<br />
-              <strong class="text-white">Vision &amp; NLP:</strong> OpenCV, YOLO, U-Net, Swin, CSWin, PVT, LS-ViT, Hugging Face, NLTK, spaCy<br />
-              <strong class="text-white">RL &amp; Graph:</strong> PPO, DDQN, Deep Q-Learning, STGAT, CNN-RNN, LSTM<br />
-              <strong class="text-white">Data &amp; BI:</strong> Pandas, NumPy, Matplotlib, Seaborn, MySQL, PostgreSQL, Power BI
+              Python, SQL, MATLAB • PyTorch, TensorFlow, Keras, Scikit-learn, XGBoost, LightGBM • Swin, CSWin, PVT, LS-ViT, YOLO, U-Net, OpenCV • STGAT, CNN-RNN, PPO, DDQN • Hugging Face, PostgreSQL, MySQL, Power BI
             </p>
           </div>
           <div>
             <h4 class="text-xs font-mono text-white uppercase font-bold tracking-wider mb-2 border-l-2 border-crimson pl-2">Education</h4>
             <p class="text-xs leading-relaxed">
-              <strong class="text-white block">Bachelor of Engineering in Computer Science</strong>
-              Amrita College of Engineering and Technology<br />
-              2019 – 2023
+              <strong class="text-white block">B.E. in Computer Science</strong>
+              Amrita College of Engineering and Technology (2019 – 2023)
             </p>
           </div>
         </div>
@@ -1399,144 +944,409 @@
   </div>
 
   <!-- ======================================================== -->
-  <!-- JAVASCRIPT: LOGIC, PROFILES, AUDIO FX, & DEMOS           -->
+  <!-- JAVASCRIPT: CANVAS VISUALIZERS, CASE STUDIES & PROFILES  -->
   <!-- ======================================================== -->
   <script>
     lucide.createIcons();
 
     let audioEnabled = true;
     let audioCtx = null;
-    let currentProfile = 'gowtham';
-    let currentSlide = 0;
-    let activeDemoKey = 'dermavision';
+    let currentWorkbench = 'derma';
+    let animFrame = null;
 
-    // Profile-driven dynamic section order
-    const profileOrders = {
-      gowtham: ['products', 'watching', 'originals', 'domains', 'seasons', 'skills', 'about'],
-      recruiter: ['about', 'domains', 'skills', 'originals', 'products', 'seasons', 'watching'],
-      researcher: ['originals', 'skills', 'products', 'watching', 'domains', 'seasons', 'about'],
-      product: ['products', 'watching', 'originals', 'domains', 'seasons', 'skills', 'about'],
+    // Interactive Workbench State
+    const wbState = {
+      derma: { mode: 'overlay', threshold: 0.65 },
+      grid: { load: 62, injectAttack: false },
+      eeg: { seizureMode: false, tick: 0 }
     };
 
-    // Flagship Models Data (Grounded strictly in resume)
-    const projectsData = {
+    const profileOrders = {
+      gowtham: ['products', 'systems', 'workflow', 'about'],
+      engineer: ['systems', 'workflow', 'products', 'about'],
+      product: ['products', 'systems', 'about', 'workflow'],
+      recruiter: ['about', 'systems', 'products', 'workflow']
+    };
+
+    const caseStudies = {
       vision: {
-        category: 'COMPUTER VISION & TRANSFORMERS',
-        title: 'Medical, Subsurface & Restoration Vision',
-        logline: 'End-to-end Computer Vision systems spanning clinical dermoscopy, low-visibility underwater scenes, blind image restoration, and facial micro-expression recognition.',
-        features: [
-          'Skin cancer segmentation model using U-Net and Swin Transformer for pixel-level lesion detection on dermoscopic images.',
-          'Underwater object detection pipeline leveraging YOLO and CSWin Transformer for real-time low-visibility detection.',
-          'Blind image restoration model using Pyramid Vision Transformer (PVT) to recover degraded images with structural fidelity.',
-          'Micro and macro facial expression detection system using LS-ViT (Lightweight Shifted Vision Transformer) in MATLAB.'
+        category: 'CASE STUDY 01 • COMPUTER VISION',
+        title: 'Hybrid CNN–Transformer Visual Pipelines',
+        summary: 'Combining convolutional inductive biases with hierarchical Vision Transformers across dermoscopy, turbid underwater scenes, blind image restoration, and facial micro-expressions.',
+        pipeline: [
+          { step: '01. Preprocess', detail: 'ROI crop, color normalization & artifact filtering' },
+          { step: '02. Backbone', detail: 'Swin / CSWin / PVT hierarchical patch tokens' },
+          { step: '03. Fusion Head', detail: 'U-Net skip connections or YOLO anchors' },
+          { step: '04. Output', detail: 'Pixel masks, bounding boxes, or restored frames' }
         ],
-        stack: ['PyTorch', 'U-Net', 'Swin Transformer', 'YOLO', 'CSWin', 'PVT', 'LS-ViT', 'OpenCV', 'MATLAB'],
-        github: 'https://github.com/Gowthamk1502-cyber'
+        decisions: [
+          'Why U-Net + Swin for skin lesions: Pure ViTs lose high-frequency boundary precision on small lesions; skip-connections recover pixel-level edges while Swin captures global lesion asymmetry.',
+          'Why YOLO + CSWin underwater: Cross-shaped window attention strengthens feature extraction under low-contrast color attenuation without breaking real-time detection budgets.',
+          'Why Pyramid Vision Transformer (PVT) for blind restoration: Multi-scale progressive shrinking preserves structural fidelity across unknown degradation kernels.',
+          'Why LS-ViT in MATLAB for micro-expressions: Lightweight shifted attention captures subtle facial motion cues without overfitting small micro-expression datasets.'
+        ],
+        stack: ['PyTorch', 'U-Net', 'Swin Transformer', 'CSWin', 'PVT', 'LS-ViT', 'YOLO', 'OpenCV', 'MATLAB']
       },
       rl: {
-        category: 'REINFORCEMENT LEARNING & SMART SYSTEMS',
-        title: 'Smart Grid & City Traffic RL Control',
-        logline: 'Adaptive real-time decision agents trained with PPO and Double DQN for resilient smart energy distribution and dynamic urban traffic flow.',
-        features: [
-          'Smart grid load management and islanding detection solutions using DDQN and Proximal Policy Optimization (PPO).',
-          'Smart city traffic management system using PPO reinforcement learning to optimize signal timing and reduce congestion dynamically.',
-          'Smart agriculture yield prediction model using RNN and time series analysis over IoT sensor and environmental data.'
+        category: 'CASE STUDY 02 • GRAPH AI & REINFORCEMENT LEARNING',
+        title: 'STGAT Defense & Adaptive Deep RL Control',
+        summary: 'Securing critical grid topology with Spatio-Temporal Graph Attention and stabilizing continuous/discrete control loops via PPO and Double DQN.',
+        pipeline: [
+          { step: '01. Telemetry', detail: 'Grid sensor nodes & traffic intersection states' },
+          { step: '02. Graph / State', detail: 'STGAT spatial-temporal edge attention weights' },
+          { step: '03. Policy Agent', detail: 'PPO clipped objective / DDQN target Q-net' },
+          { step: '04. Control Step', detail: 'Load balance, islanding, or signal phase timing' }
         ],
-        stack: ['PyTorch', 'PPO', 'DDQN', 'Deep Q-Learning', 'RNN', 'Time Series', 'Python'],
-        github: 'https://github.com/Gowthamk1502-cyber'
+        decisions: [
+          'Why STGAT over independent node thresholds: Grid cyber-attacks propagate across interconnected buses; graph attention weights learn both spatial adjacency and temporal drift.',
+          'Why DDQN + PPO for smart grid control: Decoupled action selection and evaluation in DDQN prevents Q-value overestimation during islanding transitions, while PPO ensures smooth, bounded policy updates.',
+          'Why PPO for smart city traffic: Clipped surrogate objective avoids catastrophic policy collapses when intersection arrival distributions shift abruptly.'
+        ],
+        stack: ['PyTorch', 'STGAT', 'PPO', 'DDQN', 'Deep Q-Learning', 'Python']
       },
-      cyber: {
-        category: 'CYBERSECURITY, GRAPH AI & IOT',
-        title: 'STGAT Grid Defense & Malware Classification',
-        logline: 'Graph-structured anomaly detection and deep sequence feature extraction safeguarding critical smart-grid infrastructure and mobile ecosystems.',
-        features: [
-          'Smart grid attack detection models using STGAT (Spatial-Temporal Graph Attention Network) to identify anomalous sensor patterns.',
-          'Android malware detection classifier using CNN and deep feature extraction over system call sequences.',
-          'Neonatal seizure detection system using a CNN-RNN hybrid architecture on multi-channel EEG signal data.'
+      sequences: {
+        category: 'CASE STUDY 03 • HEALTHCARE, CYBER & IOT SEQUENCES',
+        title: 'Temporal Modeling on Noisy Signal & Call Streams',
+        summary: 'Extracting discriminative local patterns and long-horizon temporal context from multi-channel EEG, Android system calls, and agricultural IoT telemetry.',
+        pipeline: [
+          { step: '01. Windowing', detail: 'Sliding temporal frames & noise filtering' },
+          { step: '02. Local Motifs', detail: 'CNN layers extract spectral / call n-grams' },
+          { step: '03. Temporal Arc', detail: 'RNN / LSTM tracks sequence evolution' },
+          { step: '04. Decision', detail: 'Seizure alert, malware score, or yield forecast' }
         ],
-        stack: ['STGAT', 'CNN', 'CNN-RNN', 'PyTorch', 'TensorFlow', 'Keras', 'Python'],
-        github: 'https://github.com/Gowthamk1502-cyber'
-      },
-      healthsec: {
-        category: 'HEALTHCARE & CLINICAL SIGNAL AI',
-        title: 'Neonatal EEG Seizure & Sequence Intelligence',
-        logline: 'Multi-channel physiological time-series classification paired with deep feature extraction architectures for high-stakes monitoring.',
-        features: [
-          'Neonatal seizure detection system using CNN-RNN hybrid architecture classifying seizure patterns from multi-channel EEG data.',
-          'Android malware detection classifier identifying malicious app behavior from system call sequences.',
-          'Smart agriculture yield forecasting using RNN over IoT environmental time-series streams.'
+        decisions: [
+          'Why CNN-RNN hybrid for neonatal EEG: 1D/2D convolutions act as learnable bandpass/spatial filters across EEG channels before the RNN models seizure onset progression.',
+          'Why CNN over raw system-call sequences for Android malware: Captures local behavioral call signatures regardless of minor execution-order jitter.',
+          'Why RNN time-series modeling for smart agriculture: Integrates lagged environmental moisture/temperature IoT signals to forecast seasonal crop yield.'
         ],
-        stack: ['TensorFlow', 'Keras', 'PyTorch', 'CNN-RNN', 'LSTM', 'Time Series'],
-        github: 'https://github.com/Gowthamk1502-cyber'
+        stack: ['TensorFlow', 'Keras', 'PyTorch', 'CNN-RNN', 'LSTM', 'Pandas', 'NumPy']
       }
     };
-
-    // Product Demo Simulator Configs
-    const demoConfigs = {
-      dermavision: {
-        title: 'DermaVision AI — Lesion Segmentation Sandbox',
-        desc: 'Simulates the U-Net + Swin Transformer dermoscopic segmentation pipeline.',
-        samples: [
-          { value: 'derm_01', label: 'Dermoscopic Image Batch A — Irregular Border Lesion' },
-          { value: 'derm_02', label: 'Dermoscopic Image Batch B — Low-Contrast Pigmented Region' }
-        ],
-        logs: (sample) => `[PREPROCESS] Resizing dermoscopic input (${sample}) to 224x224 & hair-artifact filtering...\n[ENCODER] Extracting hierarchical multi-scale patches via Swin Transformer...\n[DECODER] Fusing spatial skip-connections through U-Net upsampling blocks...\n[OUTPUT] Pixel-level lesion mask generated.\n         Boundary contour overlay ready for clinical review.`
-      },
-      gridguard: {
-        title: 'GridGuard & PowerRL — Control Sandbox',
-        desc: 'Simulates STGAT anomaly detection combined with DDQN / PPO adaptive load control.',
-        samples: [
-          { value: 'grid_load', label: 'Smart Grid Feeder — Peak Load + Islanding Check' },
-          { value: 'traffic_ppo', label: 'Smart City Intersection — PPO Signal Timing Step' }
-        ],
-        logs: (sample) => `[GRAPH] Building spatial-temporal sensor topology for ${sample}...\n[STGAT] Evaluating spatial-temporal attention weights across feeder nodes...\n[STATUS] Anomaly check passed — grid telemetry nominal.\n[POLICY] Evaluating PPO / DDQN actor-critic action space...\n[ACTION] Optimal adaptive control step dispatched (Load Balanced / Signal Phase Adjusted).`
-      },
-      aquasight: {
-        title: 'AquaSight & RestoreNet — Vision Sandbox',
-        desc: 'Simulates YOLO + CSWin underwater detection and PVT blind image restoration.',
-        samples: [
-          { value: 'underwater', label: 'Turbid Subsurface Frame — YOLO + CSWin Detection' },
-          { value: 'blind_pvt', label: 'Degraded Motion-Blurred Frame — PVT Blind Restoration' }
-        ],
-        logs: (sample) => `[INPUT] Loading degraded visual stream (${sample})...\n[BACKBONE] Running Pyramid / Cross-Shaped Window Transformer attention blocks...\n[PIPELINE] Enhancing structural fidelity and suppressing turbidity noise...\n[OUTPUT] Restored frame + bounding boxes rendered cleanly.`
-      },
-      neurowatch: {
-        title: 'NeuroWatch & SecAI — Sequence Sandbox',
-        desc: 'Simulates CNN-RNN multi-channel EEG analysis and CNN system-call malware inspection.',
-        samples: [
-          { value: 'eeg_stream', label: 'Multi-Channel Neonatal EEG Window (CNN-RNN)' },
-          { value: 'syscall_trace', label: 'Android System Call Trace Sequence (CNN)' }
-        ],
-        logs: (sample) => `[INGEST] Windowing sequence tensor for ${sample}...\n[CONV] Extracting local temporal/spectral features via 1D/2D CNN layers...\n[RECURRENT] Modeling temporal progression through RNN hidden states...\n[CLASSIFIER] Sequence classification complete — diagnostic alert & confidence score logged.`
-      }
-    };
-
-    // Trailer Slides Data
-    const slides = [
-      {
-        kicker: 'ACT I : FOUNDATION',
-        title: 'Gowtham K — ML Engineer',
-        body: '"2 years of hands-on experience building end-to-end machine learning systems from preprocessing to evaluation."'
-      },
-      {
-        kicker: 'ACT II : VISION TRANSFORMERS',
-        title: 'Seeing Beyond Noise',
-        body: '"U-Net + Swin for skin cancer segmentation, YOLO + CSWin underwater, PVT blind restoration, and LS-ViT micro-expressions."'
-      },
-      {
-        kicker: 'ACT III : RL, GRAPH & HEALTHCARE',
-        title: 'Intelligent Decision Systems',
-        body: '"STGAT for smart grid defense, PPO & DDQN for energy & traffic control, and CNN-RNN for neonatal EEG monitoring."'
-      },
-      {
-        kicker: 'ACT IV : PRODUCTS',
-        title: 'From Research to Products',
-        body: '"Explore the interactive AI suite or download my full resume to collaborate."'
-      }
-    ];
 
     // ========================================================
-    // WEB AUDIO SYNTHESIZER ("TA-DUM" INSPIRED CHORD)
+    // LIVE HTML5 CANVAS PRODUCT VISUALIZERS
+    // ========================================================
+    function switchWorkbench(key) {
+      currentWorkbench = key;
+      if (animFrame) cancelAnimationFrame(animFrame);
+
+      ['derma', 'grid', 'eeg'].forEach(k => {
+        const btn = document.getElementById(`wbTab-${k}`);
+        btn.className = k === key
+          ? 'wb-tab px-4 py-2 rounded-lg text-xs font-mono font-bold bg-crimson text-white transition flex items-center gap-2'
+          : 'wb-tab px-4 py-2 rounded-lg text-xs font-mono font-bold glass text-mist hover:text-white transition flex items-center gap-2';
+      });
+
+      const controls = document.getElementById('wbControls');
+      const badge = document.getElementById('canvasOverlayBadge');
+
+      if (key === 'derma') {
+        document.getElementById('wbTag').innerText = 'CLINICAL VISION PRODUCT';
+        document.getElementById('wbTitle').innerText = 'DermaSeg Studio';
+        document.getElementById('wbDesc').innerText = 'Combines Swin Transformer global context with U-Net skip connections so irregular dermoscopic lesion borders stay sharp during upsampling.';
+        document.getElementById('wbEngine').innerText = 'U-Net + Swin';
+        document.getElementById('wbAdvantage').innerText = 'Boundary Localization';
+        badge.innerText = 'U-Net + Swin Transformer • Lesion Mask';
+
+        controls.innerHTML = `
+          <div>
+            <span class="text-[11px] font-mono text-smoke uppercase block mb-2">Visualization Layer</span>
+            <div class="grid grid-cols-3 gap-2">
+              <button onclick="wbState.derma.mode='raw'; drawDerma()" class="px-3 py-2 rounded bg-white/10 hover:bg-crimson text-xs font-mono text-white transition">Raw Image</button>
+              <button onclick="wbState.derma.mode='attention'; drawDerma()" class="px-3 py-2 rounded bg-white/10 hover:bg-crimson text-xs font-mono text-white transition">Swin Attn</button>
+              <button onclick="wbState.derma.mode='overlay'; drawDerma()" class="px-3 py-2 rounded bg-crimson text-xs font-mono text-white transition">U-Net Mask</button>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-xs font-mono text-mist mb-1">
+              <span>Segmentation Confidence Threshold</span>
+              <span id="dermaThreshVal" class="text-crimson font-bold">${wbState.derma.threshold}</span>
+            </div>
+            <input type="range" min="0.3" max="0.9" step="0.05" value="${wbState.derma.threshold}" oninput="wbState.derma.threshold=parseFloat(this.value); document.getElementById('dermaThreshVal').innerText=this.value; drawDerma()" class="w-full accent-crimson cursor-pointer" />
+          </div>
+        `;
+        drawDerma();
+      } else if (key === 'grid') {
+        document.getElementById('wbTag').innerText = 'AUTONOMOUS INFRASTRUCTURE PRODUCT';
+        document.getElementById('wbTitle').innerText = 'GridPulse STGAT + PPO';
+        document.getElementById('wbDesc').innerText = 'Uses Spatio-Temporal Graph Attention (STGAT) to monitor feeder nodes for cyber anomalies while a PPO/DDQN controller balances grid load and islanding.';
+        document.getElementById('wbEngine').innerText = 'STGAT + PPO / DDQN';
+        document.getElementById('wbAdvantage').innerText = 'Topology-Aware Defense';
+        badge.innerText = 'STGAT Node Graph • PPO Policy State';
+
+        controls.innerHTML = `
+          <div>
+            <div class="flex justify-between text-xs font-mono text-mist mb-1">
+              <span>Grid Demand Load (%)</span>
+              <span id="gridLoadVal" class="text-cyan font-bold">${wbState.grid.load}%</span>
+            </div>
+            <input type="range" min="20" max="98" step="2" value="${wbState.grid.load}" oninput="wbState.grid.load=parseInt(this.value); document.getElementById('gridLoadVal').innerText=this.value+'%'" class="w-full accent-cyan cursor-pointer" />
+          </div>
+          <div class="flex items-center justify-between gap-3">
+            <button onclick="wbState.grid.injectAttack=!wbState.grid.injectAttack; this.innerText=wbState.grid.injectAttack?'Clear Anomaly':'Inject Bus Anomaly'" class="flex-1 py-2.5 rounded-lg bg-crimson/20 border border-crimson/50 hover:bg-crimson text-xs font-mono font-bold text-white transition">
+              ${wbState.grid.injectAttack ? 'Clear Anomaly' : 'Inject Bus Anomaly'}
+            </button>
+          </div>
+        `;
+        animateGrid();
+      } else if (key === 'eeg') {
+        document.getElementById('wbTag').innerText = 'HEALTHCARE SIGNAL PRODUCT';
+        document.getElementById('wbTitle').innerText = 'NeuroStream EEG Monitor';
+        document.getElementById('wbDesc').innerText = 'Multi-channel CNN-RNN pipeline extracting local waveform motifs and temporal seizure bursts across clinical neonatal EEG streams.';
+        document.getElementById('wbEngine').innerText = 'CNN-RNN Hybrid';
+        document.getElementById('wbAdvantage').innerText = 'Multi-Channel Temporal Fusion';
+        badge.innerText = '4-Channel EEG Stream • CNN-RNN Window';
+
+        controls.innerHTML = `
+          <div class="flex items-center justify-between gap-3">
+            <button onclick="wbState.eeg.seizureMode=!wbState.eeg.seizureMode; this.innerText=wbState.eeg.seizureMode?'Reset to Baseline EEG':'Simulate Seizure Burst'" class="w-full py-2.5 rounded-lg bg-emerald/20 border border-emerald/50 hover:bg-emerald hover:text-ink text-xs font-mono font-bold text-emerald transition">
+              ${wbState.eeg.seizureMode ? 'Reset to Baseline EEG' : 'Simulate Seizure Burst'}
+            </button>
+          </div>
+          <p class="text-[11px] font-mono text-smoke">
+            Watch the sliding CNN-RNN inference window highlight rhythmic spike-wave discharges across channels Fp1–O2.
+          </p>
+        `;
+        animateEEG();
+      }
+      lucide.createIcons();
+    }
+
+    function drawDerma() {
+      const canvas = document.getElementById('productCanvas');
+      const ctx = canvas.getContext('2d');
+      const W = canvas.width, H = canvas.height;
+      ctx.clearRect(0, 0, W, H);
+
+      // Skin background gradient
+      const bg = ctx.createRadialGradient(W * 0.5, H * 0.5, 30, W * 0.5, H * 0.5, 320);
+      bg.addColorStop(0, '#3a221c');
+      bg.addColorStop(1, '#120b0a');
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, W, H);
+
+      // Dermoscopic grid reticle
+      ctx.strokeStyle = 'rgba(255,255,255,0.06)';
+      ctx.lineWidth = 1;
+      for (let x = 40; x < W; x += 40) {
+        ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke();
+      }
+      for (let y = 40; y < H; y += 40) {
+        ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+      }
+
+      // Irregular synthetic lesion shape
+      const cx = W * 0.5, cy = H * 0.5;
+      const scale = 1.15 - wbState.derma.threshold * 0.35;
+      ctx.save();
+      ctx.translate(cx, cy);
+
+      // Pigmented lesion core
+      const lesGrad = ctx.createRadialGradient(-12, -8, 12, 0, 0, 105);
+      lesGrad.addColorStop(0, '#1c0b09');
+      lesGrad.addColorStop(0.65, '#4c1c16');
+      lesGrad.addColorStop(1, 'rgba(76,28,22,0)');
+      ctx.fillStyle = lesGrad;
+      ctx.beginPath();
+      for (let a = 0; a <= Math.PI * 2; a += 0.1) {
+        const r = 78 + Math.sin(a * 3) * 14 + Math.cos(a * 5) * 9;
+        const x = Math.cos(a) * r, y = Math.sin(a) * r * 0.85;
+        a === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+      }
+      ctx.closePath();
+      ctx.fill();
+
+      // Swin Attention Heatmap
+      if (wbState.derma.mode === 'attention') {
+        const attnGrad = ctx.createRadialGradient(0, 0, 10, 0, 0, 120);
+        attnGrad.addColorStop(0, 'rgba(229, 9, 20, 0.55)');
+        attnGrad.addColorStop(0.5, 'rgba(255, 181, 71, 0.35)');
+        attnGrad.addColorStop(1, 'rgba(76, 201, 255, 0)');
+        ctx.fillStyle = attnGrad;
+        ctx.fillRect(-160, -140, 320, 280);
+      }
+
+      // U-Net Boundary Contour
+      if (wbState.derma.mode === 'overlay') {
+        ctx.strokeStyle = '#46e3a8';
+        ctx.lineWidth = 2.5;
+        ctx.setLineDash([6, 4]);
+        ctx.beginPath();
+        for (let a = 0; a <= Math.PI * 2; a += 0.08) {
+          const r = (74 + Math.sin(a * 3) * 13 + Math.cos(a * 5) * 8) * scale;
+          const x = Math.cos(a) * r, y = Math.sin(a) * r * 0.85;
+          a === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+        }
+        ctx.closePath();
+        ctx.stroke();
+        ctx.setLineDash([]);
+      }
+      ctx.restore();
+
+      // HUD Label
+      ctx.fillStyle = '#a7a6ad';
+      ctx.font = '12px JetBrains Mono, monospace';
+      ctx.fillText(`MODE: ${wbState.derma.mode.toUpperCase()}  |  THRESH: ${wbState.derma.threshold.toFixed(2)}`, 18, H - 16);
+    }
+
+    function animateGrid() {
+      const canvas = document.getElementById('productCanvas');
+      const ctx = canvas.getContext('2d');
+      const W = canvas.width, H = canvas.height;
+      let t = 0;
+
+      const nodes = [
+        { x: 140, y: 110, label: 'Bus 1 (Gen)' },
+        { x: 340, y: 75, label: 'Bus 2 (Sub)' },
+        { x: 540, y: 120, label: 'Bus 3 (Grid)' },
+        { x: 210, y: 245, label: 'Bus 4 (Load)' },
+        { x: 460, y: 245, label: 'Bus 5 (Micro)' }
+      ];
+      const edges = [[0,1],[1,2],[0,3],[1,3],[1,4],[2,4],[3,4]];
+
+      function frame() {
+        if (currentWorkbench !== 'grid') return;
+        t += 0.04;
+        ctx.fillStyle = '#07090e';
+        ctx.fillRect(0, 0, W, H);
+
+        // Draw edges with dynamic STGAT pulse
+        edges.forEach(([i, j], idx) => {
+          const n1 = nodes[i], n2 = nodes[j];
+          const anomalous = wbState.grid.injectAttack && (i === 1 || j === 1);
+          ctx.strokeStyle = anomalous
+            ? `rgba(229, 9, 20, ${0.45 + 0.4 * Math.sin(t * 3 + idx)})`
+            : `rgba(76, 201, 255, ${0.25 + 0.25 * Math.sin(t + idx)})`;
+          ctx.lineWidth = anomalous ? 3 : 1.8;
+          ctx.beginPath();
+          ctx.moveTo(n1.x, n1.y);
+          ctx.lineTo(n2.x, n2.y);
+          ctx.stroke();
+        });
+
+        // Draw nodes
+        nodes.forEach((n, idx) => {
+          const isFault = wbState.grid.injectAttack && idx === 1;
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, isFault ? 16 + Math.sin(t * 4) * 3 : 13, 0, Math.PI * 2);
+          ctx.fillStyle = isFault ? '#e50914' : (wbState.grid.load > 82 ? '#ffb547' : '#46e3a8');
+          ctx.fill();
+          ctx.strokeStyle = '#ffffff';
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+
+          ctx.fillStyle = '#f4f1ec';
+          ctx.font = '11px JetBrains Mono, monospace';
+          ctx.fillText(n.label, n.x - 36, n.y + 30);
+        });
+
+        // PPO Action HUD
+        let action = 'NOMINAL_DISPATCH';
+        let color = '#46e3a8';
+        if (wbState.grid.injectAttack) {
+          action = 'ISLANDING_ISOLATE_BUS_2 (STGAT ALERT)';
+          color = '#ff3d5a';
+        } else if (wbState.grid.load > 80) {
+          action = 'PPO_PEAK_SHAVING_REBALANCE';
+          color = '#ffb547';
+        }
+
+        ctx.fillStyle = color;
+        ctx.font = 'bold 12px JetBrains Mono, monospace';
+        ctx.fillText(`PPO POLICY ACTION: ${action}  |  LOAD: ${wbState.grid.load}%`, 18, H - 16);
+
+        animFrame = requestAnimationFrame(frame);
+      }
+      frame();
+    }
+
+    function animateEEG() {
+      const canvas = document.getElementById('productCanvas');
+      const ctx = canvas.getContext('2d');
+      const W = canvas.width, H = canvas.height;
+      let phase = 0;
+
+      const channels = ['Fp1-F3', 'F3-C3', 'C3-P3', 'P3-O1'];
+
+      function frame() {
+        if (currentWorkbench !== 'eeg') return;
+        phase += 0.08;
+        ctx.fillStyle = '#060908';
+        ctx.fillRect(0, 0, W, H);
+
+        // CNN-RNN sliding detection window
+        const winX = ((phase * 28) % (W - 140)) + 60;
+        ctx.fillStyle = wbState.eeg.seizureMode ? 'rgba(229, 9, 20, 0.16)' : 'rgba(70, 227, 168, 0.08)';
+        ctx.fillRect(winX, 24, 110, H - 64);
+        ctx.strokeStyle = wbState.eeg.seizureMode ? '#e50914' : '#46e3a8';
+        ctx.lineWidth = 1;
+        ctx.strokeRect(winX, 24, 110, H - 64);
+
+        // Draw 4 EEG channels
+        channels.forEach((ch, cIdx) => {
+          const baseY = 58 + cIdx * 62;
+          ctx.fillStyle = '#6d6c75';
+          ctx.font = '11px JetBrains Mono, monospace';
+          ctx.fillText(ch, 14, baseY + 4);
+
+          ctx.beginPath();
+          ctx.strokeStyle = wbState.eeg.seizureMode ? '#ff3d5a' : '#46e3a8';
+          ctx.lineWidth = 1.6;
+
+          for (let x = 75; x < W - 16; x += 2) {
+            const inBurst = wbState.eeg.seizureMode && x > winX && x < winX + 110;
+            const amp = inBurst ? 22 : 7;
+            const freq = inBurst ? 0.28 : 0.08;
+            const y = baseY + Math.sin(x * freq + phase + cIdx) * amp + Math.cos(x * 0.17 - phase) * (amp * 0.45);
+            x === 75 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+          }
+          ctx.stroke();
+        });
+
+        ctx.fillStyle = wbState.eeg.seizureMode ? '#ff3d5a' : '#46e3a8';
+        ctx.font = 'bold 12px JetBrains Mono, monospace';
+        ctx.fillText(
+          wbState.eeg.seizureMode
+            ? 'CNN-RNN OUTPUT: SPIKE-WAVE BURST DETECTED IN WINDOW'
+            : 'CNN-RNN OUTPUT: NORMAL BASELINE RHYTHM',
+          18,
+          H - 14
+        );
+
+        animFrame = requestAnimationFrame(frame);
+      }
+      frame();
+    }
+
+    // ========================================================
+    // CASE STUDY MODAL
+    // ========================================================
+    function openCaseModal(key) {
+      const c = caseStudies[key];
+      if (!c) return;
+      document.getElementById('caseCategory').innerText = c.category;
+      document.getElementById('caseTitle').innerText = c.title;
+      document.getElementById('caseSummary').innerText = c.summary;
+
+      document.getElementById('casePipeline').innerHTML = c.pipeline.map(p => `
+        <div class="bg-black/50 p-3 rounded-xl border border-white/10">
+          <span class="text-crimson font-bold block mb-1">${p.step}</span>
+          <span class="text-mist text-[11px] leading-snug block">${p.detail}</span>
+        </div>
+      `).join('');
+
+      document.getElementById('caseDecisions').innerHTML = c.decisions.map(d => `<li>${d}</li>`).join('');
+      document.getElementById('caseStack').innerHTML = c.stack.map(s => `<span class="px-2.5 py-1 rounded bg-white/10 text-bone">${s}</span>`).join('');
+
+      document.getElementById('caseModal').classList.remove('hidden');
+    }
+
+    function closeCaseModal() {
+      document.getElementById('caseModal').classList.add('hidden');
+    }
+
+    // ========================================================
+    // AUDIO, INTRO, PROFILES & UI HELPERS
     // ========================================================
     function playTaDumSound() {
       if (!audioEnabled) return;
@@ -1545,83 +1355,49 @@
         if (!AudioContext) return;
         if (!audioCtx) audioCtx = new AudioContext();
         if (audioCtx.state === 'suspended') audioCtx.resume();
-
         const now = audioCtx.currentTime;
         const osc1 = audioCtx.createOscillator();
         const osc2 = audioCtx.createOscillator();
         const gain1 = audioCtx.createGain();
-
-        osc1.type = 'sawtooth';
-        osc2.type = 'sine';
+        osc1.type = 'sawtooth'; osc2.type = 'sine';
         osc1.frequency.setValueAtTime(73.42, now);
         osc1.frequency.exponentialRampToValueAtTime(36.71, now + 1.6);
         osc2.frequency.setValueAtTime(146.83, now);
         osc2.frequency.exponentialRampToValueAtTime(73.42, now + 1.8);
-
         gain1.gain.setValueAtTime(0.001, now);
         gain1.gain.linearRampToValueAtTime(0.65, now + 0.15);
         gain1.gain.exponentialRampToValueAtTime(0.0001, now + 2.1);
-
         const filter = audioCtx.createBiquadFilter();
         filter.type = 'lowpass';
         filter.frequency.setValueAtTime(250, now);
         filter.frequency.linearRampToValueAtTime(580, now + 0.3);
         filter.frequency.exponentialRampToValueAtTime(100, now + 2.0);
-
-        osc1.connect(filter);
-        osc2.connect(filter);
-        filter.connect(gain1);
-        gain1.connect(audioCtx.destination);
-
-        osc1.start(now);
-        osc2.start(now);
-        osc1.stop(now + 2.2);
-        osc2.stop(now + 2.2);
-      } catch (e) {
-        console.warn('Audio playback skipped:', e);
-      }
+        osc1.connect(filter); osc2.connect(filter); filter.connect(gain1); gain1.connect(audioCtx.destination);
+        osc1.start(now); osc2.start(now); osc1.stop(now + 2.2); osc2.stop(now + 2.2);
+      } catch (e) {}
     }
 
     function toggleAudio() {
       audioEnabled = !audioEnabled;
       const icon = document.getElementById('audioIcon');
-      if (audioEnabled) {
-        icon.setAttribute('data-lucide', 'volume-2');
-        icon.classList.remove('text-smoke');
-        icon.classList.add('text-crimson');
-        showToast('Sound Effects Enabled');
-      } else {
-        icon.setAttribute('data-lucide', 'volume-x');
-        icon.classList.remove('text-crimson');
-        icon.classList.add('text-smoke');
-        showToast('Sound Effects Muted');
-      }
+      icon.setAttribute('data-lucide', audioEnabled ? 'volume-2' : 'volume-x');
+      icon.classList.toggle('text-crimson', audioEnabled);
+      icon.classList.toggle('text-smoke', !audioEnabled);
       lucide.createIcons();
+      showToast(audioEnabled ? 'Sound Effects Enabled' : 'Sound Effects Muted');
     }
 
-    // ========================================================
-    // OPENING SEQUENCE ORCHESTRATION
-    // ========================================================
     window.addEventListener('DOMContentLoaded', () => {
-      setTimeout(() => {
-        document.getElementById('introStudio').classList.remove('opacity-0', 'scale-95');
-      }, 300);
-      setTimeout(() => {
-        document.getElementById('introTitle').classList.remove('opacity-0', 'scale-90');
-      }, 1300);
-      setTimeout(() => {
-        document.getElementById('introTagline').classList.remove('opacity-0', 'translate-y-4');
-      }, 2200);
+      setTimeout(() => document.getElementById('introStudio').classList.remove('opacity-0', 'scale-95'), 250);
+      setTimeout(() => document.getElementById('introTitle').classList.remove('opacity-0', 'scale-90'), 1100);
+      setTimeout(() => document.getElementById('introTagline').classList.remove('opacity-0', 'translate-y-4'), 1900);
       setTimeout(() => {
         document.getElementById('introActions').classList.remove('opacity-0', 'translate-y-4');
         document.getElementById('letterboxTop').classList.add('-translate-y-full');
         document.getElementById('letterboxBottom').classList.add('translate-y-full');
-      }, 2900);
+      }, 2500);
 
-      const stored = localStorage.getItem('gowtham_series_profile');
-      if (stored && profileOrders[stored]) {
-        currentProfile = stored;
-      }
+      switchWorkbench('derma');
     });
 
     function enterSeries(skipSound) {
@@ -1631,7 +1407,7 @@
       setTimeout(() => {
         opening.classList.add('hidden');
         document.getElementById('profileSelector').classList.remove('hidden');
-      }, 650);
+      }, 600);
     }
 
     function reopenIntro() {
@@ -1641,319 +1417,93 @@
       document.getElementById('profileSelector').classList.add('hidden');
     }
 
-    // ========================================================
-    // PROFILE SELECTION & DYNAMIC SECTION REORDERING
-    // ========================================================
     function openProfileSelector() {
       document.getElementById('profileSelector').classList.remove('hidden');
     }
 
-    function applySectionOrder(profileId) {
+    function selectProfile(profileId) {
       const container = document.getElementById('dynamicSectionsContainer');
       const order = profileOrders[profileId] || profileOrders.gowtham;
-      order.forEach((secKey) => {
-        const el = container.querySelector(`[data-section="${secKey}"]`);
+      order.forEach(sec => {
+        const el = container.querySelector(`[data-section="${sec}"]`);
         if (el) container.appendChild(el);
       });
-    }
-
-    function selectProfile(profileId) {
-      currentProfile = profileId;
-      localStorage.setItem('gowtham_series_profile', profileId);
-      applySectionOrder(profileId);
 
       document.getElementById('profileSelector').classList.add('hidden');
       document.getElementById('mainContent').classList.remove('opacity-0');
 
       const navAvatar = document.getElementById('navAvatarBox');
       const navName = document.getElementById('navProfileName');
-      const cwLabel = document.getElementById('cwProfileLabel');
-
-      if (profileId === 'gowtham') {
-        navAvatar.innerText = 'GK';
-        navAvatar.className = 'w-7 h-7 rounded bg-crimson flex items-center justify-center font-display text-sm font-bold text-white';
-        navName.innerText = 'Gowtham';
-        cwLabel.innerText = 'GOWTHAM';
-        showToast('Watching as Gowtham — Full Series');
-      } else if (profileId === 'recruiter') {
-        navAvatar.innerText = 'R';
-        navAvatar.className = 'w-7 h-7 rounded bg-cyan-700 flex items-center justify-center font-display text-sm font-bold text-white';
-        navName.innerText = 'Recruiter';
-        cwLabel.innerText = 'RECRUITER';
-        showToast('Watching as Recruiter — Experience & Skills First');
-      } else if (profileId === 'researcher') {
-        navAvatar.innerText = '\u03bb';
-        navAvatar.className = 'w-7 h-7 rounded bg-emerald-700 flex items-center justify-center font-display text-sm font-bold text-white';
-        navName.innerText = 'AI Lead';
-        cwLabel.innerText = 'AI / ML LEAD';
-        showToast('Watching as AI / ML Lead — Models & Stack First');
-      } else if (profileId === 'product') {
-        navAvatar.innerText = 'P';
-        navAvatar.className = 'w-7 h-7 rounded bg-amber-700 flex items-center justify-center font-display text-sm font-bold text-white';
-        navName.innerText = 'Product';
-        cwLabel.innerText = 'PRODUCT BUILDER';
-        showToast('Watching as Product Builder — Applied AI Suite First');
-      }
-
+      const map = {
+        gowtham: ['GK', 'bg-crimson', 'Gowtham', 'Viewing Products & ML Systems'],
+        engineer: ['λ', 'bg-emerald-700', 'ML Architect', 'Prioritizing Systems, Tradeoffs & Pipeline'],
+        product: ['P', 'bg-amber-700', 'Product Lead', 'Prioritizing Interactive AI Products'],
+        recruiter: ['R', 'bg-cyan-700', 'Hiring Manager', 'Prioritizing Background & Case Studies']
+      };
+      const [abbr, cls, label, msg] = map[profileId] || map.gowtham;
+      navAvatar.innerText = abbr;
+      navAvatar.className = `w-7 h-7 rounded ${cls} flex items-center justify-center font-display text-sm font-bold text-white`;
+      navName.innerText = label;
+      showToast(msg);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    // ========================================================
-    // TOAST NOTIFICATIONS
-    // ========================================================
     let toastTimeout = null;
     function showToast(msg) {
       const toast = document.getElementById('toast');
       document.getElementById('toastMsg').innerText = msg;
       toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
       toast.classList.add('opacity-100', 'translate-y-0');
-
       if (toastTimeout) clearTimeout(toastTimeout);
       toastTimeout = setTimeout(() => {
         toast.classList.remove('opacity-100', 'translate-y-0');
         toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
-      }, 3200);
+      }, 3000);
     }
 
-    // ========================================================
-    // PRODUCT FILTER TABS
-    // ========================================================
-    function filterProducts(category) {
-      const items = document.querySelectorAll('.product-item');
-      const buttons = document.querySelectorAll('.prod-filter-btn');
+    function openResumeModal() { document.getElementById('resumeModal').classList.remove('hidden'); }
+    function closeResumeModal() { document.getElementById('resumeModal').classList.add('hidden'); }
 
-      buttons.forEach(btn => {
-        if (btn.getAttribute('data-filter') === category) {
-          btn.className = 'prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium bg-crimson text-white transition';
-        } else {
-          btn.className = 'prod-filter-btn px-4 py-1.5 rounded-full text-xs font-medium glass text-mist hover:text-white transition';
-        }
-      });
-
-      items.forEach(item => {
-        if (category === 'all' || item.getAttribute('data-category') === category) {
-          item.style.display = 'flex';
-        } else {
-          item.style.display = 'none';
-        }
-      });
-    }
-
-    // ========================================================
-    // SEASONS SWITCHER
-    // ========================================================
-    function showSeason(num) {
-      for (let i = 1; i <= 3; i++) {
-        const btn = document.getElementById(`seasonBtn${i}`);
-        const content = document.getElementById(`seasonContent${i}`);
-        if (i === num) {
-          btn.className = 'season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold bg-crimson text-white transition';
-          content.classList.remove('hidden');
-        } else {
-          btn.className = 'season-tab px-4 py-2 rounded-lg font-mono text-xs font-bold glass text-mist hover:text-white transition';
-          content.classList.add('hidden');
-        }
-      }
-    }
-
-    // ========================================================
-    // PROJECT DETAIL MODAL
-    // ========================================================
-    function openProjectModal(key) {
-      const data = projectsData[key];
-      if (!data) return;
-
-      document.getElementById('modalProjectCategory').innerText = data.category;
-      document.getElementById('modalProjectTitle').innerText = data.title;
-      document.getElementById('modalProjectLogline').innerText = data.logline;
-      document.getElementById('modalProjectGithub').href = data.github;
-
-      document.getElementById('modalProjectFeatures').innerHTML = data.features.map(f => `<li>${f}</li>`).join('');
-      document.getElementById('modalProjectStack').innerHTML = data.stack.map(s => `
-        <span class="px-2.5 py-1 rounded bg-white/10 text-bone">${s}</span>
-      `).join('');
-
-      document.getElementById('projectModal').classList.remove('hidden');
-    }
-
-    function closeProjectModal() {
-      document.getElementById('projectModal').classList.add('hidden');
-    }
-
-    // ========================================================
-    // INTERACTIVE PRODUCT DEMO SIMULATOR
-    // ========================================================
-    function openDemoSimulator(productKey) {
-      activeDemoKey = productKey;
-      const cfg = demoConfigs[productKey] || demoConfigs.dermavision;
-
-      document.getElementById('demoTitle').innerText = cfg.title;
-      document.getElementById('demoDesc').innerText = cfg.desc;
-
-      const select = document.getElementById('demoSampleSelect');
-      select.innerHTML = cfg.samples.map(s => `<option value="${s.value}">${s.label}</option>`).join('');
-
-      document.getElementById('inferStatus').innerText = 'Ready';
-      document.getElementById('inferStatus').className = 'text-emerald';
-      document.getElementById('inferLogs').innerText = 'Select an input scenario and click "Run Pipeline Simulation".';
-
-      document.getElementById('demoSimulatorModal').classList.remove('hidden');
-    }
-
-    function closeDemoSimulator() {
-      document.getElementById('demoSimulatorModal').classList.add('hidden');
-    }
-
-    function updateDemoSample() {
-      const sample = document.getElementById('demoSampleSelect').value;
-      document.getElementById('inferLogs').innerText = `Scenario updated (${sample}). Ready to run simulation.`;
-    }
-
-    function runInferenceSimulation() {
-      const status = document.getElementById('inferStatus');
-      const logs = document.getElementById('inferLogs');
-      const btn = document.getElementById('btnRunInference');
-      const sample = document.getElementById('demoSampleSelect').value;
-      const cfg = demoConfigs[activeDemoKey] || demoConfigs.dermavision;
-
-      status.innerText = 'Executing Pipeline...';
-      status.className = 'text-gold animate-pulse';
-      btn.disabled = true;
-
-      setTimeout(() => {
-        logs.innerText = cfg.logs(sample);
-        status.innerText = 'Simulation Complete';
-        status.className = 'text-emerald';
-        btn.disabled = false;
-      }, 450);
-    }
-
-    // ========================================================
-    // INTRO SLIDESHOW MODAL
-    // ========================================================
-    function openIntroModal() {
-      currentSlide = 0;
-      updateSlide();
-      document.getElementById('introModal').classList.remove('hidden');
-    }
-
-    function closeIntroModal() {
-      document.getElementById('introModal').classList.add('hidden');
-    }
-
-    function updateSlide() {
-      const s = slides[currentSlide];
-      document.getElementById('slideKicker').innerText = s.kicker;
-      document.getElementById('slideTitle').innerText = s.title;
-      document.getElementById('slideBody').innerText = s.body;
-
-      const dots = document.querySelectorAll('.slide-dot');
-      dots.forEach((dot, idx) => {
-        dot.className = idx === currentSlide
-          ? 'slide-dot w-8 h-1 rounded-full bg-crimson transition-all'
-          : 'slide-dot w-2 h-1 rounded-full bg-white/20 transition-all';
-      });
-    }
-
-    function nextSlide() {
-      currentSlide = (currentSlide + 1) % slides.length;
-      updateSlide();
-    }
-
-    function prevSlide() {
-      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
-      updateSlide();
-    }
-
-    // ========================================================
-    // RESUME MODAL
-    // ========================================================
-    function openResumeModal() {
-      document.getElementById('resumeModal').classList.remove('hidden');
-    }
-
-    function closeResumeModal() {
-      document.getElementById('resumeModal').classList.add('hidden');
-    }
-
-    // ========================================================
-    // CONTACT FORM
-    // ========================================================
     function handleContact(e) {
       e.preventDefault();
       const email = document.getElementById('contactEmail').value;
       if (!email) return;
-      window.location.href = `mailto:kgowtham1502@gmail.com?subject=Portfolio Inquiry&body=Hi Gowtham,%0D%0A%0D%0AMy email is ${encodeURIComponent(email)}. I'd love to connect regarding...`;
+      window.location.href = `mailto:kgowtham1502@gmail.com?subject=ML Engineering Inquiry&body=Hi Gowtham,%0D%0A%0D%0AMy email is ${encodeURIComponent(email)}.`;
       showToast('Opening your email client to reach Gowtham K');
       document.getElementById('contactEmail').value = '';
     }
 
-    // ========================================================
-    // MOBILE MENU
-    // ========================================================
     let mobileOpen = false;
     function toggleMobileMenu() {
       mobileOpen = !mobileOpen;
       const drawer = document.getElementById('mobileDrawer');
-      if (mobileOpen) {
-        drawer.classList.remove('opacity-0', 'pointer-events-none');
-        drawer.classList.add('opacity-100');
-      } else {
-        drawer.classList.add('opacity-0', 'pointer-events-none');
-        drawer.classList.remove('opacity-100');
-      }
+      drawer.classList.toggle('opacity-0', !mobileOpen);
+      drawer.classList.toggle('pointer-events-none', !mobileOpen);
+      drawer.classList.toggle('opacity-100', mobileOpen);
     }
 
-    // ========================================================
-    // CUSTOM CURSOR
-    // ========================================================
     const dot = document.getElementById('cursorDot');
     const ring = document.getElementById('cursorRing');
-
     window.addEventListener('mousemove', (e) => {
-      dot.style.left = `${e.clientX}px`;
-      dot.style.top = `${e.clientY}px`;
-      ring.style.left = `${e.clientX}px`;
-      ring.style.top = `${e.clientY}px`;
+      dot.style.left = `${e.clientX}px`; dot.style.top = `${e.clientY}px`;
+      ring.style.left = `${e.clientX}px`; ring.style.top = `${e.clientY}px`;
     });
 
-    document.querySelectorAll('a, button, input, select, .poster-card').forEach(el => {
-      el.addEventListener('mouseenter', () => {
-        ring.style.width = '48px';
-        ring.style.height = '48px';
-        ring.style.borderColor = '#ff3d5a';
-      });
-      el.addEventListener('mouseleave', () => {
-        ring.style.width = '32px';
-        ring.style.height = '32px';
-        ring.style.borderColor = 'rgba(229, 9, 20, 0.5)';
-      });
-    });
-
-    // Keyboard Shortcuts
     window.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         const opening = document.getElementById('openingSequence');
-        if (!opening.classList.contains('hidden')) {
-          enterSeries(true);
-        } else {
-          closeProjectModal();
-          closeDemoSimulator();
-          closeIntroModal();
-          closeResumeModal();
-          document.getElementById('profileSelector').classList.add('hidden');
-        }
+        if (!opening.classList.contains('hidden')) enterSeries(true);
+        else { closeCaseModal(); closeResumeModal(); document.getElementById('profileSelector').classList.add('hidden'); }
       }
     });
 
-    // Navbar scroll effect
     window.addEventListener('scroll', () => {
       const nav = document.getElementById('mainNav');
-      if (window.scrollY > 50) {
-        nav.classList.add('bg-ink/90', 'backdrop-blur-md', 'shadow-2xl', 'border-b', 'border-white/5');
-      } else {
-        nav.classList.remove('bg-ink/90', 'backdrop-blur-md', 'shadow-2xl', 'border-b', 'border-white/5');
-      }
+      nav.classList.toggle('bg-ink/90', window.scrollY > 50);
+      nav.classList.toggle('backdrop-blur-md', window.scrollY > 50);
+      nav.classList.toggle('shadow-2xl', window.scrollY > 50);
+      nav.classList.toggle('border-b', window.scrollY > 50);
+      nav.classList.toggle('border-white/5', window.scrollY > 50);
     });
   </script>
 </body>
